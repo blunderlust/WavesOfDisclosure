@@ -1,28 +1,28 @@
 {
   "meta": {
-    "checked_at": "2026-11-28T01:01:05Z",
+    "checked_at": "2026-11-29T01:01:17Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-11-27T01:01:05Z/2026-11-28T01:01:05Z",
-            "date": "2026-11-28",
-            "title": "COMMUNITY ROUNDUP: Release 08 fallout, a bunker headline, and the evidence argument",
-            "lede": "During this edition window, public reporting and indexed Reddit discussion clustered around the Pentagon's declassified UFO-file release, sensational interpretations of older AAWSAP/BAASS planning documents, fresh sighting-video threads, and the recurring argument over future-human and consciousness-first explanations. Public X search exposed no attributable post text. These are attention signals and public reports—not independent confirmation of the underlying claims.",
+      "window": "2026-11-28T01:01:17Z/2026-11-29T01:01:17Z",
+            "date": "2026-11-29",
+            "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
+            "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
       "sections": [
         {
-          "heading": "COMMUNITY ROUNDUP: Pentagon release coverage is being reread through older documents",
-          "body": "ABC News and other indexed outlets again discussed the Pentagon's declassified UFO files during the window. Reddit discussion then concentrated on the release's alleged implications, including a Newsweek headline about a 'giant underground UFO bunker' and a corrective thread arguing that the underlying 2008 Bigelow Aerospace documents say something more limited. The public record establishes a release and public arguments about its interpretation; it does not establish a bunker for alien tissue, recovered non-human material, or an exotic explanation.",
+          "heading": "COMMUNITY ROUNDUP: lawmakers' six-file demand is the loudest new thread",
+          "body": "A Reddit-indexed summary of New York Post reporting says Reps. Eric Burlison, Anna Paulina Luna, Tim Burchett, Eli Crane, and Shri Thanedar Subramanyam are pressing the Defense Intelligence Agency to declassify six files. That is a report about congressional letters and a public demand, not proof that the files contain extraordinary evidence. The underlying letters and the DIA response remain the reporting question; the headline has not been promoted to the verified lane.",
           "sources": [
             {
-              "name": "ABC News — Pentagon releases declassified UFO files from various federal agencies",
-              "credit": "Google News RSS result published November 27, 2026 at 15:07 UTC; public media report, underlying government records not independently read in this scan",
+              "name": "New York Post — Congress demands Pentagon release of six UFO files",
+              "credit": "Google News RSS result published November 28, 2026 at 23:02 UTC; public-media report discovered through indexed Reddit discussion, underlying letters and DIA response not independently read",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
-              "name": "CBS News — Pentagon releases 3rd batch of UFO files",
-              "credit": "Google News RSS result published November 20, 2026 at 13:09 UTC; official release title indexed, portal body not independently read",
-              "url": "https://www.war.gov/UFO/"
+              "name": "Fox News — Pentagon releases 40 declassified UFO files with 3 new military videos",
+              "credit": "Article published November 28, 2026 at 11:00 UTC; secondary report read directly, describing the November 20 release rather than a new release in this window",
+              "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files"
             },
             {
               "name": "U.S. Department of War — UAP/PURSUE portal",
@@ -48,7 +48,7 @@
         },
         {
           "heading": "TRENDING / LOUDEST: Reddit is mixing fresh videos with old-case arguments",
-          "body": "The indexed Reddit sample included an r/UFOs thread titled 'Is this happening elsewhere?', a discussion of a flight video near the southeastern United States in r/HighStrangeness, a Texas recording thread, renewed Jay Stratton/AAWSAP discussion, and posts debating whether UFOs could be future humans rather than extraterrestrials. The sample also included moderation discussion and low-information speculation. Direct subreddit JSON requests were blocked, so this is an indexed sample rather than a census of live threads. These are community signals and linked claims, not independent verification.",
+          "body": "The indexed sample of roughly the first active/relevant results included r/UFOs discussion of the six-file demand, the November release, a reported Jay Stratton account, 2027-contact claims, and consciousness questions. r/UAP included discussion of an official Iraq video and Immaculate Constellation; r/HighStrangeness included psychic-art, CE-5, and other anomalous topics; r/Experiencers was dominated by personal spiritual and telepathic accounts; r/aliens mixed AI/alien speculation with psionics arguments and familiar sighting claims. Direct subreddit JSON requests returned access blocks, so this is an indexed sample rather than a live-thread census. These are community signals and attributed claims, not independent verification.",
           "sources": [
             {
               "name": "Google News index — r/UFOs discussion",
@@ -69,7 +69,7 @@
         },
         {
           "heading": "CONSCIOUSNESS / EXPERIENCE: the 'woo' argument remains a live community question",
-                    "body": "The indexed discussion included future-human arguments, interdimensional speculation, abduction testimony, and a DMT-related 'hidden matrix' claim. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
+                    "body": "The indexed discussion included future-human arguments, interdimensional speculation, experiencer testimony, psychic-art material, and a dispute over whether 'psionics' is being forced onto the subject. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
           "sources": [
             {
               "name": "BroBible — intention and mysterious-orb report",
@@ -101,7 +101,7 @@
         },
         {
           "heading": "MEDIA WATCH: current reporting is attributable, not independently confirmed",
-          "body": "The current indexed news sample was dominated by Pentagon-file coverage, the bunker interpretation, and a small number of fresh witness-video and prediction stories. No new official statement or independently readable primary document was found in this scan that would justify adding a new verified item. A headline is not a transcript, and a report about a claim is not proof of the claim.",
+          "body": "The current indexed news sample was dominated by the six-file congressional demand and secondary coverage of the November 20 Pentagon release. Fox News was readable directly and confirms that it is reporting the earlier release of 40 documents and three videos; that is not a new official release during this edition window. NASA's public UAP pages and newsroom were reachable; AARO, Defense.gov, and WAR.GOV/UFO were not readable from this scan. No new independently readable primary document or official statement was found that would justify adding a new verified item. A headline is not a transcript, and a report about a claim is not proof of the claim.",
           "sources": [
             {
               "name": "NewsNation — Ross Coulthart briefing report",
@@ -117,16 +117,16 @@
         },
         {
           "heading": "X WATCH: public search supplied no attributable post text",
-          "body": "Public X search for UAP activity during the edition window ending 2026-11-28T01:01:05Z returned the public application shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist still contains 50 public profiles; reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
+          "body": "Public X search for UAP activity during the edition window ending 2026-11-29T01:01:17Z redirected to the login/onboarding shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist still contains 50 public profile URLs; profile reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked November 26, 2026; public search returned the application shell and exposed no attributable post text",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-11-25%20until%3A2026-11-26&src=typed_query"
+              "credit": "Checked November 29, 2026; public search redirected to the login/onboarding shell and exposed no attributable post text",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-11-28%20until%3A2026-11-29&src=typed_query"
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "Profile URLs checked November 26, 2026; maintained list contains 50 profiles; no post attribution made",
+              "credit": "Profile URLs checked November 28, 2026; maintained list contains 50 profiles and all returned HTTP 200; no post attribution made",
               "url": "https://x.com/NASA"
             },
             {
@@ -143,25 +143,20 @@
         }
       ],
       "media": [
-              {
-                "type": "source_link",
-                "title": "Pentagon's latest UFO release coverage",
-                "credit": "Yahoo / Google News RSS discovery result",
-                "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-              },
-              {
-                "type": "source_link",
-                "title": "Snopes review: 'jellyfish UFO' videos",
-                "credit": "Snopes / Google News RSS discovery result",
-                "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-              },
-              {
-                "type": "source_link",
-                "title": "Society for UAP Studies college-credit course",
-                "credit": "Knoxville News Sentinel / Google News RSS",
-                "url": "https://news.google.com/rss/search?q=UAP+course+when%3A2d&hl=en-US&gl=US&ceid=US:en"
-              }
-            ]
+        {
+          "type": "image",
+          "title": "UFO files coverage — representative source image",
+          "credit": "Fox News photo; used as a visual for secondary coverage, not evidence of the reported claims",
+          "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files",
+          "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/UFO-Files-003.jpg"
+        },
+        {
+          "type": "source_link",
+          "title": "U.S. Department of War UAP/PURSUE portal",
+          "credit": "Primary-source portal; release records should be checked against the official archive",
+          "url": "https://www.war.gov/UFO/"
+        }
+      ]
     }
   },
   "items": [
