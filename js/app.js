@@ -1080,6 +1080,14 @@ function newsSlug(item = {}) {
     .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 90);
 }
 
+function newsArtClass(item = {}) {
+  const text = `${item.headline || ''} ${item.summary || ''}`.toLowerCase();
+  if (/orb|sighting|ufo|pilot|lakenheath|drone/.test(text)) return 'orbs';
+  if (/release|archive|1947|document|files|tranche/.test(text)) return 'archive';
+  if (/congress|brief|testimony|staff|government/.test(text)) return 'briefing';
+  return 'sonar';
+}
+
 function renderNews(errorMessage = '') {
   const roundup = NEWS_META.community_roundup;
   const params = new URLSearchParams(window.location.search);
@@ -1119,17 +1127,23 @@ function renderNews(errorMessage = '') {
       ${Array.isArray(NEWS_META.community_roundup_archive) && NEWS_META.community_roundup_archive.length ? `<section class="community-roundup-archive"><h4>Previous daily roundups</h4><div class="community-roundup-archive-grid">${NEWS_META.community_roundup_archive.map(entry => `<article class="community-roundup-archive-card"><img src="${escapeHtml(entry.image_url || '')}" alt="Editorial infographic for ${escapeHtml(entry.date || 'previous roundup')}" loading="lazy"><div><div class="news-item-meta">${escapeHtml(entry.date || '')}</div><h5>${escapeHtml(entry.title || '')}</h5><p>${escapeHtml(entry.lede || '')}</p><small>${escapeHtml(entry.credit || '')}</small></div></article>`).join('')}</div></section>` : ''}
     </article>
   ` : '';
-  const itemsHtml = visibleItems.length ? visibleItems.map(item => `
+  const itemsHtml = visibleItems.length ? visibleItems.map(item => {
+    const artKey = newsArtClass(item);
+    const artLabel = artKey === 'orbs' ? 'ARTIST RECONSTRUCTION // SIGHTING' : artKey === 'briefing' ? 'DOCUMENT STUDY // PUBLIC RECORD' : artKey === 'archive' ? 'ARCHIVE RECONSTRUCTION // RELEASE FILE' : 'VISUAL RECONSTRUCTION // INCIDENT CONTEXT';
+    return `
     <article class="news-item" id="article-${escapeHtml(newsSlug(item))}">
-      <div class="news-item-meta">${escapeHtml(item.date)} · ${escapeHtml(item.status)} · ${escapeHtml(item.source_type)}</div>
-      <h4 class="news-item-title">${escapeHtml(item.headline)}</h4>
-      <p class="news-item-content">${escapeHtml(item.summary)}</p>
-      <div class="news-item-footer">
-        <span class="news-source-name">Source: ${escapeHtml(item.source_name)}</span>
-        <span class="news-item-actions"><a class="news-source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">Read original source ↗</a> · <a class="news-share-link" href="?route=news&article=${encodeURIComponent(newsSlug(item))}">Share article</a></span>
+      <div class="news-item-art art-${artKey}" role="img" aria-label="${artLabel}"><span class="art-stamp">${artLabel}</span><span class="art-scanline"></span></div>
+      <div class="news-item-body">
+        <div class="news-item-meta">${escapeHtml(item.date)} · ${escapeHtml(item.status)} · ${escapeHtml(item.source_type)}</div>
+        <h4 class="news-item-title">${escapeHtml(item.headline)}</h4>
+        <p class="news-item-content">${escapeHtml(item.summary)}</p>
+        <div class="news-item-footer">
+          <span class="news-source-name">Source: ${escapeHtml(item.source_name)}</span>
+          <span class="news-item-actions"><a class="news-source-link" href="${escapeHtml(item.source_url)}" target="_blank" rel="noopener noreferrer">Read original source ↗</a> · <a class="news-share-link" href="?route=news&article=${encodeURIComponent(newsSlug(item))}">Share article</a></span>
+        </div>
       </div>
-    </article>
-  `).join('') : '<div class="news-item"><h4 class="news-item-title">No briefing items are loaded.</h4><p class="news-item-content">The desk publishes only sourced material.</p></div>';
+    </article>`;
+  }).join('') : '<div class="news-item"><h4 class="news-item-title">No briefing items are loaded.</h4><p class="news-item-content">The desk publishes only sourced material.</p></div>';
   const paginationHtml = articleMatch ? `<div class="news-pagination"><a href="?route=news">← All News Desk entries</a></div>` : `<div class="news-pagination">${currentPage > 1 ? `<a href="?route=news&page=${currentPage - 1}">← Newer entries</a>` : '<span></span>'}<span>Page ${currentPage} of ${pageCount}</span>${currentPage < pageCount ? `<a href="?route=news&page=${currentPage + 1}">Older entries →</a>` : '<span></span>'}</div>`;
 
   const targets = [
