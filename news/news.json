@@ -6,9 +6,9 @@
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
       "window": "2026-11-28T01:01:17Z/2026-11-29T01:01:17Z",
-            "date": "2026-11-29",
-            "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
-            "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
+      "date": "2026-11-29",
+      "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
+      "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
       "sections": [
         {
           "heading": "COMMUNITY ROUNDUP: lawmakers' six-file demand is the loudest new thread",
@@ -69,7 +69,7 @@
         },
         {
           "heading": "CONSCIOUSNESS / EXPERIENCE: the 'woo' argument remains a live community question",
-                    "body": "The indexed discussion included future-human arguments, interdimensional speculation, experiencer testimony, psychic-art material, and a dispute over whether 'psionics' is being forced onto the subject. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
+          "body": "The indexed discussion included future-human arguments, interdimensional speculation, experiencer testimony, psychic-art material, and a dispute over whether 'psionics' is being forced onto the subject. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
           "sources": [
             {
               "name": "BroBible — intention and mysterious-orb report",
@@ -145,6 +145,13 @@
       "media": [
         {
           "type": "image",
+          "title": "Daily roundup editorial infographic",
+          "credit": "The Disclosure Files editorial illustration; visual summary, not evidence.",
+          "url": "assets/community-roundups/2026-11-29-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-11-29-community-roundup.png"
+        },
+        {
+          "type": "image",
           "title": "UFO files coverage — representative source image",
           "credit": "Fox News photo; used as a visual for secondary coverage, not evidence of the reported claims",
           "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files",
@@ -156,8 +163,46 @@
           "credit": "Primary-source portal; release records should be checked against the official archive",
           "url": "https://www.war.gov/UFO/"
         }
-      ]
-    }
+      ],
+      "hero_image": "assets/community-roundups/2026-11-29-community-roundup.png"
+    },
+    "community_roundup_archive": [
+      {
+        "date": "2026-11-29",
+        "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
+        "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
+        "image_url": "assets/community-roundups/2026-11-29-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      },
+      {
+        "date": "2026-11-28",
+        "title": "COMMUNITY ROUNDUP: Release 08 fallout, a bunker headline, and the evidence argument",
+        "lede": "During this edition window, public reporting and indexed Reddit discussion clustered around the Pentagon's declassified UFO-file release, sensational interpretations of older AAWSAP/BAASS planning documents, fresh sighting-video threads, and the recurring argument over future-human and consciousness-first explanations. Public X search exposed no attributable post text. These are attention signals and public reports—not independent confirmation of the underlying claims.",
+        "image_url": "assets/community-roundups/2026-11-28-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      },
+      {
+        "date": "2026-11-25",
+        "title": "COMMUNITY ROUNDUP: Release 08 gets a page-by-page audit while testimony and Skywatcher claims circulate",
+        "lede": "The public conversation remains fixed on the Department of War's reported eighth UAP-file release. Indexed Reddit discussion during this window included a page-by-page criticism of a card labeled unresolved while naming Jupiter, Skywatcher-related claims about Jordan Jozak, a Skinwalker Ranch story, and arguments over whistleblower credibility. NewsNation also published a report about a former Air Force member describing missing time and a UFO encounter. Those are public reports and community claims, not independent confirmation. Direct Reddit JSON endpoints were unavailable and public X search exposed no attributable post text, so neither platform is treated as evidence of a new event.",
+        "image_url": "assets/community-roundups/2026-11-25-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      },
+      {
+        "date": "2026-11-24",
+        "title": "COMMUNITY ROUNDUP: Release 08 remains the campfire, with a new briefing claim and a Jupiter reality check",
+        "lede": "The public index remains centered on the Department of War's reported eighth UAP-file release. During this edition window, indexed Reddit discussion circulated a CBS report about an underground-vault planning document, a post arguing that one supposedly unresolved card identifies Jupiter, and a Skywatcher-related first-person claim. NewsNation also published a report attributing a briefing claim to Ross Coulthart; that is a public media report, not proof that a briefing occurred. Reddit's direct JSON endpoints were unavailable to this scan, and public X search supplied no attributable post text. Community attention is not evidence.",
+        "image_url": "assets/community-roundups/2026-11-24-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      },
+      {
+        "date": "2026-11-23",
+        "title": "COMMUNITY ROUNDUP: Release 08 meets college credit, orbs, and the usual argument",
+        "lede": "The Department of War's November 20 UAP-file release remains the loudest conversation in the public index, but today's scan added three different flavors of disclosure culture: a Society for UAP Studies college-credit course now taking registrations, a first-person V-shaped sighting report from Wales, and a media account of researchers who say they can summon orbs by intention. The claims are attributed, not upgraded into proof. A NewsNation item also reports Ross Coulthart saying he is confident President Trump is being briefed; the underlying page was not readable here, so that remains an approval-gated alert rather than verified news.",
+        "image_url": "assets/community-roundups/2026-11-23-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      }
+    ]
   },
   "items": [
     {

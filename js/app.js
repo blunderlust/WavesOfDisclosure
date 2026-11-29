@@ -1094,6 +1094,7 @@ function renderNews(errorMessage = '') {
   const roundupHtml = roundup && typeof roundup === 'object' ? `
     <article class="community-roundup">
       <div class="community-roundup-kicker">COMMUNITY DAILY ROUNDUP · DISCUSSION SIGNALS, NOT VERIFIED NEWS</div>
+      ${roundup.hero_image ? `<figure class="community-roundup-hero"><img src="${escapeHtml(roundup.hero_image)}" alt="Editorial infographic for the daily community roundup" loading="lazy"><figcaption>Editorial visual summary · recreation, not evidence</figcaption></figure>` : ''}
       <h3 class="community-roundup-title">${escapeHtml(roundup.title || 'What the community is talking about')}</h3>
       ${roundup.date ? `<div class="news-item-meta">${escapeHtml(roundup.date)}</div>` : ''}
       ${roundup.lede ? `<p class="community-roundup-lede">${escapeHtml(roundup.lede)}</p>` : ''}
@@ -1115,6 +1116,7 @@ function renderNews(errorMessage = '') {
         return `<article class="community-media-card community-media-link"><div class="community-media-link-icon">↗</div><div class="community-media-card-body"><h5>${title}</h5><span>${credit}</span><a href="${url}" target="_blank" rel="noopener noreferrer">Open source media ↗</a></div></article>`;
       }).join('')}</div></div>` : `<div class="community-roundup-media community-roundup-media-missing"><strong>Visual context</strong><p>No source media was attached to this edition yet. The next roundup should add at least one video, image, document preview, or clearly labeled recreation.</p></div>`}
       <div class="community-roundup-disclaimer">Community discussion is reported as discussion. Claims remain unverified unless separately labeled and sourced in the News Desk.</div>
+      ${Array.isArray(NEWS_META.community_roundup_archive) && NEWS_META.community_roundup_archive.length ? `<section class="community-roundup-archive"><h4>Previous daily roundups</h4><div class="community-roundup-archive-grid">${NEWS_META.community_roundup_archive.map(entry => `<article class="community-roundup-archive-card"><img src="${escapeHtml(entry.image_url || '')}" alt="Editorial infographic for ${escapeHtml(entry.date || 'previous roundup')}" loading="lazy"><div><div class="news-item-meta">${escapeHtml(entry.date || '')}</div><h5>${escapeHtml(entry.title || '')}</h5><p>${escapeHtml(entry.lede || '')}</p><small>${escapeHtml(entry.credit || '')}</small></div></article>`).join('')}</div></section>` : ''}
     </article>
   ` : '';
   const itemsHtml = visibleItems.length ? visibleItems.map(item => `
