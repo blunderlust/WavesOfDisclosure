@@ -1,22 +1,22 @@
 {
   "meta": {
-    "checked_at": "2026-11-30T01:00:35Z",
+    "checked_at": "2026-11-29T22:00:18Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-11-29T13:01:00Z/2026-11-30T01:00:35Z",
-      "date": "2026-11-30",
-      "title": "COMMUNITY ROUNDUP: the six-file demand, vault claims, and experiencer testimony",
-      "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six files, renewed coverage of the Pentagon release and an alleged underground-vault plan, fresh sighting posts, and experiencer discussion about timelines and vivid dreams. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
+      "window": "2026-11-29T10:00:18Z/2026-11-29T22:00:18Z",
+      "date": "2026-11-29",
+      "title": "COMMUNITY ROUNDUP: Pentagon files, black-triangle reports, and a contact investigation",
+      "lede": "Today's public attention clustered around ABC News coverage of declassified UFO files, a secondary report about a silent black-triangle sighting over military sites, and a NewsNation interview with a scientist investigating alleged UFO contact. These are community and media signals, not independent confirmation of the underlying claims; the official records and full interview context remain the important next checks.",
       "sections": [
         {
-          "heading": "COMMUNITY ROUNDUP: lawmakers' six-file demand remains the loudest thread",
-          "body": "Indexed Reddit results continued to circulate a New York Post report saying Reps. Eric Burlison, Anna Paulina Luna, Tim Burchett, Eli Crane, and Shri Thanedar Subramanyam are pressing the Defense Intelligence Agency to declassify six files. This verifies a public report about a congressional demand, not the existence or contents of the files. The underlying letters and any DIA response remain the reporting question; the claim stays out of the verified lane.",
+          "heading": "COMMUNITY ROUNDUP: declassified-file coverage is still driving attention",
+          "body": "The strongest current media signal was ABC News' report titled ‘Pentagon releases declassified UFO files from various federal agencies,’ published November 29. The headline verifies that a news organization reported a release; it does not by itself establish the contents, provenance, or interpretation of every file. The official archive and its structured record list remain the verification route.",
           "sources": [
             {
-              "name": "New York Post — Congress demands Pentagon release of six UFO files",
-              "credit": "Google News RSS result published November 29, 2026 at 16:21 UTC; public-media report discovered through indexed Reddit discussion, underlying letters and DIA response not independently read",
+              "name": "ABC News — Pentagon releases declassified UFO files from various federal agencies",
+              "credit": "Google News RSS result published November 29, 2026 at 16:14 UTC; secondary report, official records not independently reviewed here",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -47,12 +47,12 @@
           ]
         },
         {
-          "heading": "TRENDING / LOUDEST: Reddit is mixing fresh posts with release fallout",
-          "body": "The indexed sample of roughly the first 10–20 relevant results per community included r/UFOs/r/UAP discussion of the six-file demand, the Pentagon release, and claims about radiation and black triangles; r/HighStrangeness mixed vault and reptilian speculation with Moon-tunnel material; r/Experiencers centered on loneliness, timeline shifts, vivid dreams, and new sighting accounts; r/aliens mixed repopulation theories, edited videos, implant discussion, and the six-file story. Direct subreddit JSON requests returned access blocks, so this is an indexed sample rather than a live-thread census. These are community signals and attributed claims, not independent verification.",
+          "heading": "TRENDING / LOUDEST: black-triangle reports are circulating",
+          "body": "AOL's November 29 report, surfaced in the public Google News index, describes a claimed silent black-triangle sighting over military sites and attributes the discussion to a UAP expert. That is a report about a claim, not evidence that the object was anomalous or that the account is independently corroborated. The item belongs in the community lane until primary records, witness identities, or sensor data are available.",
           "sources": [
             {
-              "name": "Google News index — r/UFOs discussion",
-              "credit": "Google News index checked November 30, 2026; community post, not independently corroborated",
+              "name": "AOL.com — ‘Black triangles’ report",
+              "credit": "Google News RSS result published November 29, 2026 at 13:26 UTC; attributed report, not independently corroborated",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -68,12 +68,12 @@
           ]
         },
         {
-          "heading": "CONSCIOUSNESS / EXPERIENCE: the 'woo' argument remains a live community question",
-          "body": "The indexed discussion included timeline-switch reports, vivid childhood dreams, telepathic and astral accounts, and arguments about whether consciousness is the phenomenon rather than merely a filter. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
+          "heading": "INTERVIEW WATCH: a contact investigation is a community-news event",
+          "body": "NewsNation listed a November 29 Reality Check episode titled ‘Scientist investigating UFO contact says “Something is happening.”’ The public listing establishes the episode and its framing. Without the full transcript and timestamps, the desk does not upgrade the guest's conclusions into facts; the underlying contact claims remain unverified.",
           "sources": [
             {
-              "name": "BroBible — intention and mysterious-orb report",
-              "credit": "Google News index checked November 30, 2026; Reddit personal reports and interpretation, not experimental confirmation",
+              "name": "NewsNation — Reality Check with Ross Coulthart",
+              "credit": "Google News RSS result published November 29, 2026 at 14:09 UTC; episode listing and title, transcript not independently reviewed",
               "url": "https://news.google.com/rss/search?q=UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -147,8 +147,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; visual summary, not evidence.",
-          "url": "assets/community-roundups/2026-11-30-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-11-30-community-roundup.png"
+          "url": "assets/community-roundups/2026-11-29-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-11-29-community-roundup.png"
         },
         {
           "type": "image",
@@ -164,7 +164,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-11-30-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-11-29-community-roundup.png"
     },
     "community_roundup_archive": [
       {
