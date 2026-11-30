@@ -1,22 +1,22 @@
 {
   "meta": {
-    "checked_at": "2026-11-29T01:01:17Z",
+    "checked_at": "2026-11-30T01:00:35Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-11-28T01:01:17Z/2026-11-29T01:01:17Z",
-      "date": "2026-11-29",
-      "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
-      "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
+      "window": "2026-11-29T13:01:00Z/2026-11-30T01:00:35Z",
+      "date": "2026-11-30",
+      "title": "COMMUNITY ROUNDUP: the six-file demand, vault claims, and experiencer testimony",
+      "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six files, renewed coverage of the Pentagon release and an alleged underground-vault plan, fresh sighting posts, and experiencer discussion about timelines and vivid dreams. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
       "sections": [
         {
-          "heading": "COMMUNITY ROUNDUP: lawmakers' six-file demand is the loudest new thread",
-          "body": "A Reddit-indexed summary of New York Post reporting says Reps. Eric Burlison, Anna Paulina Luna, Tim Burchett, Eli Crane, and Shri Thanedar Subramanyam are pressing the Defense Intelligence Agency to declassify six files. That is a report about congressional letters and a public demand, not proof that the files contain extraordinary evidence. The underlying letters and the DIA response remain the reporting question; the headline has not been promoted to the verified lane.",
+          "heading": "COMMUNITY ROUNDUP: lawmakers' six-file demand remains the loudest thread",
+          "body": "Indexed Reddit results continued to circulate a New York Post report saying Reps. Eric Burlison, Anna Paulina Luna, Tim Burchett, Eli Crane, and Shri Thanedar Subramanyam are pressing the Defense Intelligence Agency to declassify six files. This verifies a public report about a congressional demand, not the existence or contents of the files. The underlying letters and any DIA response remain the reporting question; the claim stays out of the verified lane.",
           "sources": [
             {
               "name": "New York Post — Congress demands Pentagon release of six UFO files",
-              "credit": "Google News RSS result published November 28, 2026 at 23:02 UTC; public-media report discovered through indexed Reddit discussion, underlying letters and DIA response not independently read",
+              "credit": "Google News RSS result published November 29, 2026 at 16:21 UTC; public-media report discovered through indexed Reddit discussion, underlying letters and DIA response not independently read",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -47,17 +47,17 @@
           ]
         },
         {
-          "heading": "TRENDING / LOUDEST: Reddit is mixing fresh videos with old-case arguments",
-          "body": "The indexed sample of roughly the first active/relevant results included r/UFOs discussion of the six-file demand, the November release, a reported Jay Stratton account, 2027-contact claims, and consciousness questions. r/UAP included discussion of an official Iraq video and Immaculate Constellation; r/HighStrangeness included psychic-art, CE-5, and other anomalous topics; r/Experiencers was dominated by personal spiritual and telepathic accounts; r/aliens mixed AI/alien speculation with psionics arguments and familiar sighting claims. Direct subreddit JSON requests returned access blocks, so this is an indexed sample rather than a live-thread census. These are community signals and attributed claims, not independent verification.",
+          "heading": "TRENDING / LOUDEST: Reddit is mixing fresh posts with release fallout",
+          "body": "The indexed sample of roughly the first 10–20 relevant results per community included r/UFOs/r/UAP discussion of the six-file demand, the Pentagon release, and claims about radiation and black triangles; r/HighStrangeness mixed vault and reptilian speculation with Moon-tunnel material; r/Experiencers centered on loneliness, timeline shifts, vivid dreams, and new sighting accounts; r/aliens mixed repopulation theories, edited videos, implant discussion, and the six-file story. Direct subreddit JSON requests returned access blocks, so this is an indexed sample rather than a live-thread census. These are community signals and attributed claims, not independent verification.",
           "sources": [
             {
               "name": "Google News index — r/UFOs discussion",
-              "credit": "Google News index checked November 28, 2026; community post, not independently corroborated",
+              "credit": "Google News index checked November 30, 2026; community post, not independently corroborated",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/HighStrangeness flight-video discussion",
-              "credit": "Google News index checked November 28, 2026; witness-post discussion, not independently corroborated",
+              "credit": "Google News index checked November 30, 2026; witness-post discussion, not independently corroborated",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -69,11 +69,11 @@
         },
         {
           "heading": "CONSCIOUSNESS / EXPERIENCE: the 'woo' argument remains a live community question",
-          "body": "The indexed discussion included future-human arguments, interdimensional speculation, experiencer testimony, psychic-art material, and a dispute over whether 'psionics' is being forced onto the subject. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
+          "body": "The indexed discussion included timeline-switch reports, vivid childhood dreams, telepathic and astral accounts, and arguments about whether consciousness is the phenomenon rather than merely a filter. A serious consciousness-first account treats perception, expectation, altered states, and observer participation as potentially relevant variables rather than merely noise. That remains an interpretive framework, not a demonstrated conclusion; testimony is important to document but is not controlled evidence. The desk keeps the distinction visible rather than pretending the subject is simpler than the record.",
           "sources": [
             {
               "name": "BroBible — intention and mysterious-orb report",
-              "credit": "Google News result published November 23, 2026; secondary report of researchers' claims, not experimental confirmation",
+              "credit": "Google News index checked November 30, 2026; Reddit personal reports and interpretation, not experimental confirmation",
               "url": "https://news.google.com/rss/search?q=UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -84,12 +84,12 @@
           ]
         },
         {
-          "heading": "FUN / INTERESTING: the internet still wants a 2027 deadline",
-          "body": "A public report and matching Reddit discussion claimed pastors at a secret UFO meeting warned of face-to-face contact with aliens in 2027. That is a public claim about a meeting and a prediction, not evidence that the prediction is sound or that the meeting's account is complete. Prophecy remains the one field where the calendar is forever being asked to do laboratory work.",
+          "heading": "FUN / INTERESTING: prophecy, edited footage, and the internet's long weekend",
+          "body": "The indexed sample also carried the recurring 2027-contact prediction, edited 'Skinny Bob' footage, and playful UFO posts. These are public claims and community artifacts, not evidence that a prediction will come true or that an edited clip records an anomalous event. Prophecy remains the one field where the calendar is forever being asked to do laboratory work.",
           "sources": [
             {
               "name": "North Wales Live — V-shaped sighting account",
-              "credit": "Google News result published November 24, 2026; witness report, not independently corroborated",
+              "credit": "Google News index checked November 30, 2026; public prediction report, not independently corroborated",
               "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -101,7 +101,7 @@
         },
         {
           "heading": "MEDIA WATCH: current reporting is attributable, not independently confirmed",
-          "body": "The current indexed news sample was dominated by the six-file congressional demand and secondary coverage of the November 20 Pentagon release. Fox News was readable directly and confirms that it is reporting the earlier release of 40 documents and three videos; that is not a new official release during this edition window. NASA's public UAP pages and newsroom were reachable; AARO, Defense.gov, and WAR.GOV/UFO were not readable from this scan. No new independently readable primary document or official statement was found that would justify adding a new verified item. A headline is not a transcript, and a report about a claim is not proof of the claim.",
+          "body": "The current indexed news sample was dominated by the six-file congressional demand and secondary coverage of the November 20 Pentagon release, including renewed reports about an alleged Nevada vault and 'exotic material.' NASA's public pages were checked; AARO, Defense.gov, and WAR.GOV/UFO were not readable from this scan. No new independently readable primary document or official statement was found that would justify adding a new verified item. A headline is not a transcript, and a report about a claim is not proof of the claim.",
           "sources": [
             {
               "name": "NewsNation — Ross Coulthart briefing report",
@@ -117,12 +117,12 @@
         },
         {
           "heading": "X WATCH: public search supplied no attributable post text",
-          "body": "Public X search for UAP activity during the edition window ending 2026-11-29T01:01:17Z redirected to the login/onboarding shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist still contains 50 public profile URLs; profile reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
+          "body": "Public X search for UAP activity during the edition window ending 2026-11-30T01:00:35Z returned the login/onboarding shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist still contains 50 public profile URLs; profile reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked November 29, 2026; public search redirected to the login/onboarding shell and exposed no attributable post text",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-11-28%20until%3A2026-11-29&src=typed_query"
+              "credit": "Checked November 30, 2026 at 01:00 UTC; public search returned the login/onboarding shell and exposed no attributable post text",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-11-29%20until%3A2026-11-30&src=typed_query"
             },
             {
               "name": "X watchlist — 50 public profiles",
@@ -147,8 +147,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; visual summary, not evidence.",
-          "url": "assets/community-roundups/2026-11-29-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-11-29-community-roundup.png"
+          "url": "assets/community-roundups/2026-11-30-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-11-30-community-roundup.png"
         },
         {
           "type": "image",
@@ -164,9 +164,16 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-11-29-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-11-30-community-roundup.png"
     },
     "community_roundup_archive": [
+      {
+        "date": "2026-11-30",
+        "title": "COMMUNITY ROUNDUP: the six-file demand, vault claims, and experiencer testimony",
+        "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six files, renewed coverage of the Pentagon release and an alleged underground-vault plan, fresh sighting posts, and experiencer discussion about timelines and vivid dreams. These are attention signals—not independent confirmation of the underlying claims.",
+        "image_url": "assets/community-roundups/2026-11-30-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
+      },
       {
         "date": "2026-11-29",
         "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
