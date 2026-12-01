@@ -1,33 +1,33 @@
 {
   "meta": {
-    "checked_at": "2026-11-29T22:00:18Z",
+    "checked_at": "2026-12-01T01:01:30Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-11-29T10:00:18Z/2026-11-29T22:00:18Z",
-      "date": "2026-11-29",
-      "title": "COMMUNITY ROUNDUP: Pentagon files, black-triangle reports, and a contact investigation",
-      "lede": "Today's public attention clustered around ABC News coverage of declassified UFO files, a secondary report about a silent black-triangle sighting over military sites, and a NewsNation interview with a scientist investigating alleged UFO contact. These are community and media signals, not independent confirmation of the underlying claims; the official records and full interview context remain the important next checks.",
+      "window": "2026-11-30T13:01:30Z/2026-12-01T01:01:30Z",
+      "date": "2026-12-01",
+      "title": "COMMUNITY ROUNDUP: orbs, old cases, experiencer testimony, and a FOIA aftershock",
+      "lede": "During this edition window, indexed Reddit discussion ranged from alleged orbs over Giza and Boston to a revived Westall case, fresh sighting reports, experiencer accounts, remote-viewing and hybrid-program speculation, and discussion of a reported Pentagon win in a David Grusch FOIA lawsuit. These are community signals and reported claims—not independent confirmation. Public X search returned no attributable post text, and no new official UAP release was independently readable in this scan.",
       "sections": [
         {
-          "heading": "COMMUNITY ROUNDUP: declassified-file coverage is still driving attention",
-          "body": "The strongest current media signal was ABC News' report titled ‘Pentagon releases declassified UFO files from various federal agencies,’ published November 29. The headline verifies that a news organization reported a release; it does not by itself establish the contents, provenance, or interpretation of every file. The official archive and its structured record list remain the verification route.",
+          "heading": "COMMUNITY ROUNDUP: fresh sighting claims, old cases, and the FOIA argument",
+          "body": "The first 10–20 active/relevant threads available through the public news index clustered around alleged orb footage, a reported sighting near Lake Fork, a renewed Westall discussion, and a reported David Grusch FOIA lawsuit outcome. The index establishes discussion and, in the lawsuit thread, a reported legal development; it does not establish that any sighting is anomalous or that the legal report has been independently checked against the court docket.",
           "sources": [
             {
-              "name": "ABC News — Pentagon releases declassified UFO files from various federal agencies",
-              "credit": "Google News RSS result published November 29, 2026 at 16:14 UTC; secondary report, official records not independently reviewed here",
-              "url": "https://news.google.com/rss/search?q=UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+              "name": "Google News index — r/UFOs threads",
+              "credit": "Public index checked December 1, 2026; community discussion and reported claims, not independent verification",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
-              "name": "Fox News — Pentagon releases 40 declassified UFO files with 3 new military videos",
-              "credit": "Article published November 28, 2026 at 11:00 UTC; secondary report read directly, describing the November 20 release rather than a new release in this window",
-              "url": "https://www.foxnews.com/us/flying-saucers-1650-mph-radar-track-skinwalker-ranch-troops-10-wild-finds-unsealed-ufo-files"
+              "name": "Google News index — r/HighStrangeness threads",
+              "credit": "Public index checked December 1, 2026; witness reports and historical-case discussion, not independent corroboration",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
-              "name": "U.S. Department of War — UAP/PURSUE portal",
-              "credit": "Primary-source portal checked November 21, 2026; contents were not independently read in this scan",
-              "url": "https://www.war.gov/UFO/"
+              "name": "Google News index — r/Experiencers threads",
+              "credit": "Public index checked December 1, 2026; personal testimony and interpretation, not controlled evidence",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Scientific American — Pentagon UFO-file coverage",
@@ -47,8 +47,8 @@
           ]
         },
         {
-          "heading": "TRENDING / LOUDEST: black-triangle reports are circulating",
-          "body": "AOL's November 29 report, surfaced in the public Google News index, describes a claimed silent black-triangle sighting over military sites and attributes the discussion to a UAP expert. That is a report about a claim, not evidence that the object was anomalous or that the account is independently corroborated. The item belongs in the community lane until primary records, witness identities, or sensor data are available.",
+          "heading": "TRENDING / LOUDEST: orbs, Giza, Boston, and Westall",
+          "body": "Indexed r/HighStrangeness and r/aliens threads featured alleged orbs over Giza and Boston, a portal-like personal report, a storm video interpreted as a possible falling star, and the long-running Westall case. These are witness reports, commentary, or media artifacts. No sensor record, chain of custody, or independent corroboration was established by this scan.",
           "sources": [
             {
               "name": "AOL.com — ‘Black triangles’ report",
@@ -68,8 +68,8 @@
           ]
         },
         {
-          "heading": "INTERVIEW WATCH: a contact investigation is a community-news event",
-          "body": "NewsNation listed a November 29 Reality Check episode titled ‘Scientist investigating UFO contact says “Something is happening.”’ The public listing establishes the episode and its framing. Without the full transcript and timestamps, the desk does not upgrade the guest's conclusions into facts; the underlying contact claims remain unverified.",
+          "heading": "EXPERIENCER WATCH: sleep paralysis, vivid encounters, and mechanism",
+          "body": "r/Experiencers threads during the window included fresh personal accounts and a direct discussion of whether sleep paralysis, visitation, or both best describes an experience. Those accounts matter as testimony and as material for consciousness-first inquiry, but testimony alone does not settle mechanism. Experience is evidence that someone reports an experience—not automatic evidence for its proposed cause.",
           "sources": [
             {
               "name": "NewsNation — Reality Check with Ross Coulthart",
@@ -84,8 +84,8 @@
           ]
         },
         {
-          "heading": "FUN / INTERESTING: prophecy, edited footage, and the internet's long weekend",
-          "body": "The indexed sample also carried the recurring 2027-contact prediction, edited 'Skinny Bob' footage, and playful UFO posts. These are public claims and community artifacts, not evidence that a prediction will come true or that an edited clip records an anomalous event. Prophecy remains the one field where the calendar is forever being asked to do laboratory work.",
+          "heading": "FUN / INTERESTING: remote viewing, hybrids, and the mythology machine",
+          "body": "The scan also picked up discussion of hybrids, remote viewing, psychic programs, and the recurring question of whether nonhuman intelligence is being imagined as biologically superior. These threads are useful maps of attention and belief, including consciousness-first interpretations; they are not substitutes for provenance, records, or reproducible analysis.",
           "sources": [
             {
               "name": "North Wales Live — V-shaped sighting account",
@@ -100,8 +100,8 @@
           ]
         },
         {
-          "heading": "MEDIA WATCH: current reporting is attributable, not independently confirmed",
-          "body": "The current indexed news sample was dominated by the six-file congressional demand and secondary coverage of the November 20 Pentagon release, including renewed reports about an alleged Nevada vault and 'exotic material.' NASA's public pages were checked; AARO, Defense.gov, and WAR.GOV/UFO were not readable from this scan. No new independently readable primary document or official statement was found that would justify adding a new verified item. A headline is not a transcript, and a report about a claim is not proof of the claim.",
+          "heading": "MEDIA WATCH: no new verifiable development added",
+          "body": "NASA's UAP and news pages were checked. The public news index supplied secondary reports and community links, but no new independently readable primary document or official statement justified adding a verified item. A reported FOIA ruling is a candidate for docket-level follow-up, not a verified desk item from a Reddit headline. A headline is not a transcript, and a report about a claim is not proof of the claim.",
           "sources": [
             {
               "name": "NewsNation — Ross Coulthart briefing report",
@@ -117,7 +117,7 @@
         },
         {
           "heading": "X WATCH: public search supplied no attributable post text",
-          "body": "Public X search for UAP activity during the edition window ending 2026-11-30T01:00:35Z returned the login/onboarding shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist still contains 50 public profile URLs; profile reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
+          "body": "Public X search for UAP activity during the edition window ending 2026-12-01T01:01:30Z returned the login/onboarding shell and exposed no attributable post text or usable timeline for verification. The maintained watchlist contains 50 public profile URLs; all returned HTTP 200 in the profile check. Profile reachability is not evidence that an account posted, endorsed a claim, or supplied evidence. No watchlisted account is credited with a claim in this edition.",
           "sources": [
             {
               "name": "Public X search",
@@ -146,9 +146,9 @@
         {
           "type": "image",
           "title": "Daily roundup editorial infographic",
-          "credit": "The Disclosure Files editorial illustration; visual summary, not evidence.",
-          "url": "assets/community-roundups/2026-11-29-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-11-29-community-roundup.png"
+          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence.",
+          "url": "assets/community-roundups/2026-12-01-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-01-community-roundup.png"
         },
         {
           "type": "image",
@@ -164,9 +164,16 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-11-29-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-12-01-community-roundup.png"
     },
     "community_roundup_archive": [
+      {
+        "date": "2026-12-01",
+        "title": "COMMUNITY ROUNDUP: orbs, old cases, experiencer testimony, and a FOIA aftershock",
+        "lede": "During this edition window, indexed Reddit discussion ranged from alleged orbs over Giza and Boston to a revived Westall case, fresh sighting reports, experiencer accounts, remote-viewing and hybrid-program speculation, and discussion of a reported Pentagon win in a David Grusch FOIA lawsuit. These are community signals and reported claims—not independent confirmation. Public X search returned no attributable post text, and no new official UAP release was independently readable in this scan.",
+        "image_url": "assets/community-roundups/2026-12-01-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence."
+      },
       {
         "date": "2026-11-30",
         "title": "COMMUNITY ROUNDUP: the six-file demand, vault claims, and experiencer testimony",
@@ -200,13 +207,6 @@
         "title": "COMMUNITY ROUNDUP: Release 08 remains the campfire, with a new briefing claim and a Jupiter reality check",
         "lede": "The public index remains centered on the Department of War's reported eighth UAP-file release. During this edition window, indexed Reddit discussion circulated a CBS report about an underground-vault planning document, a post arguing that one supposedly unresolved card identifies Jupiter, and a Skywatcher-related first-person claim. NewsNation also published a report attributing a briefing claim to Ross Coulthart; that is a public media report, not proof that a briefing occurred. Reddit's direct JSON endpoints were unavailable to this scan, and public X search supplied no attributable post text. Community attention is not evidence.",
         "image_url": "assets/community-roundups/2026-11-24-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
-      },
-      {
-        "date": "2026-11-23",
-        "title": "COMMUNITY ROUNDUP: Release 08 meets college credit, orbs, and the usual argument",
-        "lede": "The Department of War's November 20 UAP-file release remains the loudest conversation in the public index, but today's scan added three different flavors of disclosure culture: a Society for UAP Studies college-credit course now taking registrations, a first-person V-shaped sighting report from Wales, and a media account of researchers who say they can summon orbs by intention. The claims are attributed, not upgraded into proof. A NewsNation item also reports Ross Coulthart saying he is confident President Trump is being briefed; the underlying page was not readable here, so that remains an approval-gated alert rather than verified news.",
-        "image_url": "assets/community-roundups/2026-11-23-community-roundup.png",
         "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
       }
     ]
