@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-01T01:01:30Z",
+    "checked_at": "2026-12-01T03:01:25Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
       "window": "2026-11-30T13:01:30Z/2026-12-01T01:01:30Z",
       "date": "2026-12-01",
-      "title": "COMMUNITY ROUNDUP: orbs, old cases, experiencer testimony, and a FOIA aftershock",
-      "lede": "During this edition window, indexed Reddit discussion ranged from alleged orbs over Giza and Boston to a revived Westall case, fresh sighting reports, experiencer accounts, remote-viewing and hybrid-program speculation, and discussion of a reported Pentagon win in a David Grusch FOIA lawsuit. These are community signals and reported claims—not independent confirmation. Public X search returned no attributable post text, and no new official UAP release was independently readable in this scan.",
+      "title": "COMMUNITY ROUNDUP: a 1957 file, Alaska jellyfish debate, and fresh sighting posts",
+      "lede": "This edition's public indexes and secondary coverage put three threads in front: a report about newly discussed files concerning a 1957 encounter off Martha's Vineyard, renewed commentary on the Alaska 'jellyfish' video with a balloon explanation, and fresh Reddit sighting posts from the Netherlands, Buenos Aires, and Georgia. These are reported stories and community signals—not independent confirmation that any object was anomalous.",
       "sections": [
         {
           "heading": "COMMUNITY ROUNDUP: fresh sighting claims, old cases, and the FOIA argument",
-          "body": "The first 10–20 active/relevant threads available through the public news index clustered around alleged orb footage, a reported sighting near Lake Fork, a renewed Westall discussion, and a reported David Grusch FOIA lawsuit outcome. The index establishes discussion and, in the lawsuit thread, a reported legal development; it does not establish that any sighting is anomalous or that the legal report has been independently checked against the court docket.",
+          "body": "Google News indexing during the window surfaced LAmag's report on a 1957 Martha's Vineyard case and several secondary stories revisiting the Alaska 'jellyfish' footage. The Reddit index also surfaced new witness-post titles describing a flickering sphere over Hoeven, lights in formation over Lugano, and a jellyfish-shaped object near Augusta. The index establishes that these topics are circulating; it does not establish the objects' identity, the accuracy of the accounts, or the completeness of any underlying file release.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -169,8 +169,8 @@
     "community_roundup_archive": [
       {
         "date": "2026-12-01",
-        "title": "COMMUNITY ROUNDUP: orbs, old cases, experiencer testimony, and a FOIA aftershock",
-        "lede": "During this edition window, indexed Reddit discussion ranged from alleged orbs over Giza and Boston to a revived Westall case, fresh sighting reports, experiencer accounts, remote-viewing and hybrid-program speculation, and discussion of a reported Pentagon win in a David Grusch FOIA lawsuit. These are community signals and reported claims—not independent confirmation. Public X search returned no attributable post text, and no new official UAP release was independently readable in this scan.",
+        "title": "COMMUNITY ROUNDUP: a 1957 file, Alaska jellyfish debate, and fresh sighting posts",
+        "lede": "This edition's public indexes and secondary coverage put three threads in front: a report about newly discussed files concerning a 1957 encounter off Martha's Vineyard, renewed commentary on the Alaska 'jellyfish' video with a balloon explanation, and fresh Reddit sighting posts from the Netherlands, Buenos Aires, and Georgia. These are reported stories and community signals—not independent confirmation that any object was anomalous.",
         "image_url": "assets/community-roundups/2026-12-01-community-roundup.png",
         "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence."
       },
