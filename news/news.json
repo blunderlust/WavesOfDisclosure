@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-02T01:05:26Z",
+    "checked_at": "2026-12-03T01:00:37Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-01T13:05:26Z/2026-12-02T01:05:26Z",
-      "date": "2026-12-02",
-      "title": "COMMUNITY ROUNDUP: vault scrutiny, Canada hearings, and the evidence argument",
-      "lede": "During this edition window, indexed Reddit discussion clustered around a challenge to the claimed 2009 BAASS vault plan, renewed argument over AARO’s historical report, a claimed “jellyfish” propulsion analysis, and fresh sighting and experiencer posts. Public media also reported that a UFO study has entered Canada’s Parliament with expert hearings expected in 2027; that report was not matched here to an official committee notice. Public X search exposed no attributable post text. These are community signals and reported claims—not independent confirmation.",
+      "window": "2026-12-02T13:01:00Z/2026-12-03T01:00:37Z",
+      "date": "2026-12-03",
+      "title": "COMMUNITY ROUNDUP: Barber preview, Cairo orbs, and the evidence gap",
+      "lede": "During this edition window, indexed Reddit discussion kept circling Rep. Eric Burlison’s reverse-engineering claim while fresh threads focused on an alleged Cairo orb cluster, a Lake Windermere video, a 1968 Minot account, and consciousness-first questions. A Google News result also indexed an X post previewing Jake Barber’s planned public comments about alleged exotic materials. Direct Reddit JSON and public X search did not expose readable post text or usable status links, so no new independently verifiable development was added; these are community signals and reported claims—not confirmation.",
       "sections": [
         {
-          "heading": "REDDIT WATCH: vault claims, historical cases, and fresh posts",
-          "body": "Google News indexing surfaced roughly the first 10–20 active/relevant titles across the requested Reddit communities. r/UFOs discussion included a post challenging the claimed 2009 BAASS underground-vault plan, criticism of AARO’s historical report, Jay Stratton testimony debate, and a post about footage from the recent file release. r/UAP included discussion of Fred Baker/Jake Barber vetting and a claimed S4 location. r/HighStrangeness featured a Paraná flash; r/Experiencers featured dream, synchronicity, and procedure threads; r/aliens included orb, dream, and historical-anomaly discussion. Direct Reddit JSON was blocked to this scan, so indexed titles and links are community signals rather than independently reviewed posts or evidence.",
+          "heading": "REDDIT WATCH: reverse-engineering claims, fresh sightings, and experiencer posts",
+          "body": "Google News indexing surfaced the first roughly 10–20 active/relevant titles across the requested Reddit communities during the window. r/UFOs continued discussion of Burlison’s reverse-engineering claim and added threads about a Lake Windermere jet/UFO report, a 1968 Minot encounter, a Cairo orb cluster, and a consciousness-and-UFOs essay. r/UAP included a Black Vault report about FBI files and a base-shutdown drone swarm. r/HighStrangeness featured an East Germany sky video and consciousness speculation; r/Experiencers featured meditation, regression, orb, remote-viewing, and social-isolation threads; r/aliens included Round Rock, Cairo, dream, and extraterrestrial-mechanism discussions. Direct Reddit JSON was blocked to this scan, so indexed titles and links are community signals rather than independently reviewed posts or evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -80,7 +80,7 @@
         },
         {
           "heading": "TRENDING / LOUD: the jellyfish propulsion argument",
-          "body": "A Reddit-indexed post titled “Jellyfish UAP and Distributed Magnetohydrodynamic Propulsion” revived discussion of the Alaska “jellyfish” video and a technical interpretation. The title is not a peer-reviewed result, and no chain-of-custody or independent sensor record was established by this scan. The strongest conventional question remains what the video geometry, lighting, and platform context permit; the strongest anomalous interpretation remains that the motion or signature deserves technical review rather than ridicule. At present, neither is established.",
+          "body": "The Reddit-indexed “Jellyfish UAP and Distributed Magnetohydrodynamic Propulsion” post remained a prominent technical discussion, while a newer r/UFOs title claimed that Rep. Eric Burlison had finally seen a reverse-engineering program. Neither title establishes a peer-reviewed result or a newly released primary record. The strongest conventional question remains what video geometry, lighting, and platform context permit; the strongest anomalous interpretation is that unusual claims deserve technical review rather than ridicule. At present, neither interpretation is established.",
           "sources": [
             {
               "name": "Google News index — r/UFOs discussion",
@@ -91,16 +91,21 @@
         },
         {
           "heading": "X WATCH: no attributable posts verified",
-          "body": "Public X search for UAP/UFO posts during 2026-12-01T13:05:26Z to 2026-12-02T01:05:26Z returned the public login/onboarding shell without post text, timelines, or usable status links. The maintained watchlist was checked for public profile reachability; no handle was added and no watchlisted account is credited with a claim in this edition.",
+          "body": "Public X search for UAP/UFO posts during 2026-12-02T13:01:00Z to 2026-12-03T01:00:37Z returned the public login/onboarding shell without readable post text, timelines, or usable status links. Google News nevertheless indexed an X result whose title preview said Jake Barber, Rep. Eric Burlison’s UAP adviser, planned to speak this week after interviews about alleged government research into exotic materials. The underlying post and account could not be independently attributed in this scan, so it remains a reported community lead, not a verified development. The maintained watchlist was checked for public profile reachability; no handle was added.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-02T01:05:26Z; public shell exposed no attributable post text or post-like status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-01%20until%3A2026-12-02&src=typed_query"
+              "credit": "Checked 2026-12-02T13:01:00Z; public shell exposed no attributable post text or post-like status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-02%20until%3A2026-12-03&src=typed_query"
+            },
+            {
+              "name": "Google News index — X result preview",
+              "credit": "Indexed 2026-12-03; title preview only, underlying X post not independently attributed or reviewed",
+              "url": "https://news.google.com/rss/search?q=%28UAP+OR+UFO%29+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "Profile URLs checked 2026-12-02T01:05:26Z; no post attribution made",
+              "credit": "Profile URLs checked 2026-12-03T01:00:37Z; no post attribution made",
               "url": "https://x.com/NASA"
             }
           ]
@@ -110,9 +115,9 @@
         {
           "type": "image",
           "title": "Daily roundup editorial infographic",
-          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence.",
-          "url": "assets/community-roundups/2026-12-02-community-roundup.png",
-                    "image_url": "assets/community-roundups/2026-12-02-community-roundup.png"
+          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence.",
+          "url": "assets/community-roundups/2026-12-03-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-03-community-roundup.png"
         },
         {
           "type": "image",
@@ -128,13 +133,13 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-02-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-12-03-community-roundup.png"
     },
     "community_roundup_archive": [
       {
         "date": "2026-12-02",
-        "title": "COMMUNITY ROUNDUP: vault scrutiny, Canada hearings, and the evidence argument",
-        "lede": "During this edition window, indexed Reddit discussion clustered around a challenge to the claimed 2009 BAASS vault plan, renewed argument over AARO’s historical report, a claimed “jellyfish” propulsion analysis, and fresh sighting and experiencer posts. Public media also reported that a UFO study has entered Canada’s Parliament with expert hearings expected in 2027; that report was not matched here to an official committee notice. Public X search exposed no attributable post text. These are community signals and reported claims—not independent confirmation.",
+        "title": "COMMUNITY ROUNDUP: reverse-engineering claims, fresh sightings, and the evidence argument",
+        "lede": "During this edition window, indexed Reddit discussion centered on a claim by Rep. Eric Burlison that he had seen a reverse-engineering program, the previously circulating Alaska “jellyfish” propulsion argument, fresh sky posts, and experiencer discussions about orbs, procedures, dreams, and anomalous perception. Public X search again exposed no attributable post text. No new independently verifiable development was added to the desk; these are community signals and reported claims—not confirmation.",
         "image_url": "assets/community-roundups/2026-12-02-community-roundup.png",
         "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence."
       },
