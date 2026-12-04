@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-03T03:01:30Z",
+    "checked_at": "2026-12-04T01:00:44Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-02T13:01:00Z/2026-12-03T03:01:30Z",
-      "date": "2026-12-03",
-      "title": "COMMUNITY ROUNDUP: Barber preview, materials claims, and the evidence gap",
-      "lede": "During this edition window, indexed coverage and community discussion kept circling Rep. Eric Burlison’s UAP adviser Jake Barber and his reported plan to speak publicly about alleged government research into exotic materials. NewsNation also indexed a report framed around materials that challenge biology, while the wider signal layer continued to include Cairo orbs, a Lake Windermere video, a 1968 Minot account, and consciousness-first questions. The X result remains a title preview rather than an independently reviewed post, and no new official record was verified; these are community signals and reported claims—not confirmation.",
+      "window": "2026-12-03T01:00:44Z/2026-12-04T01:00:44Z",
+      "date": "2026-12-04",
+      "title": "COMMUNITY ROUNDUP: Burlison’s preservation push, Canada’s reported vote, and the evidence gap",
+      "lede": "During this edition window, indexed Reddit discussion clustered around Rep. Eric Burlison’s reported congressional records-preservation requests and extraordinary biological-material claims attributed to adviser Jake Barber. Public reporting also repeated an 11–0 Canadian parliamentary vote, but the underlying U.S. requests and Canadian committee record were not independently readable in this scan. These are reported developments and community signals—not confirmation of exotic materials or anomalous craft.",
       "sections": [
         {
           "heading": "REDDIT WATCH: reverse-engineering claims, fresh sightings, and experiencer posts",
-          "body": "Google News indexing surfaced the first roughly 10–20 active/relevant titles across the requested Reddit communities during the window. r/UFOs continued discussion of Burlison’s reverse-engineering claim and added threads about a Lake Windermere jet/UFO report, a 1968 Minot encounter, a Cairo orb cluster, and a consciousness-and-UFOs essay. r/UAP included a Black Vault report about FBI files and a base-shutdown drone swarm. r/HighStrangeness featured an East Germany sky video and consciousness speculation; r/Experiencers featured meditation, regression, orb, remote-viewing, and social-isolation threads; r/aliens included Round Rock, Cairo, dream, and extraterrestrial-mechanism discussions. Direct Reddit JSON was blocked to this scan, so indexed titles and links are community signals rather than independently reviewed posts or evidence.",
+          "body": "Google News indexing was used to scan roughly the first 10–20 active/relevant titles across the requested Reddit communities during the window. The strongest visible threads concerned Burlison’s reported records-preservation push, alleged biological-material claims attributed to Jake Barber, a Wilmington lights report, remote viewing, experiencer testimony, and consciousness-first discussion. Direct Reddit JSON was not readable in this scan and indexed results can omit context, so these titles are community signals rather than independently reviewed posts or evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -42,8 +42,8 @@
           ]
         },
         {
-          "heading": "CROSS-SOURCE WATCH: Canada’s Parliament enters the conversation",
-          "body": "CTV News and BNN Bloomberg indexed matching reports on December 1 saying a UFO study has entered Canada’s Parliament and that expert hearings are expected in 2027. This is a public-media report, not an official committee notice verified in this scan. It is a candidate for follow-up against the House of Commons committee record; the important distinction is between a reported study and a formally posted mandate, schedule, or witness list.",
+          "heading": "CROSS-SOURCE WATCH: Burlison requests and Canada’s reported vote",
+          "body": "Public indexes carried reports that Rep. Eric Burlison made 13 congressional records-preservation requests and that Canada’s Parliament voted 11–0 to launch a UFO study. Matching headlines establish public reporting, not the contents of the requests or the parliamentary mandate. The next checks are the congressional letters or preservation notices and the House of Commons committee record; no underlying primary record was independently verified in this scan.",
           "sources": [
             {
               "name": "CTV News — indexed report",
@@ -63,8 +63,8 @@
           ]
         },
         {
-          "heading": "EXPERIENCER / CONSCIOUSNESS WATCH: dreams, synchronicity, and mechanism",
-          "body": "The indexed r/Experiencers material included dream-intervention and synchronicity discussions, while r/aliens circulated accounts framed as dreams or encounters. These reports matter as testimony and as material for consciousness-first inquiry, but testimony does not settle mechanism. A dream, visitation, sleep phenomenon, or nonlocal interpretation may be meaningful to the person reporting it; the public record here does not distinguish among those possibilities.",
+          "heading": "EXPERIENCER / CONSCIOUSNESS WATCH: testimony, remote viewing, and mechanism",
+          "body": "The indexed r/Experiencers and r/HighStrangeness material included remembrance, encounter, astral-projection, and remote-viewing discussions. These reports matter as testimony and as material for consciousness-first inquiry, but testimony does not settle mechanism. A dream, visitation, sleep phenomenon, psi interpretation, or ordinary misperception may be meaningful to the person reporting it; the public record here does not distinguish among those possibilities.",
           "sources": [
             {
               "name": "Google News index — r/Experiencers",
@@ -79,8 +79,8 @@
           ]
         },
         {
-          "heading": "TRENDING / LOUD: the jellyfish propulsion argument",
-          "body": "The Reddit-indexed “Jellyfish UAP and Distributed Magnetohydrodynamic Propulsion” post remained a prominent technical discussion, while a newer r/UFOs title claimed that Rep. Eric Burlison had finally seen a reverse-engineering program. Neither title establishes a peer-reviewed result or a newly released primary record. The strongest conventional question remains what video geometry, lighting, and platform context permit; the strongest anomalous interpretation is that unusual claims deserve technical review rather than ridicule. At present, neither interpretation is established.",
+          "heading": "TRENDING / LOUD: biological-material claims",
+          "body": "Several indexed threads repeated claims that biological materials lacking ordinary DNA or RNA are being tested and that one material allegedly has a nonlocal effect on another. The public material reviewed here attributes these statements to a congressional investigation and Barber-related discussion; it does not provide a laboratory report, chain of custody, independent replication, or a primary congressional document. The conventional explanation is that the claims remain unsubstantiated; the strongest anomalous interpretation is that they warrant careful examination rather than ridicule. Neither interpretation is established by this scan.",
           "sources": [
             {
               "name": "Google News index — r/UFOs discussion",
@@ -90,8 +90,8 @@
           ]
         },
         {
-          "heading": "X WATCH: no attributable posts verified",
-          "body": "Public X search for UAP/UFO posts during 2026-12-02T13:01:00Z to 2026-12-03T01:00:37Z returned the public login/onboarding shell without readable post text, timelines, or usable status links. Google News nevertheless indexed an X result whose title preview said Jake Barber, Rep. Eric Burlison’s UAP adviser, planned to speak this week after interviews about alleged government research into exotic materials. The underlying post and account could not be independently attributed in this scan, so it remains a reported community lead, not a verified development. The maintained watchlist was checked for public profile reachability; no handle was added.",
+          "heading": "X WATCH: no attributable watchlist posts verified",
+          "body": "Public X search for UAP/UFO posts during 2026-12-03T01:00:44Z to 2026-12-04T01:00:44Z returned the public shell without readable post text, timelines, or usable status links. The 50-profile watchlist was checked for public profile reachability, but no post text or status link could be attributed to a watchlisted account. X attention is therefore recorded as a lead, not a verified development.",
           "sources": [
             {
               "name": "Public X search",
@@ -116,8 +116,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence.",
-          "url": "assets/community-roundups/2026-12-03-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-03-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-04-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-04-community-roundup.png"
         },
         {
           "type": "image",
@@ -133,9 +133,16 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-03-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-12-04-community-roundup.png"
     },
     "community_roundup_archive": [
+      {
+        "date": "2026-12-03",
+        "title": "COMMUNITY ROUNDUP: Burlison’s preservation push, Canada’s reported vote, and the evidence gap",
+        "lede": "During this edition window, indexed Reddit discussion clustered around Rep. Eric Burlison’s reported congressional records-preservation requests and extraordinary biological-material claims attributed to adviser Jake Barber. Public reporting also repeated an 11–0 Canadian parliamentary vote, but the underlying U.S. requests and Canadian committee record were not independently readable in this scan. These are reported developments and community signals—not confirmation of exotic materials or anomalous craft.",
+        "image_url": "assets/community-roundups/2026-12-03-community-roundup.png",
+        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence."
+      },
       {
         "date": "2026-12-02",
         "title": "COMMUNITY ROUNDUP: reverse-engineering claims, fresh sightings, and the evidence argument",
@@ -162,13 +169,6 @@
         "title": "COMMUNITY ROUNDUP: six withheld files, a fresh file-reading, and the old argument about evidence",
         "lede": "During this edition window, indexed Reddit discussion clustered around reports that lawmakers are pressing the Defense Intelligence Agency over six withheld files, the November Pentagon release, Jay Stratton's reported account, and the familiar consciousness-first and experiencer debates. Direct Reddit JSON was unavailable and public X search exposed no attributable post text, so these are attention signals—not independent confirmation of the underlying claims.",
         "image_url": "assets/community-roundups/2026-11-29-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
-      },
-      {
-        "date": "2026-11-28",
-        "title": "COMMUNITY ROUNDUP: Release 08 fallout, a bunker headline, and the evidence argument",
-        "lede": "During this edition window, public reporting and indexed Reddit discussion clustered around the Pentagon's declassified UFO-file release, sensational interpretations of older AAWSAP/BAASS planning documents, fresh sighting-video threads, and the recurring argument over future-human and consciousness-first explanations. Public X search exposed no attributable post text. These are attention signals and public reports—not independent confirmation of the underlying claims.",
-        "image_url": "assets/community-roundups/2026-11-28-community-roundup.png",
         "credit": "The Disclosure Files editorial illustration / infographic; recreation, not evidence."
       }
     ]
