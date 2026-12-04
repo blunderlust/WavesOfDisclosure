@@ -1,31 +1,31 @@
 {
-  "checked_at": "2026-12-02T01:06:07Z",
+  "checked_at": "2026-12-04T01:04:00Z",
   "sources": [
     {
       "name": "AARO / U.S. Department of Defense",
       "url": "https://www.aaro.mil/",
-      "checked_at": "2026-12-02T01:06:07Z",
+      "checked_at": "2026-12-04T01:04:00Z",
       "status": "http-error",
       "http_status": 403
     },
     {
       "name": "NASA Science",
       "url": "https://science.nasa.gov/uap/",
-      "checked_at": "2026-12-02T01:06:08Z",
+      "checked_at": "2026-12-04T01:04:01Z",
       "status": "reachable",
       "http_status": 200
     },
     {
       "name": "NASA News",
       "url": "https://www.nasa.gov/news/",
-      "checked_at": "2026-12-02T01:06:08Z",
+      "checked_at": "2026-12-04T01:04:01Z",
       "status": "reachable",
       "http_status": 200
     },
     {
       "name": "U.S. Department of Defense",
       "url": "https://www.defense.gov/News/Releases/",
-      "checked_at": "2026-12-02T01:06:09Z",
+      "checked_at": "2026-12-04T01:04:01Z",
       "status": "http-error",
       "http_status": 403
     }
