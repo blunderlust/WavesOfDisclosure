@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-11T01:01:10Z",
-      "window": "2026-12-10T01:01:10Z/2026-12-11T01:01:10Z",
-    "method": "Maintained 50-account watchlist checked during this edition. Public X search returned the login/onboarding shell without readable post text, timelines, or usable status links. All profile URLs returned HTTP 200, but profile reachability is not evidence that an account posted or endorsed a claim. No handles were invented or added; no post attribution was verified.",
+  "checked_at": "2026-12-12T01:00:24Z",
+      "window": "2026-12-11T01:00:24Z/2026-12-12T01:00:24Z",
+    "method": "Maintained 50-account watchlist checked during this edition. Public X search returned the application shell without readable post text, timelines, or usable status links. The 50 profile URLs were retained; profile reachability is not evidence that an account posted or endorsed a claim. No handles were invented or added; no post attribution was verified.",
   "accounts": [
     {
       "handle": "NASA",
