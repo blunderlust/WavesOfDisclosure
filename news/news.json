@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-12T01:00:24Z",
+    "checked_at": "2026-12-13T01:00:32Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-11T01:00:24Z/2026-12-12T01:00:24Z",
-      "date": "2026-12-12",
-      "title": "COMMUNITY ROUNDUP: ninth-tranche details, old cases, and the evidence gap",
-      "lede": "The ninth Department of War UAP-file release remained the only major public development in this desk window. The official title is verifiable through public indexing, while the WAR.GOV/UFO portal remained inaccessible to this scan. Secondary reports described a basketball-sized object near Navy jets, a smoke-like object near a sensitive site, and historical records; Reddit repeated those claims alongside the release and consciousness-first discussion. X search exposed no attributable watchlist posts.",
+      "window": "2026-12-12T01:00:32Z/2026-12-13T01:00:32Z",
+      "date": "2026-12-13",
+      "title": "COMMUNITY ROUNDUP: alien-body claims, congressional friction, and the evidence gap",
+      "lede": "The ninth Department of War file release continued to drive the UAP conversation. Secondary reports and indexed discussion focused on a secondhand alien-body allegation, newly circulated Middle East footage, a Washington 1952 document analysis, and disputes around congressional disclosure work. The official portal remained inaccessible to this scan; public X search exposed only one attributable indexed preview and no usable status link. Nothing here upgrades a reported claim into a verified finding.",
       "sections": [
         {
-          "heading": "REDDIT WATCH: Tranche 9, new footage claims, and experiencer testimony",
-          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the new Department of War release dominating the UAP lane. Titles also circulated a claimed Middle East infrared/daylight video, the Langley AFB/NJ-drone records story, a balloon explanation for the Westall case, historical UFO accounts, and experiencer posts about sleep paralysis, consciousness, dreams, and contact. Direct Reddit JSON and old.reddit returned access blocks, and indexed titles omit post context; these remain community signals and reported claims, not independently reviewed evidence.",
+          "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
+          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the ninth Department of War release still dominating discussion. Threads circulated a claimed 2025 Middle East infrared video, a secondhand Minot alien-body email allegation, a 1952 Washington document analysis, a historical CIA/Project Blue Book discussion, congressional UAPDA and task-force disputes, and a Vanguard-related public dispute. Experiencer and high-strangeness threads continued around channeling, out-of-body experience, dreams, and anomalous perception. Direct Reddit JSON returned access blocks and indexed titles omit post context; these remain community signals and reported claims, not independently reviewed evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -42,8 +42,8 @@
           ]
         },
         {
-          "heading": "VERIFIED DESK: Department of War announces a ninth file release",
-          "body": "A Google News index entry from the U.S. Department of War, timestamped 2026-12-11 13:27:59 UTC, is titled ‘Department of War Publishes Ninth Release of Unidentified Anomalous Phenomena Files on WAR.GOV/UFO.’ That verifies the existence and wording of the public release announcement. The WAR.GOV/UFO page returned an access error in this scan, so the number, format, provenance, and contents of the files are not independently verified here. The release title is not evidence of an exotic explanation.",
+          "heading": "VERIFIED DESK: no new primary-source development cleared the bar",
+          "body": "The ninth Department of War release remains the latest official development located by this desk, but no new primary-source announcement or readable file record was verified during this window. The WAR.GOV/UFO portal returned HTTP 403 again. The release title verifies an official public claim through indexing; it does not verify the contents, provenance, or an exotic explanation.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -111,22 +111,43 @@
           ]
         },
         {
-          "heading": "X WATCH: no attributable watchlist posts verified",
-          "body": "Public X search for UAP/UFO posts during 2026-12-11T01:00:24Z to 2026-12-12T01:00:24Z returned the public application shell without readable post text, timelines, or usable status links. The maintained watchlist contains 50 unique accounts; no post text or status link could be attributed to a watchlisted account in this scan. X attention is therefore not treated as a verified development.",
+          "heading": "REPORTED DEVELOPMENTS: alien-body allegation and competing caution",
+          "body": "NewsNation reported that a newly released file describes the U.S. seizure of a crashed UFO and an alien body in the mid-1960s. Other indexed coverage, including a Nacionale headline and a Ross Coulthart interview preview, characterized the Minot account as a secondhand 2006 email or hearsay. This verifies that the reports were published and that the claim is circulating; it does not verify the alleged recovery, the email's provenance, or any biological material. The strongest conventional reading is uncorroborated hearsay; the strongest anomalous reading is that the underlying records deserve primary-document review. Neither is settled by this desk scan.",
+          "sources": [
+            {
+              "name": "NewsNation — indexed report",
+              "credit": "Public report indexed 2026-12-12; underlying Department of War file not independently readable",
+              "url": "https://news.google.com/rss/search?q=%22US+seized+crashed+UFO%22+%22alien+body%22&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Nacionale — indexed report",
+              "credit": "Public report indexed 2026-12-12; describes the allegation as a secondhand 2006 email",
+              "url": "https://news.google.com/rss/search?q=%22Do+the+new+UFO+files+prove+an+alien+body+at+Minot%22&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "WAR.GOV/UFO",
+              "credit": "Primary-source portal; returned HTTP 403 during the 2026-12-13 check",
+              "url": "https://www.war.gov/UFO/"
+            }
+          ]
+        },
+        {
+          "heading": "X WATCH: one indexed preview, no usable status link",
+          "body": "The public X search page returned the application shell without readable timelines or usable status links. A Google News index preview attributable to @rosscoulthart praised a Washington Post analysis of the PURSUE 09 documents and the 1952 Washington flap; the preview is not a substitute for the original post or article. The maintained watchlist contains 50 unique accounts, and no other watchlisted post was attributable in this scan. X attention is not treated as a verified development.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-11T14:27:09Z; public shell exposed no attributable post text or post-like status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-10%20until%3A2026-12-11&src=typed_query"
+              "credit": "Checked 2026-12-13T01:00:39Z; public shell exposed no readable timeline or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-12%20until%3A2026-12-13&src=typed_query"
             },
             {
               "name": "Google News index — X result preview",
-              "credit": "Indexed 2026-12-03; title preview only, underlying X post not independently attributed or reviewed",
-              "url": "https://news.google.com/rss/search?q=%28UAP+OR+UFO%29+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+              "credit": "Indexed 2026-12-12; preview text attributable to @rosscoulthart, but original status link was not exposed",
+              "url": "https://news.google.com/rss/search?q=site%3Ax.com%2Frosscoulthart+UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "All 50 profile URLs checked 2026-12-11T14:27:09Z; no post attribution made",
+              "credit": "All 50 profile URLs checked 2026-12-13T01:00:39Z; no original post attribution made",
               "url": "https://x.com/NASA"
             }
           ]
@@ -137,8 +158,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence.",
-          "url": "assets/community-roundups/2026-12-12-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-12-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-13-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
         },
         {
           "type": "image",
@@ -154,7 +175,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-12-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-12-13-community-roundup.png"
     },
     "community_roundup_archive": [
       {
