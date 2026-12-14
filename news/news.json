@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-13T01:00:32Z",
+    "checked_at": "2026-12-14T01:01:25Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-12T01:00:32Z/2026-12-13T01:00:32Z",
-      "date": "2026-12-13",
-      "title": "COMMUNITY ROUNDUP: alien-body claims, congressional friction, and the evidence gap",
-      "lede": "The ninth Department of War file release continued to drive the UAP conversation. Secondary reports and indexed discussion focused on a secondhand alien-body allegation, newly circulated Middle East footage, a Washington 1952 document analysis, and disputes around congressional disclosure work. The official portal remained inaccessible to this scan; public X search exposed only one attributable indexed preview and no usable status link. Nothing here upgrades a reported claim into a verified finding.",
+      "window": "2026-12-13T01:01:25Z/2026-12-14T01:01:25Z",
+      "date": "2026-12-14",
+      "title": "COMMUNITY ROUNDUP: the file dump, congressional pressure, and a crowded evidence gap",
+      "lede": "The ninth Department of War file release still supplies the gravitational field. New indexed coverage and Reddit discussion turned toward congressional records demands, the Minot email allegation, a reported 2025 Yellow Sea video, and competing readings of the Washington 1952 documents. Experiencer communities discussed channeling, entity perception, dreams, and altered states. Reddit JSON and the public X search page were not readable as timelines in this scan; community attention is a signal—not proof—and no new primary-source development cleared the verified desk.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
-          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the ninth Department of War release still dominating discussion. Threads circulated a claimed 2025 Middle East infrared video, a secondhand Minot alien-body email allegation, a 1952 Washington document analysis, a historical CIA/Project Blue Book discussion, congressional UAPDA and task-force disputes, and a Vanguard-related public dispute. Experiencer and high-strangeness threads continued around channeling, out-of-body experience, dreams, and anomalous perception. Direct Reddit JSON returned access blocks and indexed titles omit post context; these remain community signals and reported claims, not independently reviewed evidence.",
+          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the file release and congressional pressure at the top of the conversation. r/UFOs titles included lawmakers seeking records, a claim that UAP records are being withheld, analysis of the Washington 1952 documents, a reported Yellow Sea video, and fresh sighting posts. r/HighStrangeness and r/Experiencers leaned toward anomalous perception, channeling, entity encounters, dreams, and altered-state material; r/aliens carried lights, orbs, and disclosure speculation. Direct Reddit JSON returned access blocks and indexed titles omit post context; these are community signals and reported claims, not independently reviewed evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -43,11 +43,11 @@
         },
         {
           "heading": "VERIFIED DESK: no new primary-source development cleared the bar",
-          "body": "The ninth Department of War release remains the latest official development located by this desk, but no new primary-source announcement or readable file record was verified during this window. The WAR.GOV/UFO portal returned HTTP 403 again. The release title verifies an official public claim through indexing; it does not verify the contents, provenance, or an exotic explanation.",
+          "body": "The ninth Department of War release remains the latest official development located by this desk. No newer primary-source announcement or readable file record was verified during this window. The WAR.GOV/UFO portal remains inaccessible to this scan, while AARO and the Defense Department release archive returned access errors; NASA's UAP and news pages were reachable without a new UAP announcement located. The release title verifies an official public claim through indexing; it does not verify the contents, provenance, or an exotic explanation.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
-              "credit": "Official release title indexed 2026-12-11 13:27:59 UTC; portal contents not independently readable in this scan",
+              "credit": "Official release title checked against public indexing 2026-12-14; portal contents not independently readable in this scan",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -91,7 +91,7 @@
         },
         {
           "heading": "REPORTED DEVELOPMENTS: secondary coverage of the ninth release",
-          "body": "During this window, NewsNation and CBS News published/indexed reports describing material attributed to the ninth Department of War release: a basketball-sized object reported near Navy jets and a smoke-like object reported close to the ground near a sensitive national-security site. Other indexed reports referred to 1952 Washington audio and an alleged 1960s Minot AFB crash email. These are published reports about released records, not independent verification of the records' provenance, the observations, or an exotic explanation. The primary portal was not readable during this check.",
+          "body": "During this window, Fox News, NewsNation, CBS News, and other outlets published or indexed reports describing material attributed to the ninth Department of War release: a basketball-sized object near Navy jets, a smoke-like object near a sensitive site, close-encounter records, and the alleged 1960s Minot AFB crash email. Fox's headline says lawmakers launched a probe over egg-shaped objects and levitating-material claims; the accessible public index verifies the report's publication, not a congressional finding or the underlying claims. These are reports about released records, not independent verification of the records' provenance, the observations, or an exotic explanation. The primary portal was not readable during this check.",
           "sources": [
             {
               "name": "NewsNation — indexed report",
@@ -102,6 +102,11 @@
               "name": "CBS News — indexed report",
               "credit": "Public report indexed 2026-12-11; report attribution and headline verified, underlying file not independently reviewed",
               "url": "https://news.google.com/rss/search?q=%22smoke-like+object%22+UFO+CBS&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Fox News — indexed report",
+              "credit": "Public report indexed 2026-12-13; publication and headline verified, lawmakers' alleged probe and underlying claims not independently verified",
+              "url": "https://news.google.com/rss/search?q=%22Lawmakers+launch+UFO+probe%22+%22egg-shaped%22&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "WAR.GOV/UFO",
@@ -137,7 +142,7 @@
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-13T01:00:39Z; public shell exposed no readable timeline or usable status links",
+              "credit": "Checked 2026-12-14T01:01:25Z; public shell exposed no readable timeline or usable status links",
               "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-12%20until%3A2026-12-13&src=typed_query"
             },
             {
@@ -147,7 +152,7 @@
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "All 50 profile URLs checked 2026-12-13T01:00:39Z; no original post attribution made",
+              "credit": "All 50 profile URLs checked 2026-12-14T01:01:25Z; no original post attribution made",
               "url": "https://x.com/NASA"
             }
           ]
@@ -158,8 +163,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence.",
-          "url": "assets/community-roundups/2026-12-13-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-14-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
         },
         {
           "type": "image",
@@ -175,47 +180,66 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-13-community-roundup.png"
+      "hero_image": "assets/community-roundups/2026-12-14-community-roundup.png",
+      "archive": [
+        {
+          "date": "2026-12-13",
+          "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
+        },
+        {
+          "date": "2026-12-12",
+          "image_url": "assets/community-roundups/2026-12-12-community-roundup.png"
+        },
+        {
+          "date": "2026-12-11",
+          "image_url": "assets/community-roundups/2026-12-11-community-roundup.png"
+        },
+        {
+          "date": "2026-12-10",
+          "image_url": "assets/community-roundups/2026-12-10-community-roundup.png"
+        },
+        {
+          "date": "2026-12-09",
+          "image_url": "assets/community-roundups/2026-12-09-community-roundup.png"
+        }
+      ]
     },
     "community_roundup_archive": [
       {
+        "date": "2026-12-13",
+        "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
+      },
+      {
         "date": "2026-12-12",
-        "title": "COMMUNITY ROUNDUP: ninth-tranche details, old cases, and the evidence gap",
-        "lede": "The ninth Department of War UAP-file release remained the only major public development in this desk window. The official title is verifiable through public indexing, while the WAR.GOV/UFO portal remained inaccessible to this scan. Secondary reports described a basketball-sized object near Navy jets, a smoke-like object near a sensitive site, and historical records; Reddit repeated those claims alongside the release and consciousness-first discussion. X search exposed no attributable watchlist posts.",
-        "image_url": "assets/community-roundups/2026-12-12-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence."
+        "image_url": "assets/community-roundups/2026-12-12-community-roundup.png"
       },
       {
         "date": "2026-12-11",
-        "title": "COMMUNITY ROUNDUP: a ninth file release, fresh footage claims, and the evidence gap",
-        "lede": "One public development cleared the desk's narrow verification bar: a Department of War release title, indexed by Google News at 13:27 UTC, says a ninth UAP-files release was published on WAR.GOV/UFO. The portal itself was not readable in this scan, so its contents remain unverified. Reddit discussion clustered around that release, new footage claims, the Langley drone record story, historical cases, and experiencer testimony; X search exposed no attributable watchlist posts.",
-        "image_url": "assets/community-roundups/2026-12-11-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence."
+        "image_url": "assets/community-roundups/2026-12-11-community-roundup.png"
       },
       {
-        "date": "2026-12-03",
-        "title": "COMMUNITY ROUNDUP: Burlison’s preservation push, Canada’s reported vote, and the evidence gap",
-        "lede": "During this edition window, indexed Reddit discussion clustered around Rep. Eric Burlison’s reported congressional records-preservation requests and extraordinary biological-material claims attributed to adviser Jake Barber. Public reporting also repeated an 11–0 Canadian parliamentary vote, but the underlying U.S. requests and Canadian committee record were not independently readable in this scan. These are reported developments and community signals—not confirmation of exotic materials or anomalous craft.",
-        "image_url": "assets/community-roundups/2026-12-03-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence."
+        "date": "2026-12-10",
+        "image_url": "assets/community-roundups/2026-12-10-community-roundup.png"
       },
       {
-        "date": "2026-12-02",
-        "title": "COMMUNITY ROUNDUP: reverse-engineering claims, fresh sightings, and the evidence argument",
-        "lede": "During this edition window, indexed Reddit discussion centered on a claim by Rep. Eric Burlison that he had seen a reverse-engineering program, the previously circulating Alaska “jellyfish” propulsion argument, fresh sky posts, and experiencer discussions about orbs, procedures, dreams, and anomalous perception. Public X search again exposed no attributable post text. No new independently verifiable development was added to the desk; these are community signals and reported claims—not confirmation.",
-        "image_url": "assets/community-roundups/2026-12-02-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence."
-      },
-      {
-        "date": "2026-12-01",
-        "title": "COMMUNITY ROUNDUP: a 1957 file, Alaska jellyfish debate, and fresh sighting posts",
-        "lede": "This edition's public indexes and secondary coverage put three threads in front: a report about newly discussed files concerning a 1957 encounter off Martha's Vineyard, renewed commentary on the Alaska 'jellyfish' video with a balloon explanation, and fresh Reddit sighting posts from the Netherlands, Buenos Aires, and Georgia. These are reported stories and community signals—not independent confirmation that any object was anomalous.",
-        "image_url": "assets/community-roundups/2026-12-01-community-roundup.png",
-        "credit": "The Disclosure Files editorial illustration; AI-assisted recreation, visual summary, not evidence."
+        "date": "2026-12-09",
+        "image_url": "assets/community-roundups/2026-12-09-community-roundup.png"
       }
     ]
   },
   "items": [
+    {
+      "date": "2026-12-13",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT",
+      "headline": "Fox News reports lawmakers are seeking records after the latest UAP file release",
+      "summary": "Fox News reported on December 13, 2026 that lawmakers were launching parallel efforts to seek answers from defense agencies, biodefense laboratories, and aviation officials after the latest Pentagon UAP file release. The public index verifies the report's publication and attributed framing; it does not establish that a formal investigation has begun, that the cited records exist, or that any reported object or material is anomalous.",
+      "source_name": "Fox News",
+      "source_url": "https://news.google.com/rss/search?q=%22Lawmakers+launch+UFO+probe%22+%22egg-shaped%22&hl=en-US&gl=US&ceid=US:en",
+      "related_urls": [
+        "https://www.war.gov/UFO/"
+      ]
+    },
     {
       "date": "2026-12-11",
       "status": "DOCUMENT",
