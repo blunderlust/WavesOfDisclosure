@@ -1,42 +1,42 @@
 {
   "meta": {
-    "checked_at": "2026-12-15T03:05:00Z",
+    "checked_at": "2026-12-15T13:00:33Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-14T13:00:55Z/2026-12-15T03:05:00Z",
+      "window": "2026-12-15T01:00:33Z/2026-12-15T13:00:33Z",
       "date": "2026-12-15",
-      "title": "COMMUNITY ROUNDUP: Washington files, congressional demands, and the internet's usual metaphysics",
-      "lede": "The ninth Department of War release still supplies the conversation's weather. During this edition window, indexed Reddit discussion clustered around a Washington Post analysis of the 1952 Washington flap, Jacques Vallée's criticism of Jonathan Grey, a new UAP research tool, and a Phoenix Lights archival question; coverage also continued to circulate Rep. Glenn Grothman's demand for answers, Jake Barber's biological-material claims, and a report on Ireland's Roscommon UFO hotspot. Experiencer communities discussed body marks, telepathic attack, portals, oversoul ideas, and angel encounters. Direct X timelines and Reddit JSON were not readable in this scan; these are community signals and reported claims, not independently verified developments, and no new primary-source event cleared the verified desk.",
+      "title": "COMMUNITY ROUNDUP: Washington files, interstellar fragments, and experiencer testimony",
+      "lede": "The ninth Department of War release still supplies the conversation's weather. During this edition window, indexed Reddit discussion clustered around the Washington Post's analysis of the 1952 Washington flap, a new UAP research dashboard, the 1976 Tehran incident, a 40,000-report mapping project, and questions about how experiencers document encounters. News coverage also pushed two reported stories: Fox News revisited a 2006 email alleging an alien-body recovery, while NewsNation aired Avi Loeb's argument that recovered meteor fragments could open a path for future UAP research. Experiencer and high-strangeness communities discussed consciousness, astral work, telepathy, angels, OBEs, and possible nonlocal mechanisms. Direct X timelines and Reddit JSON were not readable in this scan; these are community signals and reported claims, not independently verified developments.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
-          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the Washington 1952 documents and the continuing file-release debate at the top of the conversation. r/UFOs titles included a Washington Post analysis, a Jacques Vallée discussion, a UAP research dashboard, the 1976 Tehran incident, and ordinary sighting posts; r/UAP yielded little indexed activity in this window. r/HighStrangeness and r/aliens were not reliably available through the index during this check. r/Experiencers titles leaned toward body marks, telepathic attack, portals, oversoul ideas, and angel encounters. Direct Reddit JSON was blocked or unreadable and indexed titles omit post context; these are community signals and reported claims, not independently reviewed evidence.",
+          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the Washington 1952 documents and the continuing file-release debate at the top of the conversation. r/UFOs titles included a Washington Post analysis, a UAP research dashboard, the 1976 Tehran incident, and a 40,000-report globe; r/UAP yielded little indexed activity in this window. r/HighStrangeness titles included quantum-consciousness and meteor-fragment discussions. r/Experiencers leaned toward documentation, astral/telepathic experiences, OBEs, and predictions about 2027. r/aliens included Washington-file discussion, alleged sightings, and multidimensional/consciousness theories. Direct Reddit JSON was blocked or unreadable and indexed titles omit post context; these are community signals and reported claims, not independently reviewed evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
-              "credit": "Public index checked 2026-12-14; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-15; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/UAP threads",
-              "credit": "Public index checked 2026-12-14; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-15; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/HighStrangeness threads",
-              "credit": "Public index checked 2026-12-14; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-15; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/Experiencers threads",
-              "credit": "Public index checked 2026-12-14; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-15; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/aliens threads",
-              "credit": "Public index checked 2026-12-14; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-15; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -138,12 +138,12 @@
         },
         {
           "heading": "X WATCH: public search shell, no attributable watchlist posts",
-          "body": "The public X search page returned the application shell without readable timelines or usable status links for the 2026-12-14/15 window. Google News indexing surfaced a NewsNation item about Ross Coulthart's reported White House claim, but it did not expose an original X status and the report is not proof of a secret program or investigation. The maintained watchlist contains 50 unique accounts; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains community signal only.",
+          "body": "The public X search page returned the application shell and redirected to a login flow without readable timelines or usable status links for the 2026-12-15 window. The maintained watchlist contains 50 unique accounts; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains community signal only. The Fox and NewsNation items noted elsewhere were found through public news indexing, not verified original X posts.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-15T01:00:41Z; public shell exposed no readable timeline or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-14%20until%3A2026-12-15&src=typed_query"
+              "credit": "Checked 2026-12-15T13:00:33Z; public shell redirected to login and exposed no readable timeline or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-15%20until%3A2026-12-16&src=typed_query"
             },
             {
               "name": "NewsNation report indexed by Google News",
@@ -152,8 +152,24 @@
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "All 50 retained public profile URLs checked 2026-12-15T01:00:41Z; no original post attribution made",
+              "credit": "All 50 retained public profile URLs remain in the maintained watchlist; no original post attribution made during the 2026-12-15 scan",
               "url": "https://x.com/NASA"
+            }
+          ]
+        },
+        {
+          "heading": "REPORTED MEDIA: alien-body email and interstellar fragments",
+          "body": "Two fresh media reports entered the conversation, but neither clears the primary-evidence bar. Fox News reported that the ninth-release material includes a 2006 email to a White House official alleging a U.S. recovery of an alien body near the Canadian border; the report verifies publication and attribution, not the recovery, the email's provenance, or biology. NewsNation reported Avi Loeb's view that fragments recovered from a meteor could create a future avenue for UAP research; that verifies a broadcast report and Loeb's attributed argument, not an extraterrestrial origin or a UAP connection. These are reported developments, kept separate from verified government findings.",
+          "sources": [
+            {
+              "name": "Fox News",
+              "credit": "Report published/indexed 2026-12-15; underlying file and allegation not independently verified",
+              "url": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border"
+            },
+            {
+              "name": "NewsNation — Jesse Weber Live",
+              "credit": "Report indexed 2026-12-15; broadcast claim and interpretation attributed, not independent evidence of UAP or extraterrestrial origin",
+              "url": "https://news.google.com/rss/search?q=%22Bits+of+planet+found+could+be+opening+for+future+UAP+research%22&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         }
@@ -229,6 +245,40 @@
   },
   "items": [
     {
+      "date": "2010-07-07",
+      "status": "CASE FILE",
+      "source_type": "CONTEMPORANEOUS MEDIA / REPORTED OFFICIAL STATEMENT",
+      "headline": "Hangzhou Xiaoshan Airport UFO: the 2010 closure and the evidence limits",
+      "summary": "A source-critical reconstruction of the July 7, 2010 Hangzhou Xiaoshan Airport incident. Contemporary reporting supports an airport disruption associated with an unidentified object; no public radar file, original video, or chain of custody establishes what the object was.",
+      "source_name": "The Disclosure Files case desk",
+      "source_url": "news/articles/hangzhou-xiaoshan-airport-ufo-2010.html",
+      "related_urls": [
+        "https://news.google.com/rss/search?q=Hangzhou+Xiaoshan+airport+UFO+July+2010&hl=en-US&gl=US&ceid=US:en",
+        "https://news.google.com/rss/search?q=CNN+Hangzhou+Xiaoshan+airport+UFO+2010&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT",
+      "headline": "Fox News reports a newly circulated file includes a 2006 email alleging an alien-body recovery",
+      "summary": "Fox News published a December 15, 2026 report saying material attributed to the Department of War's ninth UAP release includes a 2006 email to a White House official alleging that the United States recovered an alien body near the Canadian border. This verifies the publication and the report's attribution; it does not verify the email's provenance, the alleged recovery, biological material, or an extraterrestrial explanation.",
+      "source_name": "Fox News",
+      "source_url": "https://www.foxnews.com/us/ufo-file-includes-2006-email-white-house-official-claiming-us-recovered-alien-body-near-canadian-border",
+      "related_urls": [
+        "https://www.war.gov/UFO/"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "status": "REPORTED",
+      "source_type": "PUBLIC BROADCAST REPORT",
+      "headline": "NewsNation reports Avi Loeb sees meteor fragments as a possible future UAP research lead",
+      "summary": "NewsNation's Jesse Weber Live reported on December 15, 2026 that Avi Loeb considers fragments recovered from a meteor a possible opening for future UAP research. This verifies a public broadcast report and the attributed research argument; it does not establish that the fragments are artificial, extraterrestrial, or connected to UAP.",
+      "source_name": "NewsNation — Jesse Weber Live",
+      "source_url": "https://news.google.com/rss/search?q=%22Bits+of+planet+found+could+be+opening+for+future+UAP+research%22&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
       "date": "2026-12-13",
       "status": "REPORTED",
       "source_type": "PUBLIC MEDIA REPORT",
@@ -244,19 +294,6 @@
       "date": "2026-12-11",
       "status": "DOCUMENT",
       "source_type": "OFFICIAL GOVERNMENT RELEASE / PUBLIC INDEX",
-    {
-      "date": "2010-07-07",
-      "status": "CASE FILE",
-      "source_type": "CONTEMPORANEOUS MEDIA / REPORTED OFFICIAL STATEMENT",
-      "headline": "Hangzhou Xiaoshan Airport UFO: the 2010 closure and the evidence limits",
-      "summary": "A source-critical reconstruction of the July 7, 2010 Hangzhou Xiaoshan Airport incident. Contemporary reporting supports an airport disruption associated with an unidentified object; no public radar file, original video, or chain of custody establishes what the object was.",
-      "source_name": "The Disclosure Files case desk",
-      "source_url": "news/articles/hangzhou-xiaoshan-airport-ufo-2010.html",
-      "related_urls": [
-        "https://news.google.com/rss/search?q=Hangzhou+Xiaoshan+airport+UFO+July+2010&hl=en-US&gl=US&ceid=US:en",
-        "https://news.google.com/rss/search?q=CNN+Hangzhou+Xiaoshan+airport+UFO+2010&hl=en-US&gl=US&ceid=US:en"
-      ]
-    },
       "headline": "Department of War announces a ninth release of UAP files",
       "summary": "A U.S. Department of War release title indexed by Google News at 13:27:59 UTC on December 11, 2026 says the department published a ninth release of unidentified anomalous phenomena files on WAR.GOV/UFO. This verifies the existence and wording of the public announcement. The official portal returned an access error in this scan, so the number, format, provenance, and contents of the files remain unverified; the announcement is not evidence of an exotic explanation.",
       "source_name": "U.S. Department of War / WAR.GOV-UFO portal",
