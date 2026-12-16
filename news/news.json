@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-15T13:00:33Z",
+    "checked_at": "2026-12-16T01:00:57Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-15T01:00:33Z/2026-12-15T13:00:33Z",
-      "date": "2026-12-15",
-      "title": "COMMUNITY ROUNDUP: Washington files, interstellar fragments, and experiencer testimony",
-      "lede": "The ninth Department of War release still supplies the conversation's weather. During this edition window, indexed Reddit discussion clustered around the Washington Post's analysis of the 1952 Washington flap, a new UAP research dashboard, the 1976 Tehran incident, a 40,000-report mapping project, and questions about how experiencers document encounters. News coverage also pushed two reported stories: Fox News revisited a 2006 email alleging an alien-body recovery, while NewsNation aired Avi Loeb's argument that recovered meteor fragments could open a path for future UAP research. Experiencer and high-strangeness communities discussed consciousness, astral work, telepathy, angels, OBEs, and possible nonlocal mechanisms. Direct X timelines and Reddit JSON were not readable in this scan; these are community signals and reported claims, not independently verified developments.",
+      "window": "2026-12-15T13:00:33Z/2026-12-16T01:00:57Z",
+      "date": "2026-12-16",
+      "title": "COMMUNITY ROUNDUP: Release 9 files, alien-body claims, and the experiencer question",
+      "lede": "The ninth Department of War release remains the conversation's weather. Public indexing during this edition window surfaced Reddit discussion about searchable UAP archives, the reported 81-file release, a SCU statement concerning alleged materials, and the perennial argument over whether experiencers owe the public documentation. High-strangeness and experiencer threads ranged from remote viewing and OBEs to 2027 predictions and consciousness-first interpretations. Public X search returned an application shell without readable posts. These are attention signals and reported claims, not independently verified developments.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
-          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the Washington 1952 documents and the continuing file-release debate at the top of the conversation. r/UFOs titles included a Washington Post analysis, a UAP research dashboard, the 1976 Tehran incident, and a 40,000-report globe; r/UAP yielded little indexed activity in this window. r/HighStrangeness titles included quantum-consciousness and meteor-fragment discussions. r/Experiencers leaned toward documentation, astral/telepathic experiences, OBEs, and predictions about 2027. r/aliens included Washington-file discussion, alleged sightings, and multidimensional/consciousness theories. Direct Reddit JSON was blocked or unreadable and indexed titles omit post context; these are community signals and reported claims, not independently reviewed evidence.",
+          "body": "Public indexing of roughly the first 10–20 active/relevant titles across r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens showed the reported Release 9 file count, searchable-document projects, a SCU statement on alleged UAP-related materials, and the question of whether experiencers should document encounters. r/HighStrangeness and r/Experiencers also carried remote-viewing, OBE, astral, telepathy, 2027, and consciousness-oriented discussion. r/aliens leaned toward NHI, plasma, multidimensional, and internet-monitoring theories. Direct Reddit JSON was blocked by Reddit's network policy; indexed titles omit post context. These are community signals and reported claims, not independently reviewed evidence.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -138,7 +138,7 @@
         },
         {
           "heading": "X WATCH: public search shell, no attributable watchlist posts",
-          "body": "The public X search page returned the application shell and redirected to a login flow without readable timelines or usable status links for the 2026-12-15 window. The maintained watchlist contains 50 unique accounts; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains community signal only. The Fox and NewsNation items noted elsewhere were found through public news indexing, not verified original X posts.",
+          "body": "The public X search page returned an application shell without readable timelines or usable status links for the 2026-12-15T13:00Z–2026-12-16T01:00Z window. The maintained watchlist contains 50 unique accounts, all checked for public profile reachability; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains unreported rather than evidence. The media items noted elsewhere came from public news indexing, not verified original X posts.",
           "sources": [
             {
               "name": "Public X search",
@@ -179,8 +179,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-15-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-15-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-16-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-16-community-roundup.png"
         },
         {
           "type": "image",
@@ -196,8 +196,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-15-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-16-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-15",
+          "image_url": "assets/community-roundups/2026-12-15-community-roundup.png"
+        },
         {
           "date": "2026-12-14",
           "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
@@ -213,10 +217,6 @@
         {
           "date": "2026-12-11",
           "image_url": "assets/community-roundups/2026-12-11-community-roundup.png"
-        },
-        {
-          "date": "2026-12-10",
-          "image_url": "assets/community-roundups/2026-12-10-community-roundup.png"
         }
       ]
     },
@@ -479,6 +479,10 @@
   ],
   "archive": [
     {
+      "date": "2026-12-15",
+      "image_url": "assets/community-roundups/2026-12-15-community-roundup.png"
+    },
+    {
       "date": "2026-12-14",
       "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
     },
@@ -493,10 +497,6 @@
     {
       "date": "2026-12-11",
       "image_url": "assets/community-roundups/2026-12-11-community-roundup.png"
-    },
-    {
-      "date": "2026-12-10",
-      "image_url": "assets/community-roundups/2026-12-10-community-roundup.png"
     }
   ]
 }
