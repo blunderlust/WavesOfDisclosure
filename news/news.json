@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2026-12-16T01:00:57Z",
+    "checked_at": "2026-12-16T03:02:10Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-15T13:00:33Z/2026-12-16T01:00:57Z",
+      "window": "2026-12-15T13:00:33Z/2026-12-16T03:02:10Z",
       "date": "2026-12-16",
       "title": "COMMUNITY ROUNDUP: Release 9 files, alien-body claims, and the experiencer question",
-      "lede": "The ninth Department of War release remains the conversation's weather. Public indexing during this edition window surfaced Reddit discussion about searchable UAP archives, the reported 81-file release, a SCU statement concerning alleged materials, and the perennial argument over whether experiencers owe the public documentation. High-strangeness and experiencer threads ranged from remote viewing and OBEs to 2027 predictions and consciousness-first interpretations. Public X search returned an application shell without readable posts. These are attention signals and reported claims, not independently verified developments.",
+      "lede": "The ninth Department of War release remains the conversation's weather. Public indexing during this edition window surfaced Reddit discussion about searchable UAP archives, the reported 81-file release, a SCU statement concerning alleged materials, and the perennial argument over whether experiencers owe the public documentation. A new RTÉ report also put the Roscommon UFO story back into the Irish media cycle ahead of a television programme. High-strangeness and experiencer threads ranged from remote viewing and OBEs to 2027 predictions and consciousness-first interpretations. These are attention signals and reported claims, not independently verified developments.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
@@ -133,6 +133,22 @@
               "name": "WAR.GOV/UFO",
               "credit": "Primary-source portal; returned HTTP 403 during the 2026-12-13 check",
               "url": "https://www.war.gov/UFO/"
+            }
+          ]
+        },
+        {
+          "heading": "REPORTED COMMUNITY NEWS: Roscommon story returns to Irish television",
+          "body": "RTÉ.ie reported that a County Roscommon UFO mystery would feature in a new RTÉ programme, describing the town as one of Europe's UFO hotspots. The report is a public-media development about attention to a local UFO story; it does not independently establish an unusual object, a non-human explanation, or the accuracy of historical witness accounts. The related programme listing and coverage should be treated as reporting and community interest, not as new physical evidence.",
+          "sources": [
+            {
+              "name": "RTÉ.ie",
+              "credit": "Report indexed 2026-12-16 02:41 UTC; public-media coverage of a local UFO story, not independent verification of the underlying claims",
+              "url": "https://news.google.com/rss/search?q=Roscommon+UFO+RT%C3%89+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Roscommon Herald",
+              "credit": "Programme preview indexed 2026-12-15; preview and local interest, not independent evidence of UFO claims",
+              "url": "https://news.google.com/rss/search?q=%22UFO+mystery+in+County+Roscommon%22&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         },
