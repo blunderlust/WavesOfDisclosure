@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2026-12-17T01:01:27Z",
+    "checked_at": "2026-12-17T03:05:00Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
       "window": "2026-12-16T13:01:20Z/2026-12-17T01:01:27Z",
       "date": "2026-12-17",
-      "title": "COMMUNITY ROUNDUP: Release 9 remains the loudest signal; no new verification",
-      "lede": "The ninth Department of War release still dominates the available conversation, but this 12-hour desk check found no new primary-source development that clears the verification bar. Reddit's public endpoints remained inaccessible and public X returned an application shell without readable posts, so the community lane records source limitations and monitored attention—not invented consensus or proof.",
+      "title": "COMMUNITY ROUNDUP: Release 9 coverage expands; claims remain unverified",
+      "lede": "Coverage of the ninth Department of War release expanded overnight, including new secondary reports and a Rutgers announcement of a UFO book in the For Dummies series. This desk check found no new primary-source development that clears the verification bar: the reports verify publication and public attention, not the underlying allegations. Reddit's public endpoints and readable X posts were not available, so the community lane records attributable discussion and limits—not invented consensus or proof.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
@@ -165,6 +165,27 @@
               "name": "WAR.GOV/UFO",
               "credit": "Primary-source portal; returned HTTP 403 during this check",
               "url": "https://www.war.gov/UFO/"
+            }
+          ]
+        },
+        {
+          "heading": "REPORTED MEDIA: release coverage broadens; a UFO book enters the mainstream lane",
+          "body": "Overnight indexing added a Rutgers University announcement that alumnus David J. Hogan has written a UFO title for the For Dummies series, plus a Newsweek report about a White House email alleging an alien recovery. These are public-media developments and attributable claims. The Rutgers announcement does not establish any UFO proposition, while the Newsweek item does not independently verify the email's provenance, the alleged recovery, or biological evidence. The ninth-release material remains a source to inspect, not a verified conclusion.",
+          "sources": [
+            {
+              "name": "Rutgers University",
+              "credit": "Announcement indexed 2026-12-16 22:35 UTC; book/publication announcement, not evidence for UFO claims",
+              "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOXMyU05fX2tEb0hnczFqOHctZlM1bkd3YktzSzBQSW9fV1NMejJwanZITEZ2MElkR1JpUmtnOHZmOWxSQ3hiRDE4T3k1eFZtcDZ5SDZycmRFMWNqanowbXdGSENEcklIc0JrZUNCREdLSm5mZk5qRUFNUFBKY3RvTg?oc=5"
+            },
+            {
+              "name": "Newsweek",
+              "credit": "Report indexed 2026-12-16 14:05 UTC; secondary report of an allegation, underlying file and email provenance not independently verified",
+              "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTVRTUzl3b19rUng4OUlodFQwZ1d2NDRocy1VMVAyMHJCUVJlLWNVVFJjdjRXdjhIOGVkQ3NsZTk5cG9MNkFDSzBCZXhDMjRzY1dKXzRGbDdHaWNlcFV3eGZfN091WlFwUk9Nbi1FdEFPNFF4TXdoTEg4WjBYc2RHeEpYNXpMcXZ1eVJUSHoya2d5TnlhOTRsT3dKRmREdUNGTVFj?oc=5"
+            },
+            {
+              "name": "EarthSky",
+              "credit": "Report indexed 2026-12-16 12:41 UTC; secondary coverage of Release 9, underlying files not independently reviewed",
+              "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNejJVWlMtclpsVTJTNVRhQXlrNFpiU3U2WlFpQVQ5YTBVNFd0TElzWnZrUVhfU2tMMktTeXlPNGczNzNaM2pxTGJGRFNsR3NFNlM3WEhjSVFFZU5Vd2tEbTE1bVhGUGpzVXpmOGtJOU9HVmFiMzZTSXV0eUtuRkhtTWNSS3Y?oc=5"
             }
           ]
         },
