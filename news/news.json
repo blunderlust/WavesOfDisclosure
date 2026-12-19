@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-18T01:00:30Z",
+    "checked_at": "2026-12-19T01:01:00Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-17T13:01:19Z/2026-12-18T01:00:30Z",
-            "date": "2026-12-18",
-            "title": "COMMUNITY ROUNDUP: Release 9 aftershocks, fresh sightings, and consciousness talk",
-            "lede": "The ninth Department of War release continued to dominate attention, while public indexing surfaced discussion of a mysterious object near SOHO, a Ukrainian front-line video, pilots' reported lights, and the familiar argument over what counts as evidence. These are community and media signals, not proof of extraordinary claims. Reddit was checked through public indexing and X's public search returned a login shell; the desk therefore records what can be attributed without pretending visibility is verification.",
+      "window": "2026-12-18T13:01:00Z/2026-12-19T01:01:00Z",
+      "date": "2026-12-19",
+      "title": "COMMUNITY ROUNDUP: Release 9 aftershocks, fresh sightings, and consciousness talk",
+      "lede": "The ninth Department of War release remained the central conversation, with overnight attention turning to a secondary report about 1952 sightings and to fresh Reddit testimony, sky videos, and consciousness-oriented discussion. These are community and media signals, not proof of extraordinary claims. Reddit was checked through public indexing and X's public search returned an application shell; the desk records what can be attributed without pretending visibility is verification.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
-          "body": "The desk checked r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens through public index results, scanning roughly the first active/relevant results where available. The visible conversation clustered around the ninth Department of War release, a post about a mysterious object near the SOHO probe, a Ukrainian front-line video described as a silent disc, reported commercial-pilot lights, and recurring disputes over whistleblowers and evidence. r/HighStrangeness and r/Experiencers also carried historical sky phenomena, meditation, astral projection, psychedelic, and contact testimony. These are community signals and personal reports, not proof.",
+          "body": "The desk checked r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens through public index results, scanning roughly the first active/relevant results where available. The visible conversation clustered around the latest file-release discussion, a reported triangle-shaped light in North Carolina, a claimed Kentucky sighting, a Ukraine video described as a drone with a UFO-like ring, and debate over the NASA/SOHO object story. r/HighStrangeness and r/Experiencers also carried testimony about dreams, astral projection, near-death experience, psi/contact methods, and pre-birth awareness. These are community signals and personal reports, not proof.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -43,7 +43,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-                    "body": "Public indexing during this edition surfaced a noisy but recognizable mix: Release 9 analysis; a claimed mysterious object near SOHO; a Ukrainian military video described by a headline as a silent disc; reported airline-pilot sightings; historical Nuremberg/Basel discussion; and experiencer posts about dreams, meditation, psychedelics, channeling, and contact. X was checked against all 50 maintained public profile URLs, but public search exposed only a login/onboarding shell and no attributable posts. Attention is recorded as attention, not evidence.",
+          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: analysis of the ninth release and 1952 reports; a claimed North Carolina triangle light; a Kentucky sighting; a Ukraine video; discussion of an object near the Sun/SOHO imagery; and experiencer posts about astral projection, near-death experience, dreams, psi, and contact methods. X was checked against all 50 maintained public profile URLs, but public search exposed only an application/login shell and no attributable posts. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -56,9 +56,14 @@
               "url": "https://www.war.gov/UFO/"
             },
             {
-              "name": "Google News result for the official release",
-              "credit": "Public index preserves the official title and timestamp; index entry is not a substitute for the source files",
-              "url": "https://news.google.com/rss/search?q=%22Department+of+War+Publishes+Ninth+Release%22&hl=en-US&gl=US&ceid=US:en"
+              "name": "CBS News — Southwest pilots report",
+              "credit": "Secondary report indexed 2026-12-17 17:31 UTC; attributed pilot testimony, not independent verification",
+              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTJVeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
+            },
+            {
+              "name": "Fox News — Pentagon footage report",
+              "credit": "Secondary report indexed 2026-12-18 03:17 UTC; publication and framing verified, underlying video not independently reviewed",
+              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM3laZmQ1REVlb0EzUmdnN081Zk9mNWxmQk1CZldxcXRnbEMxb3Z0UWJud0thdE5zS3lmelI1WHpwTmNteFVYWUV1ckpBODIyNy14S2h3?oc=5"
             }
           ]
         },
@@ -191,12 +196,12 @@
         },
         {
           "heading": "X WATCH: public search shell, no attributable watchlist posts",
-          "body": "The public X search page returned a login/onboarding shell without readable timelines or usable status links for the 2026-12-17T13:01Z–2026-12-18T01:00Z window. The maintained watchlist contains 50 unique public profile URLs; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains unreported rather than evidence.",
+          "body": "The public X search page returned a login/onboarding shell without readable timelines or usable status links for the 2026-12-18T01:00Z–2026-12-18T13:01Z window. The maintained watchlist contains 50 unique public profile URLs; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains unreported rather than evidence.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-18T01:00:30Z; public shell redirected to login and exposed no readable timeline or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-17%20until%3A2026-12-18&src=typed_query"
+              "credit": "Checked 2026-12-19T01:00:30Z; public application shell exposed no readable timeline or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-18%20until%3A2026-12-19&src=typed_query"
             },
             {
               "name": "NewsNation report indexed by Google News",
@@ -205,7 +210,7 @@
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "All 50 retained public profile URLs remain in the maintained watchlist; no original post attribution made during the 2026-12-18 scan",
+              "credit": "All 50 retained public profile URLs remain in the maintained watchlist; no original post attribution made during the 2026-12-19 scan",
               "url": "https://x.com/NASA"
             }
           ]
@@ -232,8 +237,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-18-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-18-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-19-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
         },
         {
           "type": "image",
@@ -249,8 +254,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-18-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-19-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-19",
+          "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
+        },
         {
           "date": "2026-12-17",
           "image_url": "assets/community-roundups/2026-12-17-community-roundup.png"
@@ -266,10 +275,6 @@
         {
           "date": "2026-12-14",
           "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
-        },
-        {
-          "date": "2026-12-13",
-          "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
         }
       ]
     },
@@ -297,6 +302,39 @@
     ]
   },
   "items": [
+    {
+      "date": "2026-12-18",
+      "status": "REPORTED",
+      "source_type": "SECONDARY MEDIA REPORT",
+      "headline": "U.S. News reports Trump’s latest file release revived public interest in 1952 UFO sightings",
+      "summary": "U.S. News & World Report published a December 18, 2026 report linking renewed attention to 1952 UFO sightings with President Trump’s latest file release. This verifies a secondary report and its framing; it does not independently verify the underlying Department of War records, the historical observations, the report’s characterization of the release, or an anomalous explanation.",
+      "source_name": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmxUWmMxdUNBZHFmU01HVnNfb1NPdUJ2c3U1ZFBKSi1LNVVfUUgwS3JGY1JrZ3BfazUzd0NZQ3R5Y1dQRkZJVTJKaU9jajdSX1VnckQwRXlDQVdDdnlSWnQ4Y1dsZGtZMWI0R0IwYjgxTXhoZzNBOXBiQUQzcmpmWmhxQ3I2TU1BRUhrQl9JTW5EUnd6WnFTZWR1YmtSb1hkbUdLdXBaQkI5dw?oc=5",
+      "related_urls": [
+        "https://www.war.gov/UFO/"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "status": "REPORTED",
+      "source_type": "SECONDARY MEDIA REPORT",
+      "headline": "Fox News reports the Pentagon unveiled another batch of UAP footage",
+      "summary": "A Fox News report indexed at 03:17 UTC on December 18, 2026 says the Pentagon unveiled a new batch of UAP footage. This verifies the publication and its framing; the underlying videos, provenance, metadata, chain of custody, and any official finding were not independently reviewed in this desk scan. The story is a candidate for primary-document follow-up, not evidence of an exotic explanation.",
+      "source_name": "Fox News",
+      "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM3laZmQ1REVlb0EzUmdnN081Zk9mNWxmQk1CZldxcXRnbEMxb3Z0UWJud0thdE5zS3lmelI1WHpwTmNteFVYWUV1ckpBODIyNy14S2h3?oc=5",
+      "related_urls": [
+        "https://www.war.gov/UFO/"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / PILOT TESTIMONY",
+      "headline": "CBS News reports Southwest pilots saw a large object during approach to Chicago Midway",
+      "summary": "CBS News reported at 17:31 UTC on December 17, 2026 that Southwest pilots described seeing a rather large object in their landing lights while approaching Chicago Midway Airport. This verifies a published report and attributed pilot account; it does not verify the object's identity, distance, size, sensor record, air-traffic documentation, or an anomalous explanation.",
+      "source_name": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
+    },
     {
       "date": "2026-12-17",
       "status": "REPORTED",
