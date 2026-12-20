@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2026-12-20T01:01:03Z",
+    "checked_at": "2026-12-20T03:05:00Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
       "window": "2026-12-19T13:01:03Z/2026-12-20T01:01:03Z",
       "date": "2026-12-20",
-      "title": "COMMUNITY ROUNDUP: a solar object, Area 51 arguments, and consciousness talk",
-      "lede": "The overnight conversation clustered around a claimed object moving near the Sun, new circulation of Rep. Eric Burlison's Area 51 interview, a Department of War footage thread, and the less measurable but persistent territory of psi, contact, and experiencer reports. These are community and media signals, not proof of extraordinary claims. Reddit was checked through public indexing; X's public search returned an application shell with no attributable watchlist posts.",
+      "title": "COMMUNITY ROUNDUP: the solar-object story keeps circulating",
+      "lede": "The latest public-index scan is dominated by coverage and discussion of a claimed object seen in SOHO imagery near the Sun, alongside continuing ninth-release, Area 51, and experiencer conversations. The indexed stories document attention and attribution, not proof that the object is anomalous. Reddit was sampled through public indexing; the community lane remains separate from independently verified news.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
@@ -228,6 +228,22 @@
               "name": "NewsNation — Jesse Weber Live",
               "credit": "Report indexed 2026-12-15; broadcast claim and interpretation attributed, not independent evidence of UAP or extraterrestrial origin",
               "url": "https://news.google.com/rss/search?q=%22Bits+of+planet+found+could+be+opening+for+future+UAP+research%22&hl=en-US&gl=US&ceid=US:en"
+            }
+          ]
+        },
+        {
+          "heading": "SOURCE WATCH: a claimed object in SOHO imagery",
+          "body": "Google News indexing on December 19 surfaced multiple reports and social posts about a bright object appearing in SOHO footage near the Sun, with some commentary calling it a UFO and other coverage treating it as an imaging or astronomical question. The scan verifies that the story was published and circulated; it does not verify the object's identity, trajectory, or the interpretation attached to the imagery. The primary visual record and technical context should be checked directly before this becomes a verified-news item.",
+          "sources": [
+            {
+              "name": "NASA SOHO — near-real-time imagery",
+              "credit": "Primary observatory imagery portal; relevant source context, not proof of an anomalous object",
+              "url": "https://soho.nascom.nasa.gov/data/realtime-images.html"
+            },
+            {
+              "name": "Google News — object near Sun coverage",
+              "credit": "Public index checked 2026-12-20; publication and attribution verified, underlying interpretation not independently verified",
+              "url": "https://news.google.com/rss/search?q=%22object+near+the+Sun%22+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         }
