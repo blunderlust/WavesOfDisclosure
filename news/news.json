@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-19T01:01:00Z",
+    "checked_at": "2026-12-20T01:01:03Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-18T13:01:00Z/2026-12-19T01:01:00Z",
-      "date": "2026-12-19",
-      "title": "COMMUNITY ROUNDUP: Release 9 aftershocks, fresh sightings, and consciousness talk",
-      "lede": "The ninth Department of War release remained the central conversation, with overnight attention turning to a secondary report about 1952 sightings and to fresh Reddit testimony, sky videos, and consciousness-oriented discussion. These are community and media signals, not proof of extraordinary claims. Reddit was checked through public indexing and X's public search returned an application shell; the desk records what can be attributed without pretending visibility is verification.",
+      "window": "2026-12-19T13:01:03Z/2026-12-20T01:01:03Z",
+      "date": "2026-12-20",
+      "title": "COMMUNITY ROUNDUP: a solar object, Area 51 arguments, and consciousness talk",
+      "lede": "The overnight conversation clustered around a claimed object moving near the Sun, new circulation of Rep. Eric Burlison's Area 51 interview, a Department of War footage thread, and the less measurable but persistent territory of psi, contact, and experiencer reports. These are community and media signals, not proof of extraordinary claims. Reddit was checked through public indexing; X's public search returned an application shell with no attributable watchlist posts.",
       "sections": [
         {
           "heading": "REDDIT WATCH: alien-body claims, footage, and community disputes",
-          "body": "The desk checked r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens through public index results, scanning roughly the first active/relevant results where available. The visible conversation clustered around the latest file-release discussion, a reported triangle-shaped light in North Carolina, a claimed Kentucky sighting, a Ukraine video described as a drone with a UFO-like ring, and debate over the NASA/SOHO object story. r/HighStrangeness and r/Experiencers also carried testimony about dreams, astral projection, near-death experience, psi/contact methods, and pre-birth awareness. These are community signals and personal reports, not proof.",
+          "body": "The desk checked r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens through public index results, scanning roughly the first active/relevant results where available in the 12-hour window. The visible discussion included a claimed object near the Sun, renewed attention to Rep. Eric Burlison's Area 51 interview, a Department of War Middle East-footage thread, and ordinary sighting/image disputes. HighStrangeness and Experiencers also carried psi, contact, NHI, and personal-encounter discussions. These are community signals and personal reports, not proof.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -43,7 +43,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: analysis of the ninth release and 1952 reports; a claimed North Carolina triangle light; a Kentucky sighting; a Ukraine video; discussion of an object near the Sun/SOHO imagery; and experiencer posts about astral projection, near-death experience, dreams, psi, and contact methods. X was checked against all 50 maintained public profile URLs, but public search exposed only an application/login shell and no attributable posts. Attention is recorded as attention, not evidence.",
+          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: a claimed solar object, Eric Burlison's Area 51 interview, a Department of War Middle East-footage thread, and recurring debate over whether images show unusual craft or familiar artifacts. The Experiencers and HighStrangeness lanes also discussed psi practice, contact, NHI, and consciousness. X was checked against all 50 maintained public profile URLs, but public search exposed only an application/login shell and no attributable posts. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -196,12 +196,12 @@
         },
         {
           "heading": "X WATCH: public search shell, no attributable watchlist posts",
-          "body": "The public X search page returned a login/onboarding shell without readable timelines or usable status links for the 2026-12-18T01:00Z–2026-12-18T13:01Z window. The maintained watchlist contains 50 unique public profile URLs; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains unreported rather than evidence.",
+          "body": "The public X search page returned a login/onboarding shell without readable timelines or usable status links for the 2026-12-19T13:01:03Z–2026-12-20T01:01:03Z window. The maintained watchlist contains 50 unique public profile URLs; profile reachability is not evidence that an account posted or endorsed a claim. No watchlisted post was independently attributable in this scan, so X attention remains unreported rather than evidence.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-19T01:00:30Z; public application shell exposed no readable timeline or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-18%20until%3A2026-12-19&src=typed_query"
+              "credit": "Checked 2026-12-20T01:01:03Z; public application shell exposed no readable timeline or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-19%20until%3A2026-12-20&src=typed_query"
             },
             {
               "name": "NewsNation report indexed by Google News",
@@ -210,7 +210,7 @@
             },
             {
               "name": "X watchlist — 50 public profiles",
-              "credit": "All 50 retained public profile URLs remain in the maintained watchlist; no original post attribution made during the 2026-12-19 scan",
+              "credit": "All 50 retained public profile URLs remain in the maintained watchlist; no original post attribution made during the 2026-12-19 morning scan",
               "url": "https://x.com/NASA"
             }
           ]
@@ -237,8 +237,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-19-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-20-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
         },
         {
           "type": "image",
@@ -254,7 +254,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-19-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-20-community-roundup.png",
       "archive": [
         {
           "date": "2026-12-19",
@@ -280,6 +280,14 @@
     },
     "community_roundup_archive": [
       {
+        "date": "2026-12-20",
+        "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
+      },
+      {
+        "date": "2026-12-19",
+        "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
+      },
+      {
         "date": "2026-12-17",
         "image_url": "assets/community-roundups/2026-12-17-community-roundup.png"
       },
@@ -294,10 +302,6 @@
       {
         "date": "2026-12-14",
         "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
-      },
-      {
-        "date": "2026-12-13",
-        "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
       }
     ]
   },
