@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-21T01:00:45Z",
+    "checked_at": "2026-12-21T03:00:25Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-20T13:01:20Z/2026-12-21T01:00:45Z",
+      "window": "2026-12-20T13:01:20Z/2026-12-21T03:00:25Z",
       "date": "2026-12-21",
-      "title": "COMMUNITY ROUNDUP: UAP Disclosure Act frustration, Barber claims, and a Utah ranch visit",
-      "lede": "The latest public-index scan found Reddit discussion clustered around Rep. Eric Burlison's UAP Disclosure Act, Jake Barber's biological-material claims, a Utah ranch visit by Gov. Spencer Cox, and a new Ross Coulthart interview. The indexed material documents public discussion and publication, not proof that any object, material, or official claim is anomalous. No new independently verified UAP development cleared the desk's evidence bar during this window.",
+      "title": "COMMUNITY ROUNDUP: Pentagon-file retrospectives, a Utah ranch visit, and disclosure debate",
+      "lede": "The latest public-index scan added a Fox News retrospective on unusual Pentagon UFO reports, continuing coverage of Gov. Spencer Cox's Skinwalker Ranch visit, a NewsNation interview preview with Ross Coulthart, and a report about a declassified Indiana encounter. These are public reports and community discussion, not proof that any object, material, or official claim is anomalous. No new independently verified UAP development cleared the desk's evidence bar during this window.",
       "sections": [
         {
           "heading": "REDDIT WATCH: disclosure politics, Barber claims, and old cases",
-          "body": "The desk checked public-index results for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens, sampling roughly the first active/relevant results available in the 12-hour window. The visible r/UFOs discussion included Jake Barber's claims about exotic materials and a new congressional investigation, debate over the Trump administration's opposition to the UAP Disclosure Act, a possible CSIRO/biological-material FOI angle, the Nuremberg 1561 case, and launch-related warnings about ordinary spacecraft being mistaken for UAP. HighStrangeness results leaned toward consciousness, anomalous perception, and encounter discussion. Reddit access itself was not directly readable in this run; these titles came through public Google News indexing and are community signals, not proof.",
+          "body": "The desk checked public-index results for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens, sampling the active/relevant results available in the window. The visible discussion continued to center on Jake Barber's biological-material claims, the UAP Disclosure Act, the Nuremberg 1561 case, and warnings that ordinary spacecraft can be mistaken for UAP. The current Google News scan also surfaced attention around Pentagon-file retrospectives and the Indiana encounter report. Reddit's direct RSS endpoint was blocked in this run; indexed titles remain community signals, not proof.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -43,7 +43,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: frustration over the UAP Disclosure Act, renewed attention to Jake Barber's biological-material and levitation claims, questions about a possible Australian FOI trail, a Utah Skinwalker Ranch visit by Gov. Spencer Cox, and a NewsNation interview preview about congressional setbacks and disclosure in 2027. The consciousness-first lane remained visible in discussion of mind effects, contact interpretations, dreams, and anomalous perception. Public X search returned an application shell with no readable attributable posts; the 50-account watchlist was retained without adding unverified handles. Attention is recorded as attention, not evidence.",
+          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: frustration over the UAP Disclosure Act, renewed attention to Jake Barber's biological-material and levitation claims, a Utah Skinwalker Ranch visit by Gov. Spencer Cox, a NewsNation interview preview about congressional setbacks and disclosure in 2027, and a Fox News listicle revisiting unusual Pentagon reports. A separate indexed report framed a declassified Indiana encounter as unexplained; the underlying records were not reviewed here. Public X search returned no readable attributable posts, so the maintained watchlist was not expanded. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
