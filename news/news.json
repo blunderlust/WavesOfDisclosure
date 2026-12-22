@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-21T03:00:25Z",
+    "checked_at": "2026-12-22T01:01:21Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-20T13:01:20Z/2026-12-21T03:00:25Z",
-      "date": "2026-12-21",
-      "title": "COMMUNITY ROUNDUP: Pentagon-file retrospectives, a Utah ranch visit, and disclosure debate",
-      "lede": "The latest public-index scan added a Fox News retrospective on unusual Pentagon UFO reports, continuing coverage of Gov. Spencer Cox's Skinwalker Ranch visit, a NewsNation interview preview with Ross Coulthart, and a report about a declassified Indiana encounter. These are public reports and community discussion, not proof that any object, material, or official claim is anomalous. No new independently verified UAP development cleared the desk's evidence bar during this window.",
+      "window": "2026-12-21T13:01:22Z/2026-12-22T01:01:21Z",
+      "date": "2026-12-22",
+      "title": "COMMUNITY ROUNDUP: SOHO speculation, fresh sighting posts, and a document-reading mood",
+      "lede": "The latest public-index scan found discussion of a bright object in SOHO imagery, new Reddit sighting posts from Michigan and Florida, a user-led reading of the Department of War's Release 09 PDFs, Jake Barber material claims, and Ross Coulthart's disclosure commentary. These are public reports and community discussion, not proof that any object, document, material, or official claim is anomalous. No new independently verified UAP development cleared the desk's evidence bar during this window.",
       "sections": [
         {
           "heading": "REDDIT WATCH: disclosure politics, Barber claims, and old cases",
-          "body": "The desk checked public-index results for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens, sampling the active/relevant results available in the window. The visible discussion continued to center on Jake Barber's biological-material claims, the UAP Disclosure Act, the Nuremberg 1561 case, and warnings that ordinary spacecraft can be mistaken for UAP. The current Google News scan also surfaced attention around Pentagon-file retrospectives and the Indiana encounter report. Reddit's direct RSS endpoint was blocked in this run; indexed titles remain community signals, not proof.",
+          "body": "The desk checked public-index results for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens, sampling roughly the first active/relevant results available in the window. The visible discussion clustered around a user-led breakdown of the Department of War's Release 09 FAA SkyWatch PDFs, the SOHO object story, new sighting posts describing smooth white spheres over Chocolay Township, Michigan, and a metallic sphere over Port St. John, Florida, plus Jake Barber's material claims and older Australian-record theories. Experiencers also discussed government interest, divination, anomalous homebirth experience, altered states, and consciousness. Reddit's direct endpoints were not readable in this run; indexed titles remain community signals, not proof.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -43,7 +43,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: frustration over the UAP Disclosure Act, renewed attention to Jake Barber's biological-material and levitation claims, a Utah Skinwalker Ranch visit by Gov. Spencer Cox, a NewsNation interview preview about congressional setbacks and disclosure in 2027, and a Fox News listicle revisiting unusual Pentagon reports. A separate indexed report framed a declassified Indiana encounter as unexplained; the underlying records were not reviewed here. Public X search returned no readable attributable posts, so the maintained watchlist was not expanded. Attention is recorded as attention, not evidence.",
+          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: the SOHO object story, community reports of spheres in Michigan and Florida, a claimed line-by-line reading of Release 09 FAA SkyWatch PDFs, Jake Barber's biological-material and levitation claims, and Ross Coulthart's NewsNation comments about investigations said to be happening behind the scenes. The underlying records, imagery context, sighting evidence, and claims were not independently verified here. Public X search returned an application shell with no readable attributable posts, so the maintained 50-account watchlist was not expanded. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -233,7 +233,7 @@
         },
         {
           "heading": "SOURCE WATCH: a claimed object in SOHO imagery",
-          "body": "Google News indexing on December 19 surfaced multiple reports and social posts about a bright object appearing in SOHO footage near the Sun, with some commentary calling it a UFO and other coverage treating it as an imaging or astronomical question. The scan verifies that the story was published and circulated; it does not verify the object's identity, trajectory, or the interpretation attached to the imagery. The primary visual record and technical context should be checked directly before this becomes a verified-news item.",
+          "body": "Google News indexing on December 21 surfaced multiple reports and social posts about a bright object appearing in SOHO footage near the Sun, with some commentary calling it a UFO and other coverage treating it as an imaging or astronomical question. The scan verifies that the story was published and circulated; it does not verify the object's identity, trajectory, or the interpretation attached to the imagery. NASA's SOHO imagery and technical context should be checked directly before this becomes a verified-news item.",
           "sources": [
             {
               "name": "NASA SOHO — near-real-time imagery",
@@ -242,7 +242,7 @@
             },
             {
               "name": "Google News — object near Sun coverage",
-              "credit": "Public index checked 2026-12-21; publication and attribution verified, underlying interpretation not independently verified",
+              "credit": "Public index checked 2026-12-21 13:01 UTC; publication and attribution verified, underlying interpretation not independently verified",
               "url": "https://news.google.com/rss/search?q=%22object+near+the+Sun%22+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -253,8 +253,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-21-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-21-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-22-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
         },
         {
           "type": "image",
@@ -270,8 +270,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-21-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-22-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-21",
+          "image_url": "assets/community-roundups/2026-12-21-community-roundup.png"
+        },
         {
           "date": "2026-12-20",
           "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
@@ -287,10 +291,6 @@
         {
           "date": "2026-12-17",
           "image_url": "assets/community-roundups/2026-12-17-community-roundup.png"
-        },
-        {
-          "date": "2026-12-16",
-          "image_url": "assets/community-roundups/2026-12-16-community-roundup.png"
         }
       ]
     },
