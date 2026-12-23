@@ -1,23 +1,28 @@
 {
   "meta": {
-    "checked_at": "2026-12-22T03:05:00Z",
+    "checked_at": "2026-12-23T01:00:36Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-21T13:01:22Z/2026-12-22T03:05:00Z",
-      "date": "2026-12-22",
-      "title": "COMMUNITY ROUNDUP: SOHO speculation, fresh sighting posts, and a document-reading mood",
-      "lede": "The latest public-index scan found discussion of a bright object in SOHO imagery, new Reddit sighting posts from Michigan and Florida, a user-led reading of the Department of War's Release 09 PDFs, a renewed NURO secrecy discussion, Jake Barber material claims, and Ross Coulthart's disclosure commentary. These are public reports and community discussion, not proof that any object, document, material, or official claim is anomalous. No new independently verified UAP development cleared the desk's evidence bar during this window.",
+      "window": "2026-12-22T13:00:47Z/2026-12-23T01:00:36Z",
+      "date": "2026-12-23",
+      "title": "COMMUNITY ROUNDUP: Galileo caution, Release 09 archaeology, and fresh encounter claims",
+      "lede": "The latest public-index scan found Avi Loeb's caution that the Galileo Project observatory does not confirm the Massachusetts UFO reports, a reported military-helicopter near miss involving a stationary black cylinder, and Reddit discussion of Release 09, the Socorro case, a newly released Harry Reid interview, and consciousness-adjacent experiences. These are attributable public statements and community signals, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
       "sections": [
         {
-          "heading": "LATE REDDIT SIGNAL: NURO secrecy discussion resurfaces",
-          "body": "A Reddit-indexed post appearing at 01:09 UTC on December 22 resurfaced a Liberation Times article about the National Underwater Reconnaissance Office (NURO), emphasizing the office's historical secrecy and alleged sensitivity. This is a community signal about interest in classified-program analogies, not evidence that NURO is connected to UAP, recovered materials, or any current investigation. The underlying article and any claimed connection require separate primary-source review.",
+          "heading": "REDDIT WATCH: Release 09, Socorro, and the old arguments that refuse to die",
+          "body": "Public indexing during the edition window surfaced r/UFO discussion of the National Underwater Reconnaissance Office, a user-led reading of Release 09's W-72 small-object descriptions, a Socorro/Lonnie Zamora evidence review, a full Harry Reid interview, and a report of strange lights. The visible discussion is useful for locating questions and primary-source leads, but it is community signal rather than proof. Direct Reddit endpoints were not readable in this scan, so no thread-level engagement claim is made.",
           "sources": [
             {
-              "name": "Reddit / r/UFO indexed post",
-              "credit": "Public index checked 2026-12-22; community discussion, not independent verification",
-              "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb09NTWFzR0FTZnY5RGxSbWY5VW01cWY2ak1pUkI5X0Y0ZWU1c1BZRHJkbWx3dXdJZHVWRUtsYXJ6NXphVzF2Rkw4ZXQ0clNPNDdTaDhIUmRaNjNZdEpJbElTcVJEWFl0Nm9McU5UMzFPOExUTFc1MkhCNXV1QlZ2bFRGVFkyNEktSDd2ZQ?oc=5"
+              "name": "Google News index — Reddit UAP/HighStrangeness results",
+              "credit": "Public index checked 2026-12-22; community discussion and reported claims, not independent verification",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+OR+site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "International Business Times UK",
+              "credit": "Report indexed 2026-12-22 10:45 UTC; publication and NUFORC attribution verified, underlying witness reports not independently verified",
+              "url": "https://www.ibtimes.co.uk/"
             }
           ]
         },
@@ -54,7 +59,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "Public indexing during this edition surfaced a noisy but recognizable mix: the SOHO object story, community reports of spheres in Michigan and Florida, a claimed line-by-line reading of Release 09 FAA SkyWatch PDFs, Jake Barber's biological-material and levitation claims, and Ross Coulthart's NewsNation comments about investigations said to be happening behind the scenes. The underlying records, imagery context, sighting evidence, and claims were not independently verified here. Public X search returned an application shell with no readable attributable posts, so the maintained 50-account watchlist was not expanded. Attention is recorded as attention, not evidence.",
+          "body": "The cross-platform conversation is circling three lanes: cautious interpretation of the Massachusetts reports after an Avi Loeb/Galileo Project statement; close reading of Department of War Release 09 and older cases such as Socorro; and a new reported helicopter encounter with a stationary black cylinder. Reddit's indexed material also includes experiencer and high-strangeness discussion touching telepathy, altered perception, and other consciousness-first interpretations. Those posts are testimony and interpretation, not controlled evidence about mechanism. Public X search returned an application shell with no readable attributable posts, so the maintained 50-account watchlist was not expanded. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -264,8 +269,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-22-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-23-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
         },
         {
           "type": "image",
@@ -281,8 +286,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-22-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-23-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-22",
+          "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
+        },
         {
           "date": "2026-12-21",
           "image_url": "assets/community-roundups/2026-12-21-community-roundup.png"
@@ -298,10 +307,6 @@
         {
           "date": "2026-12-18",
           "image_url": "assets/community-roundups/2026-12-18-community-roundup.png"
-        },
-        {
-          "date": "2026-12-17",
-          "image_url": "assets/community-roundups/2026-12-17-community-roundup.png"
         }
       ]
     },
@@ -333,6 +338,24 @@
     ]
   },
   "items": [
+    {
+      "date": "2026-12-22",
+      "status": "REPORTED",
+      "source_type": "PUBLIC STATEMENT / SECONDARY MEDIA INDEX",
+      "headline": "Avi Loeb says Galileo Project observatory does not confirm Massachusetts UFO reports",
+      "summary": "Avi Loeb's December 22 Medium post, indexed by Google News, says the Galileo Project observatory does not confirm UFOs above Arlington and Winchester, Massachusetts. This verifies a public statement attributed to Loeb and the project's reported caution; it does not independently resolve the witnesses' reports, identify any object, or prove that the observatory's data are complete. The statement is a useful corrective to claims that the Massachusetts reports already have scientific confirmation.",
+      "source_name": "Avi Loeb / Medium",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTjRmUGRuSmlwSHVNZ1ZDNDV4MHctaFpPUEVncTB3OFZ5TGEwcjEyVG13NnozZU1fOElXWm5td1dCTjhBbjhJRmItXzlmX1BteWlUUEkyNGRtSjFZalVVYUJoVWVQOGVxYmV0a0w0bkZybFhEUzFRdGdIbHByc2dPVkF4ZHg4YWUtY05UOUp6X3N2cTlGTFdOaklvTmRSQ29kSE0wSV9ZbTF5aGI2TUlTT0dQYWFCdkZSWHdDcXI4LUpqSV9uVUJXaTZhQTJYRzdo?oc=5"
+    },
+    {
+      "date": "2026-12-22",
+      "status": "REPORTED",
+      "source_type": "SECONDARY REPORT / ALLEGED AVIATION INCIDENT",
+      "headline": "Liberation Times reports a military helicopter nearly collided with a stationary black cylinder UAP",
+      "summary": "Liberation Times published a report, indexed December 22, saying a U.S. military helicopter nearly collided with a stationary black cylindrical object. This verifies publication and the report's attribution; the underlying witness account, flight records, sensor data, object identity, and chain of custody were not independently reviewed in this scan. It is a candidate for primary-record follow-up, not evidence of an exotic craft.",
+      "source_name": "Liberation Times",
+      "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Kd3JoMTRUQjlYSDFudGZIdHRteWdDN0lBTkZBTEZFaDRTVGlWblhHUGxhSmxqa2VsN25V?oc=5"
+    },
     {
       "date": "2026-12-20",
       "status": "REPORTED",
