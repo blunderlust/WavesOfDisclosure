@@ -7,9 +7,20 @@
       "label": "COMMUNITY DAILY ROUNDUP",
       "window": "2026-12-23T13:00:34Z/2026-12-24T01:00:36Z",
       "date": "2026-12-24",
-      "title": "COMMUNITY ROUNDUP: East China Sea footage, Garcia timeline, and consciousness talk",
-      "lede": "The latest public-index scan found Reddit discussion of a Department of War East China Sea infrared clip, a reported mid-January timeline for House UAP probes, Kecksburg records, and Massachusetts witness accounts. HighStrangeness and Experiencers threads also moved through 2027 disclosure predictions, dreams, telepathy, altered states, and abduction narratives. These are community signals and attributable public discussion, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
+      "title": "COMMUNITY ROUNDUP: East China Sea footage, Garcia timeline, and a new Idaho witness report",
+      "lede": "The latest public-index scan found Reddit discussion of a Department of War East China Sea infrared clip, a reported mid-January timeline for House UAP probes, Kecksburg records, Massachusetts witness accounts, and a local-radio report about a Southern Idaho witness. HighStrangeness and Experiencers threads also moved through 2027 disclosure predictions, dreams, telepathy, altered states, and abduction narratives. These are community signals and attributable public discussion, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
       "sections": [
+        {
+          "heading": "REPORTED COMMUNITY NEWS: Southern Idaho witness account reaches local radio",
+          "body": "A December 24 Google News result from KLIX reported that a Southern Idaho witness described a UFO experience as life-changing. The item is a local-media account of a witness narrative and community attention; it does not independently establish an anomalous craft, the witness's interpretation, or any non-human explanation. The original broadcast/report should be read before treating any details as attributable beyond the station's report.",
+          "sources": [
+            {
+              "name": "News Radio 1310 KLIX",
+              "credit": "Report indexed 2026-12-24 01:32 UTC; witness account reported by local radio, not independent verification",
+              "url": "https://news.google.com/rss/search?q=Southern+Idaho+UFO+Witness+KLIX+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            }
+          ]
+        },
         {
           "heading": "REDDIT WATCH: East China Sea footage, Garcia timeline, and old cases",
           "body": "Public indexing during the edition window surfaced r/UFOs discussion of a Department of War East China Sea infrared clip described as a small dot tracked for 59 seconds without a mission report, a Massachusetts black-triangle witness thread, and a post reporting an incoming House Oversight chair's mid-January UAP timeline. r/UAP discussion returned Kecksburg/NASA-record questions and the same East China Sea footage. These are user posts and reported claims, useful as leads but not independent proof. Direct Reddit JSON endpoints were not readable in this scan, so no thread-level engagement claim is made.",
