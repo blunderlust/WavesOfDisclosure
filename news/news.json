@@ -1,22 +1,22 @@
 {
   "meta": {
-    "checked_at": "2026-12-23T03:00:45Z",
+    "checked_at": "2026-12-24T01:00:36Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-22T13:00:47Z/2026-12-23T03:00:45Z",
-      "date": "2026-12-23",
-      "title": "COMMUNITY ROUNDUP: Galileo caution, Release 09 archaeology, and fresh encounter claims",
-      "lede": "The latest public-index scan found Avi Loeb's caution that the Galileo Project observatory does not confirm the Massachusetts UFO reports, a reported military-helicopter near miss involving a stationary black cylinder, and Reddit discussion of Release 09, the Socorro case, a newly released Harry Reid interview, and consciousness-adjacent experiences. A later 03:00 UTC refresh added indexed coverage of the Kecksburg anniversary, a Korean-paper interpretation of a Daegu video as possibly resembling an RQ-170, and a new replay of pilot testimony near Chicago; these remain reported coverage or community signals, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
+      "window": "2026-12-23T13:00:34Z/2026-12-24T01:00:36Z",
+      "date": "2026-12-24",
+      "title": "COMMUNITY ROUNDUP: East China Sea footage, Garcia timeline, and consciousness talk",
+      "lede": "The latest public-index scan found Reddit discussion of a Department of War East China Sea infrared clip, a reported mid-January timeline for House UAP probes, Kecksburg records, and Massachusetts witness accounts. HighStrangeness and Experiencers threads also moved through 2027 disclosure predictions, dreams, telepathy, altered states, and abduction narratives. These are community signals and attributable public discussion, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
       "sections": [
         {
-          "heading": "REDDIT WATCH: Release 09, Socorro, and the old arguments that refuse to die",
-          "body": "Public indexing during the edition window surfaced r/UFO discussion of the National Underwater Reconnaissance Office, a user-led reading of Release 09's W-72 small-object descriptions, a Socorro/Lonnie Zamora evidence review, a full Harry Reid interview, and a report of strange lights. The visible discussion is useful for locating questions and primary-source leads, but it is community signal rather than proof. Direct Reddit endpoints were not readable in this scan, so no thread-level engagement claim is made.",
+          "heading": "REDDIT WATCH: East China Sea footage, Garcia timeline, and old cases",
+          "body": "Public indexing during the edition window surfaced r/UFOs discussion of a Department of War East China Sea infrared clip described as a small dot tracked for 59 seconds without a mission report, a Massachusetts black-triangle witness thread, and a post reporting an incoming House Oversight chair's mid-January UAP timeline. r/UAP discussion returned Kecksburg/NASA-record questions and the same East China Sea footage. These are user posts and reported claims, useful as leads but not independent proof. Direct Reddit JSON endpoints were not readable in this scan, so no thread-level engagement claim is made.",
           "sources": [
             {
               "name": "Google News index — Reddit UAP/HighStrangeness results",
-              "credit": "Public index checked 2026-12-22; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-24 01:00 UTC; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+OR+site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -59,11 +59,11 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "The cross-platform conversation is circling three lanes: cautious interpretation of the Massachusetts reports after an Avi Loeb/Galileo Project statement; close reading of Department of War Release 09 and older cases such as Socorro; and a new reported helicopter encounter with a stationary black cylinder. Reddit's indexed material also includes experiencer and high-strangeness discussion touching telepathy, altered perception, and other consciousness-first interpretations. Those posts are testimony and interpretation, not controlled evidence about mechanism. Public X search returned an application shell with no readable attributable posts, so the maintained 50-account watchlist was not expanded. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public-indexed discussion in the edition window clustered around a user-led reading of Department of War East China Sea footage, a Kecksburg records argument, Massachusetts witness testimony, and a Reddit post reporting that incoming Oversight chair Rep. Robert Garcia said UAP probes would continue with a mid-January timeline. The latter remains a community-reported claim until the original interview or committee notice is read. HighStrangeness and Experiencers threads also discussed 2027 disclosure predictions, dreams, telepathy, altered states, abduction narratives, and consciousness-first interpretations. These are testimony and interpretation, not controlled evidence about mechanism. Public X search returned an application shell with no readable attributable posts; the maintained 50-account watchlist was retained and no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
-              "credit": "Official release title checked against public indexing 2026-12-14; portal contents not independently readable in this scan",
+              "credit": "Official release title retained from public indexing checked 2026-12-24; portal contents not independently readable in this scan",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -85,7 +85,7 @@
         },
         {
           "heading": "EXPERIENCER / CONSCIOUSNESS WATCH: testimony, remote viewing, and mechanism",
-          "body": "The indexed r/Experiencers and r/HighStrangeness material included remembrance, encounter, astral-projection, and remote-viewing discussions. These reports matter as testimony and as material for consciousness-first inquiry, but testimony does not settle mechanism. A dream, visitation, sleep phenomenon, psi interpretation, or ordinary misperception may be meaningful to the person reporting it; the public record here does not distinguish among those possibilities.",
+          "body": "The indexed r/Experiencers and r/HighStrangeness material included dreams, altered-state reports, telepathy, astral projection, remote viewing, and predictions about 2027. These reports matter as testimony and as material for consciousness-first inquiry, but testimony does not settle mechanism. A dream, visitation, sleep phenomenon, psi interpretation, or ordinary misperception may be meaningful to the person reporting it; the public record here does not distinguish among those possibilities.",
           "sources": [
             {
               "name": "Google News index — r/Experiencers",
@@ -269,8 +269,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-23-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-24-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-24-community-roundup.png"
         },
         {
           "type": "image",
@@ -286,8 +286,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-23-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-24-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-23",
+          "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
+        },
         {
           "date": "2026-12-22",
           "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
@@ -303,10 +307,6 @@
         {
           "date": "2026-12-19",
           "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
-        },
-        {
-          "date": "2026-12-18",
-          "image_url": "assets/community-roundups/2026-12-18-community-roundup.png"
         }
       ]
     },
@@ -663,24 +663,24 @@
   ],
   "archive": [
     {
-      "date": "2026-12-15",
-      "image_url": "assets/community-roundups/2026-12-15-community-roundup.png"
+      "date": "2026-12-23",
+      "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
     },
     {
-      "date": "2026-12-14",
-      "image_url": "assets/community-roundups/2026-12-14-community-roundup.png"
+      "date": "2026-12-22",
+      "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
     },
     {
-      "date": "2026-12-13",
-      "image_url": "assets/community-roundups/2026-12-13-community-roundup.png"
+      "date": "2026-12-21",
+      "image_url": "assets/community-roundups/2026-12-21-community-roundup.png"
     },
     {
-      "date": "2026-12-12",
-      "image_url": "assets/community-roundups/2026-12-12-community-roundup.png"
+      "date": "2026-12-20",
+      "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
     },
     {
-      "date": "2026-12-11",
-      "image_url": "assets/community-roundups/2026-12-11-community-roundup.png"
+      "date": "2026-12-19",
+      "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
     }
   ]
 }
