@@ -1058,7 +1058,7 @@ function initStore() {
 // 5. News Desk data and rendering
 async function loadNewsData() {
   try {
-    const response = await fetch('news/news.json?v=8958317', { cache: 'no-store' });
+    const response = await fetch('news/news.json?v=20f8fb4', { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const payload = await response.json();
     NEWS_ITEMS = Array.isArray(payload.items) ? payload.items : [];
