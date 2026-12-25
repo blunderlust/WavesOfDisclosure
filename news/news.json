@@ -1,33 +1,33 @@
 {
   "meta": {
-    "checked_at": "2026-12-24T01:00:36Z",
+    "checked_at": "2026-12-25T01:00:53Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-23T13:00:34Z/2026-12-24T01:00:36Z",
-      "date": "2026-12-24",
-      "title": "COMMUNITY ROUNDUP: East China Sea footage, Garcia timeline, and a new Idaho witness report",
-      "lede": "The latest public-index scan found Reddit discussion of a Department of War East China Sea infrared clip, a reported mid-January timeline for House UAP probes, Kecksburg records, Massachusetts witness accounts, and a local-radio report about a Southern Idaho witness. HighStrangeness and Experiencers threads also moved through 2027 disclosure predictions, dreams, telepathy, altered states, and abduction narratives. These are community signals and attributable public discussion, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
+      "window": "2026-12-24T13:00:53Z/2026-12-25T01:00:53Z",
+      "date": "2026-12-25",
+      "title": "COMMUNITY ROUNDUP: disclosure criticism, old records, and experiencer testimony",
+      "lede": "The latest public-index scan found discussion of Al Jazeera's criticism of the Trump administration's UFO-disclosure standards, a Reddit post about Department of the Navy UAP records, a Skunk Works historical thread, and fresh personal reports in r/Experiencers and r/aliens. These are community signals and attributable public discussion, not proof of an anomalous object or exotic explanation. No new independently verified UAP finding cleared the desk's evidence bar during this window.",
       "sections": [
         {
-          "heading": "REPORTED COMMUNITY NEWS: Southern Idaho witness account reaches local radio",
-          "body": "A December 24 Google News result from KLIX reported that a Southern Idaho witness described a UFO experience as life-changing. The item is a local-media account of a witness narrative and community attention; it does not independently establish an anomalous craft, the witness's interpretation, or any non-human explanation. The original broadcast/report should be read before treating any details as attributable beyond the station's report.",
+          "heading": "REPORTED MEDIA DISCUSSION: Al Jazeera questions the disclosure standard",
+          "body": "Al Jazeera published a December 24 report asking whether the current UFO-transparency push is genuine disclosure or political distraction. Its description says critics believe the Trump administration has lowered standards for sorting sighting reports. This verifies a public report and its framing, not the existence of a new UAP finding, a government conclusion, or the merits of every criticism. It is useful context for the politics of disclosure, not evidence about what unidentified objects are.",
           "sources": [
             {
-              "name": "News Radio 1310 KLIX",
-              "credit": "Report indexed 2026-12-24 01:32 UTC; witness account reported by local radio, not independent verification",
-              "url": "https://news.google.com/rss/search?q=Southern+Idaho+UFO+Witness+KLIX+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+              "name": "Al Jazeera",
+              "credit": "Report published 2026-12-24; public analysis and attributed criticism, not independent verification of UAP claims",
+              "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure"
             }
           ]
         },
         {
-          "heading": "REDDIT WATCH: East China Sea footage, Garcia timeline, and old cases",
-          "body": "Public indexing during the edition window surfaced r/UFOs discussion of a Department of War East China Sea infrared clip described as a small dot tracked for 59 seconds without a mission report, a Massachusetts black-triangle witness thread, and a post reporting an incoming House Oversight chair's mid-January UAP timeline. r/UAP discussion returned Kecksburg/NASA-record questions and the same East China Sea footage. These are user posts and reported claims, useful as leads but not independent proof. Direct Reddit JSON endpoints were not readable in this scan, so no thread-level engagement claim is made.",
+          "heading": "REDDIT WATCH: Navy records, Skunk Works history, and fresh reports",
+          "body": "Google's public index surfaced r/UAP discussion of a Department of the Navy UAP records series and a Skunk Works/UFO historical thread. r/UFOs results included a post about alleged 1984 cosmonaut testimony, a Manteca sighting post, and an Avi Loeb interview about possible 2027 disclosure and the absence of confirmed evidence for alien craft. r/Experiencers and r/aliens results centered on personal encounter, dream, healing, portal, and disclosure testimony. These are user posts and reported claims, useful as leads but not independent proof. Direct Reddit JSON endpoints were not readable in this scan, so no thread-level engagement claim is made.",
           "sources": [
             {
               "name": "Google News index — Reddit UAP/HighStrangeness results",
-              "credit": "Public index checked 2026-12-24 01:00 UTC; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2026-12-25 01:00 UTC; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+OR+site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -70,11 +70,11 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public-indexed discussion in the edition window clustered around a user-led reading of Department of War East China Sea footage, a Kecksburg records argument, Massachusetts witness testimony, and a Reddit post reporting that incoming Oversight chair Rep. Robert Garcia said UAP probes would continue with a mid-January timeline. The latter remains a community-reported claim until the original interview or committee notice is read. HighStrangeness and Experiencers threads also discussed 2027 disclosure predictions, dreams, telepathy, altered states, abduction narratives, and consciousness-first interpretations. These are testimony and interpretation, not controlled evidence about mechanism. Public X search returned an application shell with no readable attributable posts; the maintained 50-account watchlist was retained and no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public-indexed discussion in the edition window clustered around Department of the Navy UAP records, the Skunk Works historical question, alleged cosmonaut testimony, and local sighting posts. r/Experiencers and r/aliens also carried personal accounts involving dreams, healing, portals, and encounter narratives. Those reports are testimony and interpretation, not controlled evidence about mechanism; consciousness-first readings may be meaningful avenues of inquiry without being established explanations. Al Jazeera's public report supplied the main wider-media discussion: whether disclosure is improving public access or lowering evidentiary standards. Public X search returned an application shell with no readable attributable posts; the maintained 50-account watchlist was retained and no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
-              "credit": "Official release title retained from public indexing checked 2026-12-24; portal contents not independently readable in this scan",
+              "credit": "Official release title retained from prior public indexing; portal contents not independently readable in this scan",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -227,8 +227,8 @@
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-20T01:01:03Z; public application shell exposed no readable timeline or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-20%20until%3A2026-12-21&src=typed_query"
+              "credit": "Checked 2026-12-25T01:00:53Z; public application shell exposed no readable timeline or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-24%20until%3A2026-12-25&src=typed_query"
             },
             {
               "name": "NewsNation report indexed by Google News",
@@ -279,9 +279,9 @@
         {
           "type": "image",
           "title": "Daily roundup editorial infographic",
-          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, visual summary of community discussion, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-24-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-24-community-roundup.png"
+          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based on this roundup text, not evidence and not a depiction of verified events.",
+          "url": "assets/community-roundups/2026-12-25-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
         },
         {
           "type": "image",
@@ -297,8 +297,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-24-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-25-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-24",
+          "image_url": "assets/community-roundups/2026-12-24-community-roundup.png"
+        },
         {
           "date": "2026-12-23",
           "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
@@ -314,10 +318,6 @@
         {
           "date": "2026-12-20",
           "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
-        },
-        {
-          "date": "2026-12-19",
-          "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
         }
       ]
     },
