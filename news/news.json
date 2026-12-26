@@ -1,15 +1,36 @@
 {
   "meta": {
-    "checked_at": "2026-12-25T01:00:53Z",
+    "checked_at": "2026-12-26T03:00:42Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-24T13:00:53Z/2026-12-25T03:00:32Z",
-      "date": "2026-12-25",
-      "title": "COMMUNITY ROUNDUP: Pentagon file release dominates the holiday discussion",
-      "lede": "The strongest public development in this window is ABC News' report that the Pentagon released declassified UFO files from multiple federal agencies. The indexed coverage is reportable news, but the underlying files and any extraordinary interpretation still require direct primary-document review. Community discussion also continues around the release, Al Jazeera's disclosure-standard criticism, and personal encounter testimony.",
+      "window": "2026-12-25T13:00:42Z/2026-12-26T03:00:42Z",
+      "date": "2026-12-26",
+      "title": "COMMUNITY ROUNDUP: new Pentagon-file coverage intensifies the release debate",
+      "lede": "Today's public discussion is being driven by fresh secondary coverage of the Pentagon's reported UFO-file releases, including stories about a Yellow Sea object and other unusual encounters. Those headlines establish reporting and attention, not independently verified findings: the official archive and underlying records still need direct review.",
       "sections": [
+        {
+          "heading": "REPORTED MEDIA DEVELOPMENT: new coverage describes Pentagon-file encounters",
+          "body": "Fresh Google News results include Fox News coverage of the Pentagon's 2026 UFO-file releases, plus reports from Korean outlets describing a video or record concerning a star-shaped or hexagonal anomaly over the Yellow Sea. The indexed headlines and publication dates establish that these reports are circulating; they do not independently verify the underlying video, the reported 772 km/h estimate, the object's identity, or the provenance and completeness of the files. The official archive remains the necessary next check.",
+          "sources": [
+            {
+              "name": "Fox News",
+              "credit": "Public report indexed 2026-12-25 12:00 UTC; secondary coverage, underlying files not independently reviewed",
+              "url": "https://news.google.com/rss/search?q=UFO+UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "News1 / Korean media coverage",
+              "credit": "Public report indexed 2026-12-26 02:18 UTC; headline and attribution observed in Google News RSS, underlying video not independently reviewed",
+              "url": "https://news.google.com/rss/search?q=UFO+UAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "U.S. Department of War UAP/PURSUE portal",
+              "credit": "Primary archive to check against the reported release; this roundup does not treat secondary headlines as document verification",
+              "url": "https://www.war.gov/UFO/"
+            }
+          ]
+        },
         {
           "heading": "REPORTED MEDIA DEVELOPMENT: ABC News says Pentagon released declassified UFO files",
           "body": "ABC News published a December 24 report titled ‘Pentagon releases declassified UFO files from various federal agencies.’ That establishes a public report about an alleged or reported release; it does not, by itself, establish the contents, provenance, completeness, or implications of the files. A secondary Starlust.org headline separately described a reported 2005 encounter involving a ‘smoke-like’ object. Until the official archive or documents are directly reviewed, this remains reported media coverage rather than independently verified evidence of an anomalous object.",
@@ -296,8 +317,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-25-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-26-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-26-community-roundup.png"
         },
         {
           "type": "image",
@@ -313,7 +334,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-25-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-26-community-roundup.png",
       "archive": [
         {
           "date": "2026-12-24",
