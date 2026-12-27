@@ -1,18 +1,18 @@
 {
   "meta": {
-    "checked_at": "2026-12-26T03:00:42Z",
+    "checked_at": "2026-12-27T01:01:30Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-25T13:00:42Z/2026-12-26T03:00:42Z",
-      "date": "2026-12-26",
-      "title": "COMMUNITY ROUNDUP: new Pentagon-file coverage intensifies the release debate",
-      "lede": "Today's public discussion is being driven by fresh secondary coverage of the Pentagon's reported UFO-file releases, including stories about a Yellow Sea object and other unusual encounters. Those headlines establish reporting and attention, not independently verified findings: the official archive and underlying records still need direct review.",
+      "window": "2026-12-26T01:01:30Z/2026-12-27T01:01:30Z",
+      "date": "2026-12-27",
+      "title": "COMMUNITY ROUNDUP: Yellow Sea file coverage and a congressional UAP inquiry lead the conversation",
+      "lede": "The last day brought a fresh wave of secondary reporting about a reported star-shaped object in Pentagon UAP files and a Fox 13 report describing lawmakers weighing foreign espionage, secret U.S. technology, and non-human explanations. The reporting is real; the underlying files, video, and any conclusion about the object remain a separate question.",
       "sections": [
         {
-          "heading": "REPORTED MEDIA DEVELOPMENT: new coverage describes Pentagon-file encounters",
-          "body": "Fresh Google News results include Fox News coverage of the Pentagon's 2026 UFO-file releases, plus reports from Korean outlets describing a video or record concerning a star-shaped or hexagonal anomaly over the Yellow Sea. The indexed headlines and publication dates establish that these reports are circulating; they do not independently verify the underlying video, the reported 772 km/h estimate, the object's identity, or the provenance and completeness of the files. The official archive remains the necessary next check.",
+          "heading": "REPORTED MEDIA DEVELOPMENT: Yellow Sea file coverage expands",
+          "body": "Fresh Google News results include Korean reports describing a star-shaped or hexagonal anomaly over the Yellow Sea in U.S. defense files, alongside a Fox 13 Tampa Bay report on the broader congressional investigation. The indexed headlines and publication dates establish that these reports are circulating; they do not independently verify the video, any speed estimate, the object's identity, or the provenance and completeness of the files. The official archive remains the necessary next check and returned HTTP 403 during this desk scan.",
           "sources": [
             {
               "name": "Fox News",
@@ -75,8 +75,8 @@
           ]
         },
         {
-          "heading": "REDDIT WATCH: disclosure politics, Barber claims, and old cases",
-          "body": "The desk checked public-index results for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens, sampling roughly the first active/relevant results available in the window. The visible discussion clustered around a user-led breakdown of the Department of War's Release 09 FAA SkyWatch PDFs, the SOHO object story, new sighting posts describing smooth white spheres over Chocolay Township, Michigan, and a metallic sphere over Port St. John, Florida, plus Jake Barber's material claims and older Australian-record theories. Experiencers also discussed government interest, divination, anomalous homebirth experience, altered states, and consciousness. Reddit's direct endpoints were not readable in this run; indexed titles remain community signals, not proof.",
+          "heading": "REDDIT WATCH: speculation, source criticism, and encounter testimony",
+          "body": "Public-index results sampled roughly the first active/relevant threads surfaced for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens. The visible discussion included criticism of investigative rigor, a claim about CIA-funded podcasters, a sunrise-photo object, a historical UFO/Antarctica theory, a 1960 Minnesota encounter, recurring-dream discussion, a silent-sphere report, and a clip of Jeremy Corbell discussing 2027 craft claims. r/Experiencers material included altered-state and dream discussion. These are user posts and reported claims, useful as leads but not proof; direct Reddit JSON endpoints remained unreadable, so no engagement ranking is asserted.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -107,7 +107,7 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public-indexed discussion in the edition window clustered around Department of the Navy UAP records, the Skunk Works historical question, alleged cosmonaut testimony, and local sighting posts. r/Experiencers and r/aliens also carried personal accounts involving dreams, healing, portals, and encounter narratives. Those reports are testimony and interpretation, not controlled evidence about mechanism; consciousness-first readings may be meaningful avenues of inquiry without being established explanations. Al Jazeera's public report supplied the main wider-media discussion: whether disclosure is improving public access or lowering evidentiary standards. Public X search returned an application shell with no readable attributable posts; the maintained 50-account watchlist was retained and no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public-indexed discussion in this window clustered around source criticism, alleged government/media relationships, fresh sighting photos and videos, older historical cases, and personal encounter or dream testimony. A Corbell clip about 2027 craft claims also circulated. The testimony and interpretations may matter as material for consciousness-first inquiry, but they do not establish mechanism; ordinary misperception, sleep phenomena, storytelling, and anomalous possibilities remain distinct hypotheses. X public search returned only an application shell with no readable attributable posts or usable status links. The maintained 50-account watchlist was retained at 50 profiles; no handles were added and no X post was promoted into a reported development. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
@@ -382,6 +382,15 @@
     ]
   },
   "items": [
+    {
+      "date": "2026-12-26",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / CONGRESSIONAL INVESTIGATION",
+      "headline": "Fox 13 Tampa Bay reports lawmakers are weighing foreign espionage, secret U.S. technology, and non-human claims in a UFO investigation",
+      "summary": "Fox 13 Tampa Bay published a December 26 report describing a congressional UFO investigation weighing foreign espionage, secret U.S. technology, and non-human explanations. This verifies a public report and its attributed framing; it does not establish that a formal investigation has reached a finding, that the underlying UAP files or testimony are authentic, or that any non-human claim is supported. The report is a candidate for primary congressional-record follow-up, not evidence of an exotic explanation.",
+      "source_name": "FOX 13 Tampa Bay",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU2RaalhpTU92a1p4akpieFJxUGx5X3k4dVpOdEM5UWRjdWxXVm41SmlvUTlnRkFNWkh3dklmMnY2NjhtRkxDSHlhTVhGT0dUNnY4Ung1RjRvenhpcTBmZnRicDZWTklUVFFtd0I3dFdIQTdSQ3kzWVVsZ2YxS1VyT3ZiLU9wVDllalEzVGN6SkdjaTBKNEJFNktFeDRIb0tZak9iU3FzVTViekpKLS02WFRHRHp5LW4zbmFlSlBOc3Buenp0ZkpVZdIBzgFBVV95cUxPMVF2U2tVVmlCZktyTzZDYlBpOUVKLVhXZ3dIX3RpZWViMmcyLVU3cHR0Z19WUWhnSk1Hc00tRmY4MGtuNnRDZVZ5RVgzWmxGY01uQU0ycnk3S3hnTkRuQ1lNSEZtZ1diTFZLaGVlTXdLa0hjeDlWbFVRaVdTZmcxRmdVc3BoU0tHS1FuQy1GM3U1UDg4OTY0WGRLOXBOaHBYbExpMHdKRjZRZUhzaDU5ZlRzcTBIa0lWMGZRRENXYXVhRGMzNV9pUTAyNlk0Zw?oc=5"
+    },
     {
       "date": "2026-12-22",
       "status": "REPORTED",
