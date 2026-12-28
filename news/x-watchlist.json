@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-12T01:00:24Z",
-      "window": "2026-12-11T01:00:24Z/2026-12-12T01:00:24Z",
-    "method": "Maintained 50-account watchlist checked during this edition. Public X search returned the application shell without readable post text, timelines, or usable status links. The 50 profile URLs were retained; profile reachability is not evidence that an account posted or endorsed a claim. No handles were invented or added; no post attribution was verified.",
+      "checked_at": "2026-12-28T01:02:00Z",
+                  "window": "2026-12-27T01:02:00Z/2026-12-28T01:02:00Z",
+                  "method": "Maintained 50-account watchlist checked for this edition. Public X search returned an application shell with no readable timeline, attributable posts, or usable status links. The existing 50 profile URLs were retained; no handles were invented or added. No watchlisted post was independently readable in this scan, so X discussion was not promoted into a reported development. Profile reachability is not evidence that an account posted or endorsed a claim.",
   "accounts": [
     {
       "handle": "NASA",
