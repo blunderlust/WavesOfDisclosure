@@ -1,27 +1,27 @@
 {
   "meta": {
-    "checked_at": "2026-12-28T01:02:00Z",
+    "checked_at": "2026-12-29T01:00:29Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-27T01:02:00Z/2026-12-28T01:02:00Z",
-      "date": "2026-12-28",
-      "title": "COMMUNITY ROUNDUP: Reddit weighs old footage, fresh sightings, and the disclosure clock",
-      "lede": "The last day produced no independently verified UAP development for the News Desk. Publicly indexed Reddit discussion instead clustered around a disputed Instagram clip, a red-orange object reported near Lake Michigan, Hessdalen lights, older footage, and the familiar 2027 disclosure countdown. The claims are leads and conversation, not evidence by repetition.",
+      "window": "2026-12-28T01:00:29Z/2026-12-29T01:00:29Z",
+      "date": "2026-12-29",
+      "title": "COMMUNITY ROUNDUP: Reddit revisits old cases while experiencers debate consciousness",
+      "lede": "The last day produced no independently verified UAP development for the News Desk. Publicly indexed Reddit discussion instead clustered around Westall, Rendlesham, Milton Keynes sighting reports, a 2026 retrospective, Varginha speculation, and experiencer conversations about dreams, visions, and pre-incarnation. The claims are leads and conversation, not evidence by repetition.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
-          "body": "Public indexing surfaced r/UFOs threads asking whether an Instagram clip has been debunked, discussing UFO running lights, and reporting a large red-orange object apparently moving from the horizon toward Lake Michigan on December 26. Another thread asked whether a filmed object was the ISS. These are user-posted claims and questions; no original media, metadata, aviation record, or independent identification was established in this scan.",
+          "body": "Public indexing surfaced r/UFOs discussion of an alleged new Defence FOIA record concerning the Westall petition, a Milton Keynes sighting report, a documentary about military-base sightings in the Netherlands, and a retrospective of 2026 UAP stories. The indexed material establishes that users were discussing these subjects; it does not establish the alleged FOIA contents, identify the objects, or authenticate the underlying media.",
           "sources": [
             {
               "name": "Google News index — r/UFOs",
-              "credit": "Public index checked 2026-12-28; Reddit discussion and user claims, not independent verification",
+              "credit": "Public index checked 2026-12-29; Reddit discussion and user claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/UAP",
-              "credit": "Public index checked 2026-12-28; no independently verified development identified",
+              "credit": "Public index checked 2026-12-29; no independently verified development identified",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -33,16 +33,16 @@
         },
         {
           "heading": "REDDIT WATCH: Hessdalen, disclosure timing, and old material",
-          "body": "The other indexed r/UFOs discussion included the long-running Hessdalen lights question, a post asking why 2027 has arrived in the conversation without visible disclosure, and a resurfaced 2003 video. r/aliens discussion leaned toward introductory case recommendations, older encounter-story comparisons, and disclosure speculation. The topics show what the communities are discussing; they do not establish a new event or settle the underlying cases.",
+          "body": "Other indexed discussion returned a 46-year Rendlesham anniversary thread, a historical Varginha theory involving a cow as alleged bait, and r/aliens questions about alleged encounter testimony and non-human information. These are historical cases and community interpretations, not new evidence or settled explanations.",
           "sources": [
             {
               "name": "Google News index — r/HighStrangeness",
-              "credit": "Public index checked 2026-12-28; community discussion, not independent verification",
+              "credit": "Public index checked 2026-12-29; community discussion, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/aliens",
-              "credit": "Public index checked 2026-12-28; community discussion, not independent verification",
+              "credit": "Public index checked 2026-12-29; community discussion, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -64,12 +64,12 @@
           "sources": [
             {
               "name": "Google News index — r/Experiencers",
-              "credit": "Public index checked 2026-12-28; personal testimony and interpretation, not controlled evidence",
+              "credit": "Public index checked 2026-12-29; personal testimony and interpretation, not controlled evidence",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — Reddit communities",
-              "credit": "Public index checked 2026-12-28; indexed community threads sampled, direct Reddit JSON was blocked",
+              "credit": "Public index checked 2026-12-29; indexed community threads sampled, direct Reddit JSON was blocked",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+OR+site%3Areddit.com%2Fr%2FUAP+OR+site%3Areddit.com%2Fr%2FHighStrangeness+OR+site%3Areddit.com%2Fr%2FExperiencers+OR+site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -107,16 +107,16 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of disputed clips, a reported red-orange object near Lake Michigan, Hessdalen lights, older footage, the 2027 disclosure clock, and consciousness-first ideas about contact and anomalous experience. X public search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained 50-account watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of the Westall petition, Rendlesham, Milton Keynes sightings, a 2026 retrospective, Varginha, and consciousness-first questions about dreams, visions, neurodiversity, and pre-incarnation. X public search returned an application/login shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained 50-account watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "U.S. Department of War — Google News index entry",
-              "credit": "Primary archive checked 2026-12-28; returned HTTP 403, so no new official release was independently verified",
+              "credit": "Primary archive checked 2026-12-29; returned HTTP 403, so no new official release was independently verified",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "WAR.GOV/UFO",
-              "credit": "Primary-source portal checked 2026-12-28; returned HTTP 403",
+              "credit": "Primary-source portal checked 2026-12-29; returned HTTP 403",
               "url": "https://www.war.gov/UFO/"
             },
             {
@@ -317,8 +317,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-28-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-28-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-29-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
         },
         {
           "type": "image",
@@ -334,8 +334,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-28-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-29-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-29",
+          "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
+        },
         {
           "date": "2026-12-28",
           "image_url": "assets/community-roundups/2026-12-28-community-roundup.png"
@@ -351,14 +355,14 @@
         {
           "date": "2026-12-25",
           "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
-        },
-        {
-          "date": "2026-12-24",
-          "image_url": "assets/community-roundups/2026-12-24-community-roundup.png"
         }
       ]
     },
     "community_roundup_archive": [
+      {
+        "date": "2026-12-29",
+        "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
+      },
       {
         "date": "2026-12-28",
         "image_url": "assets/community-roundups/2026-12-28-community-roundup.png"
@@ -374,10 +378,6 @@
       {
         "date": "2026-12-25",
         "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
-      },
-      {
-        "date": "2026-12-24",
-        "image_url": "assets/community-roundups/2026-12-24-community-roundup.png"
       }
     ]
   },
