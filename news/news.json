@@ -1,22 +1,22 @@
 {
   "meta": {
-    "checked_at": "2026-12-29T03:00:25Z",
+    "checked_at": "2026-12-30T01:02:14Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-28T01:00:29Z/2026-12-29T01:00:29Z",
-      "date": "2026-12-29",
-      "title": "COMMUNITY ROUNDUP: Reddit revisits old cases as French-report coverage circulates",
-      "lede": "The last day produced no independently verified UAP development for the News Desk. Publicly indexed discussion clustered around Westall, Rendlesham, Milton Keynes sighting reports, a 2026 retrospective, Varginha speculation, experiencer conversations about dreams and pre-incarnation, and coverage of a French report's disputed interpretation of unidentified sightings. These are leads, reporting, and conversation—not evidence by repetition.",
+      "window": "2026-12-29T13:01:31Z/2026-12-30T01:02:14Z",
+      "date": "2026-12-30",
+      "title": "COMMUNITY ROUNDUP: Reddit debates Barber coverage, old cases, and consciousness questions",
+      "lede": "The edition window produced one notable reported media development: The Washington Post and The Independent examined Rep. Eric Burlison's UAP adviser Jake Barber, while the underlying retrieval claims remain unverified. Publicly indexed Reddit discussion ranged from the Espevaer mystery and Roswell yearbook material to Barber/Burlison coverage, Cash-Landrum, David Adair, ontological shock, and consciousness-first speculation. These are reported publications and community signals—not proof by repetition.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
-          "body": "Public indexing surfaced r/UFOs discussion of an alleged new Defence FOIA record concerning the Westall petition, a Milton Keynes sighting report, a documentary about military-base sightings in the Netherlands, and a retrospective of 2026 UAP stories. The indexed material establishes that users were discussing these subjects; it does not establish the alleged FOIA contents, identify the objects, or authenticate the underlying media.",
+          "body": "Public indexing surfaced r/UFOs discussion of the Espevaer mystery, a Roswell AFB yearbook, a Washington Post article about Jake Barber and Eric Burlison, 2027 speculation, David Adair's testimony, and a Robert Bigelow interview excerpt. The index establishes that users were discussing these subjects; it does not authenticate the media, verify the historical claims, or turn a podcast excerpt into a verified statement of fact.",
           "sources": [
             {
               "name": "Google News index — r/UFOs",
-              "credit": "Public index checked 2026-12-29; Reddit discussion and user claims, not independent verification",
+              "credit": "Public index checked 2026-12-29 13:01 UTC; Reddit discussion and user claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -33,7 +33,7 @@
         },
         {
           "heading": "REDDIT WATCH: Hessdalen, disclosure timing, and old material",
-          "body": "Other indexed discussion returned a 46-year Rendlesham anniversary thread, a historical Varginha theory involving a cow as alleged bait, and r/aliens questions about alleged encounter testimony and non-human information. These are historical cases and community interpretations, not new evidence or settled explanations.",
+          "body": "Other indexed discussion returned Cash-Landrum anniversary material, David Adair's alleged conscious-engine testimony, five silent orbs over Seoul, ontological-shock discussion, and questions about whether unusual experiences are better understood through mind, matter, or both. These are historical cases, testimony, and community interpretations—not new evidence or settled explanations.",
           "sources": [
             {
               "name": "Google News index — r/HighStrangeness",
@@ -60,7 +60,7 @@
         },
         {
           "heading": "REDDIT WATCH: consciousness-first discussion",
-          "body": "r/Experiencers indexing included posts arguing for consciousness outside a purely brain-based model, discussing unusual abilities aboard spacecraft, early memory, Christmas encounters, and whether people would deliberately pursue altered states in hopes of contact. That is meaningful testimony and interpretation for a consciousness-first beat, but it is not controlled evidence of a mechanism. Ordinary sleep, memory, suggestion, and storytelling remain live alternatives alongside psi or other anomalous interpretations.",
+          "body": "r/Experiencers indexing included posts about pre-incarnation agreements, visions and dreams, neurodiversity, recurring visitors, and whether an unusual experience should be treated as more than a dream. That is meaningful testimony and interpretation for a consciousness-first beat, but it is not controlled evidence of a mechanism. Ordinary sleep, memory, suggestion, and storytelling remain live alternatives alongside psi or other anomalous interpretations.",
           "sources": [
             {
               "name": "Google News index — r/Experiencers",
@@ -107,16 +107,21 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of the Westall petition, Rendlesham, Milton Keynes sightings, a 2026 retrospective, Varginha, and consciousness-first questions about dreams, visions, neurodiversity, and pre-incarnation. X public search returned an application/login shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained 50-account watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of the Espevaer mystery, a Roswell yearbook, the Washington Post's Barber/Burlison coverage, Cash-Landrum, David Adair, silent orbs, and monist or consciousness-first interpretations. Public X search returned an application/login shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained 50-account watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
+              "name": "Public X search",
+              "credit": "Checked 2026-12-30 01:02 UTC; application/login shell exposed no readable attributable posts or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-29%20until%3A2026-12-30&src=typed_query"
+            },
+            {
               "name": "U.S. Department of War — Google News index entry",
-              "credit": "Primary archive checked 2026-12-29; returned HTTP 403, so no new official release was independently verified",
+              "credit": "Primary/archive search checked 2026-12-29; no new official release was independently verified",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "WAR.GOV/UFO",
-              "credit": "Primary-source portal checked 2026-12-29; returned HTTP 403",
+              "credit": "Primary-source portal checked 2026-12-29; inaccessible to this scan",
               "url": "https://www.war.gov/UFO/"
             },
             {
@@ -297,7 +302,7 @@
         },
         {
           "heading": "SOURCE WATCH: a claimed object in SOHO imagery",
-          "body": "Google News indexing on December 21 surfaced multiple reports and social posts about a bright object appearing in SOHO footage near the Sun, with some commentary calling it a UFO and other coverage treating it as an imaging or astronomical question. The scan verifies that the story was published and circulated; it does not verify the object's identity, trajectory, or the interpretation attached to the imagery. NASA's SOHO imagery and technical context should be checked directly before this becomes a verified-news item.",
+          "body": "Google News indexing on December 29 surfaced EarthSky's explainer, ‘How to make a UFO: Strange SOHO video explained,’ alongside continuing reports and social posts about a bright object in SOHO footage near the Sun. EarthSky's publication verifies a new secondary explanation and its framing; it does not by itself establish the object's identity, trajectory, or settle every interpretation of the imagery. NASA's SOHO imagery and technical context remain the primary check, so this stays SOURCE WATCH rather than becoming a verified UAP finding.",
           "sources": [
             {
               "name": "NASA SOHO — near-real-time imagery",
@@ -306,7 +311,7 @@
             },
             {
               "name": "Google News — object near Sun coverage",
-              "credit": "Public index checked 2026-12-21 13:01 UTC; publication and attribution verified, underlying interpretation not independently verified",
+              "credit": "Public index checked 2026-12-29 13:01 UTC; EarthSky publication and framing verified, underlying interpretation not independently verified",
               "url": "https://news.google.com/rss/search?q=%22object+near+the+Sun%22+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -317,8 +322,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-29-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-30-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-30-community-roundup.png"
         },
         {
           "type": "image",
@@ -334,7 +339,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-29-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-30-community-roundup.png",
       "archive": [
         {
           "date": "2026-12-29",
@@ -382,6 +387,18 @@
     ]
   },
   "items": [
+    {
+      "date": "2026-12-29",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / CONGRESSIONAL STAFF APPOINTMENT",
+      "headline": "The Washington Post and The Independent examine Jake Barber's role as a congressman's UAP adviser",
+      "summary": "The Washington Post and The Independent published December 29 reports about Rep. Eric Burlison's UAP adviser Jake Barber, whose public retrieval claims have not been established by primary records or independent corroboration. The reports verify the publications and the public controversy around the appointment; they do not verify recovered craft, non-human material, or the claims attributed to Barber. This is a candidate for congressional-record and source-document follow-up, not evidence of an exotic explanation.",
+      "source_name": "The Washington Post / The Independent",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ0N4MHJsSDl1c24zMlVXNDJMV19WRTV4M015ck1vTnozM1ZZTDJma2ZTbjZneTNaMElzTW1WMEF1ZmZ1TmptdmhVMndxVHV3ZEFpaUx1WlFveXdjenpWUkhFMUswSDR3ekEwZy1TeE9YazE5bFh3MVpsdk9IaXUzZEJWOTNGNG5uQjJuckFBbUdwSE5UVmFTRElCX0R3dXIwdXFTTHpQZ1h3clh1dFVMVVQwSmNhOHNE?oc=5",
+      "related_urls": [
+        "https://news.google.com/rss/search?q=Jake+Barber+Eric+Burlison+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+      ]
+    },
     {
       "date": "2026-12-26",
       "status": "REPORTED",
@@ -716,24 +733,24 @@
   ],
   "archive": [
     {
-      "date": "2026-12-23",
-      "image_url": "assets/community-roundups/2026-12-23-community-roundup.png"
+      "date": "2026-12-29",
+      "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
     },
     {
-      "date": "2026-12-22",
-      "image_url": "assets/community-roundups/2026-12-22-community-roundup.png"
+      "date": "2026-12-28",
+      "image_url": "assets/community-roundups/2026-12-28-community-roundup.png"
     },
     {
-      "date": "2026-12-21",
-      "image_url": "assets/community-roundups/2026-12-21-community-roundup.png"
+      "date": "2026-12-27",
+      "image_url": "assets/community-roundups/2026-12-27-community-roundup.png"
     },
     {
-      "date": "2026-12-20",
-      "image_url": "assets/community-roundups/2026-12-20-community-roundup.png"
+      "date": "2026-12-26",
+      "image_url": "assets/community-roundups/2026-12-26-community-roundup.png"
     },
     {
-      "date": "2026-12-19",
-      "image_url": "assets/community-roundups/2026-12-19-community-roundup.png"
+      "date": "2026-12-25",
+      "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
     }
   ]
 }
