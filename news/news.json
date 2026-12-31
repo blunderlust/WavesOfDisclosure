@@ -1,22 +1,22 @@
 {
   "meta": {
-    "checked_at": "2026-12-30T01:02:14Z",
+    "checked_at": "2026-12-31T01:00:22Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-29T13:01:31Z/2026-12-30T01:02:14Z",
-      "date": "2026-12-30",
-      "title": "COMMUNITY ROUNDUP: Reddit debates Barber coverage, old cases, and consciousness questions",
-      "lede": "The edition window produced one notable reported media development: The Washington Post and The Independent examined Rep. Eric Burlison's UAP adviser Jake Barber, while the underlying retrieval claims remain unverified. Publicly indexed Reddit discussion ranged from the Espevaer mystery and Roswell yearbook material to Barber/Burlison coverage, Cash-Landrum, David Adair, ontological shock, and consciousness-first speculation. These are reported publications and community signals—not proof by repetition.",
+      "window": "2026-12-30T13:01:03Z/2026-12-31T01:00:22Z",
+      "date": "2026-12-31",
+      "title": "COMMUNITY ROUNDUP: Reddit revisits Leslie Kean, old cases, and consciousness questions",
+      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed Reddit discussion of Leslie Kean's response to questions about Jonathan Grey, a reconstruction of the Nimitz encounter, Department of War Yellow Sea footage, old cases, and fresh experiencer reports. Public X search again exposed no readable attributable posts. These are public publications and community signals—not proof by repetition.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
-          "body": "Public indexing surfaced r/UFOs discussion of the Espevaer mystery, a Roswell AFB yearbook, a Washington Post article about Jake Barber and Eric Burlison, 2027 speculation, David Adair's testimony, and a Robert Bigelow interview excerpt. The index establishes that users were discussing these subjects; it does not authenticate the media, verify the historical claims, or turn a podcast excerpt into a verified statement of fact.",
+          "body": "Public indexing during this edition surfaced r/UFOs discussion of the Washington Post article about Jake Barber and Eric Burlison, a 1947 Roswell AFB yearbook, Disclosure Day/2027 speculation, a monist-reality essay, a green-sphere photograph, and fresh encounter material. The index establishes that users were discussing these subjects; it does not authenticate the media, verify the historical claims, or turn an image or personal account into a verified event.",
           "sources": [
             {
               "name": "Google News index — r/UFOs",
-              "credit": "Public index checked 2026-12-29 13:01 UTC; Reddit discussion and user claims, not independent verification",
+              "credit": "Public index checked 2026-12-30 13:01 UTC; Reddit discussion and user claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
@@ -107,32 +107,37 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of the Espevaer mystery, a Roswell yearbook, the Washington Post's Barber/Burlison coverage, Cash-Landrum, David Adair, silent orbs, and monist or consciousness-first interpretations. Public X search returned an application/login shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained 50-account watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of Leslie Kean's response to questions about Jonathan Grey, a 3-D reconstruction of the Nimitz Tic Tac encounter, Department of War Yellow Sea footage, Disclosure Day and 2027 speculation, old cases, and fresh experiencer reports involving orbs, dreams, altered states, and alleged encounters. Public X search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-30 01:02 UTC; application/login shell exposed no readable attributable posts or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-29%20until%3A2026-12-30&src=typed_query"
+              "credit": "Checked 2026-12-31 01:00 UTC; application shell exposed no readable attributable posts or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-30%20until%3A2026-12-31&src=typed_query"
             },
             {
-              "name": "U.S. Department of War — Google News index entry",
-              "credit": "Primary/archive search checked 2026-12-29; no new official release was independently verified",
+              "name": "Google News index — r/UFOs",
+              "credit": "Public index checked 2026-12-31 01:00 UTC; indexed Reddit discussion and user claims, not independent verification",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Google News index — r/HighStrangeness and r/Experiencers",
+              "credit": "Public indexes checked 2026-12-31 01:00 UTC; testimony, interpretation, and community discussion, not controlled evidence",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+OR+site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Google News index — r/aliens",
+              "credit": "Public index checked 2026-12-31 01:00 UTC; community discussion and reported claims, not independent verification",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "Google News index — UAP/UFO coverage",
+              "credit": "Public index checked 2026-12-31 01:00 UTC; secondary publications and discussion, not a new official finding",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
-              "name": "WAR.GOV/UFO",
-              "credit": "Primary-source portal checked 2026-12-29; inaccessible to this scan",
-              "url": "https://www.war.gov/UFO/"
-            },
-            {
-              "name": "CBS News — Southwest pilots report",
-              "credit": "Prior secondary report retained for context; not a development in this edition window",
-              "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTJVeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
-            },
-            {
-              "name": "Fox News — Pentagon footage report",
-              "credit": "Prior secondary report retained for context; not a development in this edition window",
-              "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CM3laZmQ1REVlb0EzUmdnN081Zk9mNWxmQk1CZldxcXRnbEMxb3Z0UWJud0thdE5zS3lmelI1WHpwTmNteFVYWUV1ckpBODIyNy14S2h3?oc=5"
+              "name": "Google News index — r/UAP",
+              "credit": "Public index checked 2026-12-31 01:00 UTC; no indexed result in this window established a new development",
+              "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         },
@@ -322,8 +327,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-30-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-30-community-roundup.png"
+          "url": "assets/community-roundups/2026-12-31-community-roundup.png",
+          "image_url": "assets/community-roundups/2026-12-31-community-roundup.png"
         },
         {
           "type": "image",
@@ -339,8 +344,12 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-30-community-roundup.png",
+      "hero_image": "assets/community-roundups/2026-12-31-community-roundup.png",
       "archive": [
+        {
+          "date": "2026-12-30",
+          "image_url": "assets/community-roundups/2026-12-30-community-roundup.png"
+        },
         {
           "date": "2026-12-29",
           "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
@@ -356,10 +365,6 @@
         {
           "date": "2026-12-26",
           "image_url": "assets/community-roundups/2026-12-26-community-roundup.png"
-        },
-        {
-          "date": "2026-12-25",
-          "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
         }
       ]
     },
