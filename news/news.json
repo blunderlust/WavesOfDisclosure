@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T01:00:35Z",
+    "checked_at": "2027-01-01T03:01:16Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-31T13:00:43Z/2027-01-01T01:00:35Z",
+      "window": "2026-12-31T13:00:43Z/2027-01-01T03:01:16Z",
       "date": "2027-01-01",
-      "title": "COMMUNITY ROUNDUP: Reddit turns toward 2027 predictions, experiencer testimony, and old cases",
-      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed Reddit discussion of 2027 predictions, a proposed deep-space structure, Rendlesham and Orkney material, experiencer reports, and questions about evidence. Public X search again exposed no readable attributable posts. These are public publications and community signals—not proof by repetition.",
+      "title": "COMMUNITY ROUNDUP: 2027 predictions, a new NewsNation report, and the evidence gap",
+      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed discussion of 2027 predictions and experiencer testimony, while NewsNation published two attributed UFO-related reports: a forecast of a ‘crazy ride’ in 2027 and a report about an Epstein survivor's alleged UFO sighting at Zorro Ranch. Those publications verify that the claims were made or reported—not that the underlying events occurred. Public X search exposed no readable attributable posts.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
@@ -28,6 +28,22 @@
               "name": "Cook County / Lake Michigan thread index",
               "credit": "Publicly indexed Reddit post dated 2026-12-26; report is uncorroborated and not independently verified",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com+%22Lake+Michigan%22+%22red-orange%22+UFO&hl=en-US&gl=US&ceid=US:en"
+            }
+          ]
+        },
+        {
+          "heading": "REPORTED MEDIA: NewsNation carries two attributed UFO-related reports",
+          "body": "NewsNation's public index returned a December 31 report titled ‘UFO expert predicts “crazy ride” in 2027’ and a January 1 report titled ‘Epstein survivor saw UFO at Zorro Ranch: Report.’ The first is a prediction attributed to a UFO commentator; the second is a report of an alleged sighting. These are reportable media/community events, not independent confirmation of a forecast, a sighting, or any extraterrestrial interpretation. The underlying interviews, witnesses, and records require separate primary-source review.",
+          "sources": [
+            {
+              "name": "NewsNation — 2027 prediction report",
+              "credit": "Google News public index; published 2026-12-31 21:22 UTC; attributed prediction, not verification",
+              "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "NewsNation — Zorro Ranch report",
+              "credit": "Google News public index; published 2027-01-01 00:01 UTC; reported allegation, not independent verification",
+              "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         },
