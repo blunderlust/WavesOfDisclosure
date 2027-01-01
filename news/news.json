@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2026-12-31T01:00:22Z",
+    "checked_at": "2027-01-01T01:00:35Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-30T13:01:03Z/2026-12-31T01:00:22Z",
-      "date": "2026-12-31",
-      "title": "COMMUNITY ROUNDUP: Reddit revisits Leslie Kean, old cases, and consciousness questions",
-      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed Reddit discussion of Leslie Kean's response to questions about Jonathan Grey, a reconstruction of the Nimitz encounter, Department of War Yellow Sea footage, old cases, and fresh experiencer reports. Public X search again exposed no readable attributable posts. These are public publications and community signals—not proof by repetition.",
+      "window": "2026-12-31T13:00:43Z/2027-01-01T01:00:35Z",
+      "date": "2027-01-01",
+      "title": "COMMUNITY ROUNDUP: Reddit turns toward 2027 predictions, experiencer testimony, and old cases",
+      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed Reddit discussion of 2027 predictions, a proposed deep-space structure, Rendlesham and Orkney material, experiencer reports, and questions about evidence. Public X search again exposed no readable attributable posts. These are public publications and community signals—not proof by repetition.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
@@ -76,7 +76,7 @@
         },
         {
           "heading": "REDDIT WATCH: speculation, source criticism, and encounter testimony",
-          "body": "Public-index results sampled roughly the first active/relevant threads surfaced for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens. The visible discussion included criticism of investigative rigor, a claim about CIA-funded podcasters, a sunrise-photo object, a historical UFO/Antarctica theory, a 1960 Minnesota encounter, recurring-dream discussion, a silent-sphere report, and a clip of Jeremy Corbell discussing 2027 craft claims. r/Experiencers material included altered-state and dream discussion. These are user posts and reported claims, useful as leads but not proof; direct Reddit JSON endpoints remained unreadable, so no engagement ranking is asserted.",
+          "body": "Public indexing sampled roughly the first active/relevant threads surfaced for r/UFOs, r/UAP, r/HighStrangeness, r/Experiencers, and r/aliens. The visible discussion included Leslie Kean's response to identity questions about Jonathan Grey, a 3-D Nimitz reconstruction, a 2027 prediction interview with Lue Elizondo, fresh lights and orb reports, historical cases, and community arguments about evidence. r/HighStrangeness and r/Experiencers also returned consciousness, dream, altered-state, and anomalous-experience discussions. These are user posts and reported claims, useful as leads but not proof; direct Reddit JSON endpoints remained unreadable, so no engagement ranking is asserted.",
           "sources": [
             {
               "name": "Google News index — r/UFOs threads",
@@ -107,36 +107,36 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of Leslie Kean's response to questions about Jonathan Grey, a 3-D reconstruction of the Nimitz Tic Tac encounter, Department of War Yellow Sea footage, Disclosure Day and 2027 speculation, old cases, and fresh experiencer reports involving orbs, dreams, altered states, and alleged encounters. Public X search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of 2027 predictions, a reported deep-space ring structure, Rendlesham Forest and Orkney historical material, eyewitness drawings, fresh photographs, and experiencer reports involving orbs, spirit-guide interpretations, meditation, and altered states. Public X search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2026-12-31 01:00 UTC; application shell exposed no readable attributable posts or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-30%20until%3A2026-12-31&src=typed_query"
+              "credit": "Checked 2027-01-01 01:00 UTC; application shell exposed no readable attributable posts or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-31%20until%3A2027-01-01&src=typed_query"
             },
             {
               "name": "Google News index — r/UFOs",
-              "credit": "Public index checked 2026-12-31 01:00 UTC; indexed Reddit discussion and user claims, not independent verification",
+              "credit": "Public index checked 2027-01-01 01:00 UTC; indexed Reddit discussion and user claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/HighStrangeness and r/Experiencers",
-              "credit": "Public indexes checked 2026-12-31 01:00 UTC; testimony, interpretation, and community discussion, not controlled evidence",
+              "credit": "Public indexes checked 2027-01-01 01:00 UTC; testimony, interpretation, and community discussion, not controlled evidence",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+OR+site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/aliens",
-              "credit": "Public index checked 2026-12-31 01:00 UTC; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2027-01-01 01:00 UTC; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — UAP/UFO coverage",
-              "credit": "Public index checked 2026-12-31 01:00 UTC; secondary publications and discussion, not a new official finding",
+              "credit": "Public index checked 2027-01-01 01:00 UTC; secondary publications and discussion, not a new official finding",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/UAP",
-              "credit": "Public index checked 2026-12-31 01:00 UTC; no indexed result in this window established a new development",
+              "credit": "Public index checked 2026-12-31 13:00 UTC; no indexed result in this window established a new development",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             }
           ]
@@ -327,8 +327,8 @@
           "type": "image",
           "title": "Daily roundup editorial infographic",
           "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2026-12-31-community-roundup.png",
-          "image_url": "assets/community-roundups/2026-12-31-community-roundup.png"
+          "url": "assets/community-roundups/2027-01-01-community-roundup.png",
+          "image_url": "assets/community-roundups/2027-01-01-community-roundup.png"
         },
         {
           "type": "image",
@@ -344,7 +344,7 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2026-12-31-community-roundup.png",
+      "hero_image": "assets/community-roundups/2027-01-01-community-roundup.png",
       "archive": [
         {
           "date": "2026-12-30",
@@ -370,6 +370,10 @@
     },
     "community_roundup_archive": [
       {
+        "date": "2026-12-30",
+        "image_url": "assets/community-roundups/2026-12-30-community-roundup.png"
+      },
+      {
         "date": "2026-12-29",
         "image_url": "assets/community-roundups/2026-12-29-community-roundup.png"
       },
@@ -384,14 +388,44 @@
       {
         "date": "2026-12-26",
         "image_url": "assets/community-roundups/2026-12-26-community-roundup.png"
-      },
-      {
-        "date": "2026-12-25",
-        "image_url": "assets/community-roundups/2026-12-25-community-roundup.png"
       }
     ]
   },
   "items": [
+    {
+      "date": "2026-12-31",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / COMMENTARY",
+      "headline": "NewsNation reports a UFO expert predicts a ‘crazy ride’ in 2027",
+      "summary": "NewsNation published a December 31 report titled ‘UFO expert predicts “crazy ride” in 2027.’ This verifies a public media report and the existence of an attributed prediction; it does not verify the forecast, establish that disclosure or an anomalous event will occur, or provide evidence about what UAP are. The item belongs in the reported lane and is also a useful marker of the community's growing 2027 focus.",
+      "source_name": "NewsNation",
+      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPT0ZNNmJaYWVwZnZXTkV5TzVERUdOaEotSDZVVm5qRW5tbWtHdndQMWxoVUgxai1LR2thZTNxelpWVEMyS21yaE5NR01XVVlObGJ2c0ZSajBSWUZRbEtvUnFHVXc1bFE0eTU2d1JsVjd5RHV3d1JFZnhhYmhuRGliaElUM21uMEcwVEZUV2tn0gGTAUFVX3lxTE5IdWpfYXRTQTREMHlqa081bk9pSERTQWRkQmNhbVdTcVdqZU1tNDZfTGN5Z05vOXNrWlVLT2p5MjhVRkt1YmFmM3dQdHpvV2xtbm41S3FVZFZ4bWJMN3Jqdng1aU56Z1Q4OU9MbVptR3RDMkZmZU4zS3VzUnRqelV4RS1kYTB2NmpkMjNONXE1ZEFDaw?oc=5",
+      "related_urls": [
+        "https://www.newsnationnow.com/"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / WITNESS CLAIM",
+      "headline": "NewsNation reports an Epstein survivor described a UFO sighting at Zorro Ranch",
+      "summary": "NewsNation published a December 31 report saying an Epstein survivor described seeing a UFO at Zorro Ranch. This verifies publication of an attributed witness account; it does not verify the sighting, the circumstances, the object's identity, or any connection between the account and other allegations surrounding the ranch. The report is retained as a public claim requiring primary-source and corroboration checks, not as evidence of an anomalous event.",
+      "source_name": "NewsNation",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc3NpbFJDejdFbFF2YklIcldrczhPdDBfVjFVR2lNNldtRy1JQ3NXMUx2dFVlOWpMS2Vyd3pvR1AweEpuU1dIYTBoM09fbW45dEZUMS1YTElIQU15YVVUQ1FvZnBiWF9GNWpsLW5pbzE0YkJscFJLbXRhU21DUlIxVno4bWs3bFXSAYwBQVVfeXFMTktDbVNFVjZRM2ZWbDgwa3JfWjFWWkFidWlqRTNXcFVaNUxzeGNJWkxEWkQ3dzlxRGhYbjhQWkVXTWpSaFNuQkZmVHdUekM1aUdyRGJobmI1V3l5TU9iOU5zVFJLaEN1cUxDdGRqX1lobVhhUXhIOVM3S0JmaUJtQk9EeHVzQzVXekZ0bFc?oc=5"
+    },
+    {
+      "date": "2026-12-31",
+      "status": "REPORTED",
+      "source_type": "PUBLIC MEDIA REPORT / POLICE REPORT COUNT",
+      "headline": "Irish Times reports PSNI received seven UFO reports in 2026",
+      "summary": "The Irish Times reported on December 31 that the Police Service of Northern Ireland received seven UFO reports during 2026, including accounts of flashing lights, flying discs, and a reported mothership. This verifies a public-media account of reports logged by police; it does not identify any object, establish that the reports describe the same phenomenon, or provide the underlying PSNI case files, sensor data, or corroboration. The item is a reported development and a lead for checking the police record, not evidence of an exotic explanation.",
+      "source_name": "The Irish Times",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQM2g1Z2xVOElHZWQ1X0Z5RzFDd2VNSWZDNDl5NlFFdXd5WEs3eXNRTFRKcFZkdFg1Y3M0a0c2endTZldEcWRFQnJ3UkRweVl1NjZhZnAySnpTVFo5T2p2dVdlV25RQWFlWUpNZHVXMkNYeTljVFFTd3JOM1d0OFd6QkMySHo4VG9WOTJTc2pmUlpoMElwRno3RkVwV1Rzb18yN3FUSFZjNXVJekFWQmYzeFdMaXB0bjBTZWhYXzNEblFKTXFnUlRuTnlpQjR5a0o4?oc=5",
+      "related_urls": [
+        "https://www.irishtimes.com/",
+        "https://www.psni.police.uk/"
+      ]
+    },
     {
       "date": "2026-12-29",
       "status": "REPORTED",
