@@ -1,14 +1,14 @@
 {
   "meta": {
-    "checked_at": "2027-01-01T03:01:16Z",
+    "checked_at": "2027-01-02T01:01:18Z",
     "method": "This desk separates community attention from independently verified facts. Items marked SOURCE WATCH are monitored primary-source pages, not claims that a new event occurred today. The community lane preserves attributable discussion and witness claims with explicit labels; the verified lane remains approval-gated.",
     "workflow": "Edit items here after checking the original page. Keep the retrieval date, source URL, and evidence label visible.",
     "community_roundup": {
       "label": "COMMUNITY DAILY ROUNDUP",
-      "window": "2026-12-31T13:00:43Z/2027-01-01T03:01:16Z",
-      "date": "2027-01-01",
-      "title": "COMMUNITY ROUNDUP: 2027 predictions, a new NewsNation report, and the evidence gap",
-      "lede": "This edition window produced no new independently verified UAP finding. Public indexing showed discussion of 2027 predictions and experiencer testimony, while NewsNation published two attributed UFO-related reports: a forecast of a ‘crazy ride’ in 2027 and a report about an Epstein survivor's alleged UFO sighting at Zorro Ranch. Those publications verify that the claims were made or reported—not that the underlying events occurred. Public X search exposed no readable attributable posts.",
+      "window": "2027-01-01T13:00:30Z/2027-01-02T01:01:18Z",
+      "date": "2027-01-02",
+      "title": "COMMUNITY ROUNDUP: experiencer testimony, historical cases, and a fresh fireball report",
+      "lede": "This edition window produced no new independently verified UAP finding. Public Reddit indexing surfaced fresh experiencer testimony, a beach sighting report, a strange-light thread, Rendlesham material, and renewed discussion of whistleblower-retaliation claims. A Times of India report described an unresolved night-sky fireball and possible ISRO involvement; it is a conventional sky-event lead, not evidence of a UAP. Public X search again returned no readable attributable posts.",
       "sections": [
         {
           "heading": "REDDIT WATCH: fresh clips and sighting reports",
@@ -123,37 +123,42 @@
         },
         {
           "heading": "COMMUNITY ROUNDUP: what Reddit and X are discussing",
-          "body": "COMMUNITY ROUNDUP: Reddit's public index showed discussion of 2027 predictions, a reported deep-space ring structure, Rendlesham Forest and Orkney historical material, eyewitness drawings, fresh photographs, and experiencer reports involving orbs, spirit-guide interpretations, meditation, and altered states. Public X search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
+          "body": "COMMUNITY ROUNDUP: Reddit's public index during this shorter edition window surfaced a fresh r/HighStrangeness beach sighting report, a strange ribbon/light thread, a red-and-green floating-light report, a 2014 Rendlesham documentary, and r/Experiencers testimony about a family member allegedly witnessing a claimed contact event. r/aliens also returned discussion of Jonathan Reed, Jacques Vallée, and a post about alleged whistleblower retaliation involving Jake Barber. These are community posts and reported claims; no underlying allegation became verified in this scan. A Times of India report indexed at 00:25 UTC described an unresolved night-sky fireball mystery and said ISRO help may be sought; that is a reported media development about an unidentified sky event, not proof of a UAP or exotic object. Public X search returned an application shell with no readable attributable posts or usable status links, so no watchlisted account's statement was promoted. The maintained watchlist remains at 50 profiles; no handles were added. Attention is recorded as attention, not evidence.",
           "sources": [
             {
               "name": "Public X search",
-              "credit": "Checked 2027-01-01 01:00 UTC; application shell exposed no readable attributable posts or usable status links",
-              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2026-12-31%20until%3A2027-01-01&src=typed_query"
+              "credit": "Checked 2027-01-02 01:01 UTC; application shell exposed no readable attributable posts or usable status links",
+              "url": "https://x.com/search?q=(UAP%20OR%20UFO)%20since%3A2027-01-01%20until%3A2027-01-02&src=typed_query"
             },
             {
               "name": "Google News index — r/UFOs",
-              "credit": "Public index checked 2027-01-01 01:00 UTC; indexed Reddit discussion and user claims, not independent verification",
+              "credit": "Public index checked 2027-01-02 01:01 UTC; indexed Reddit discussion and user claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUFOs+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/HighStrangeness and r/Experiencers",
-              "credit": "Public indexes checked 2027-01-01 01:00 UTC; testimony, interpretation, and community discussion, not controlled evidence",
+              "credit": "Public indexes checked 2027-01-02 01:01 UTC; testimony, interpretation, and community discussion, not controlled evidence",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FHighStrangeness+OR+site%3Areddit.com%2Fr%2FExperiencers+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/aliens",
-              "credit": "Public index checked 2027-01-01 01:00 UTC; community discussion and reported claims, not independent verification",
+              "credit": "Public index checked 2027-01-02 01:01 UTC; community discussion and reported claims, not independent verification",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2Faliens+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — UAP/UFO coverage",
-              "credit": "Public index checked 2027-01-01 01:00 UTC; secondary publications and discussion, not a new official finding",
+              "credit": "Public index checked 2027-01-02 01:01 UTC; secondary publications and discussion, not a new official finding",
               "url": "https://news.google.com/rss/search?q=UAP+OR+UFO+when%3A1d&hl=en-US&gl=US&ceid=US:en"
             },
             {
               "name": "Google News index — r/UAP",
-              "credit": "Public index checked 2026-12-31 13:00 UTC; no indexed result in this window established a new development",
+              "credit": "Public index checked 2027-01-02 01:01 UTC; no indexed result in this window established a new development",
               "url": "https://news.google.com/rss/search?q=site%3Areddit.com%2Fr%2FUAP+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+            },
+            {
+              "name": "The Times of India — night-sky fireball report",
+              "credit": "Public index checked 2027-01-02 01:01 UTC; reported sky-event mystery and possible ISRO assistance, not independent identification",
+              "url": "https://news.google.com/rss/search?q=%22Isro+help+may+be+sought%22+fireball&hl=en-US&gl=US&ceid=US:en"
             }
           ]
         },
@@ -342,9 +347,9 @@
         {
           "type": "image",
           "title": "Daily roundup editorial infographic",
-          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text, not evidence and not a depiction of verified events.",
-          "url": "assets/community-roundups/2027-01-01-community-roundup.png",
-          "image_url": "assets/community-roundups/2027-01-01-community-roundup.png"
+          "credit": "The Disclosure Files editorial illustration; AI-assisted recreation with local watermark, based only on this roundup text. Not evidence and not a depiction of verified events.",
+          "url": "assets/community-roundups/2027-01-02-community-roundup.png",
+          "image_url": "assets/community-roundups/2027-01-02-community-roundup.png"
         },
         {
           "type": "image",
@@ -360,8 +365,16 @@
           "url": "https://www.war.gov/UFO/"
         }
       ],
-      "hero_image": "assets/community-roundups/2027-01-01-community-roundup.png",
+      "hero_image": "assets/community-roundups/2027-01-02-community-roundup.png",
       "archive": [
+        {
+          "date": "2027-01-01",
+          "image_url": "assets/community-roundups/2027-01-01-community-roundup.png"
+        },
+        {
+          "date": "2026-12-31",
+          "image_url": "assets/community-roundups/2026-12-31-community-roundup.png"
+        },
         {
           "date": "2026-12-30",
           "image_url": "assets/community-roundups/2026-12-30-community-roundup.png"
@@ -373,14 +386,6 @@
         {
           "date": "2026-12-28",
           "image_url": "assets/community-roundups/2026-12-28-community-roundup.png"
-        },
-        {
-          "date": "2026-12-27",
-          "image_url": "assets/community-roundups/2026-12-27-community-roundup.png"
-        },
-        {
-          "date": "2026-12-26",
-          "image_url": "assets/community-roundups/2026-12-26-community-roundup.png"
         }
       ]
     },
